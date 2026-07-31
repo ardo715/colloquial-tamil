@@ -1,19 +1,13 @@
 # ---------------------------------------------------------------------------
 # The source book is copyrighted (© R.E. Asher & E. Annamalai, Routledge).
-# By default it is NOT committed — the app loads it from your device at runtime.
+# Colloquial Tamil.pdf
 #
-# If you decide to bundle the book so the reader works out-of-the-box on every
-# device, comment out the next line and `git add "Colloquial Tamil.pdf"`.
-# (Keep the repo PRIVATE if you do — you'd be publishing a copyrighted work.)
-Colloquial Tamil.pdf
-#
-# The book's audio (audio/*.mp3, © Routledge) is treated the same way. You chose
-# to bundle it, so it is committed by default. To keep it OUT of git instead,
-# uncomment the next line. Either way, keep the repo PRIVATE if you commit media.
+# The book's audio (audio/*.mp3, © Routledge) is treated the same way.
 # audio/
 # ---------------------------------------------------------------------------
 
 # Test / build artifacts
+build/
 build/shot-*.png
 
 # OS / editor cruft
