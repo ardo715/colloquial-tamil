@@ -680,6 +680,41 @@ html[data-theme="dark"][data-invert="on"] .page-canvas { filter: invert(1) hue-r
 .find-count { font-size: 12px; color: var(--ink-soft); font-variant-numeric: tabular-nums; min-width: 66px; text-align: center; }
 .find-bar .ghost { padding: 5px 9px; }
 
+/* welcome / login gate */
+body.gated .topbar { display: none; }
+.welcome { display: grid; place-items: center; min-height: 100vh; padding: 24px; }
+.welcome-card {
+  text-align: center; max-width: 400px; width: 100%;
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--r-lg); padding: 44px 32px; box-shadow: var(--shadow-md);
+  display: grid; justify-items: center; gap: 6px;
+  animation: popIn 0.3s ease;
+}
+.welcome-mark {
+  width: 68px; height: 68px; display: grid; place-items: center;
+  background: var(--terra); color: #fff; border-radius: 20px;
+  font-family: var(--serif); font-size: 40px; margin-bottom: 8px;
+}
+.welcome-title { font-size: 28px; margin: 0; }
+.welcome-sub { color: var(--ink-soft); font-size: 15px; margin: 0 0 18px; }
+.gsi-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  width: 100%; padding: 12px 16px; border-radius: 999px;
+  background: #fff; color: #3c4043; font-weight: 600; font-size: 15px;
+  border: 1px solid #dadce0; box-shadow: 0 1px 2px rgba(60,64,67,0.15);
+  transition: background 0.15s, box-shadow 0.15s;
+}
+.gsi-btn:hover { background: #f8f9fa; box-shadow: 0 1px 3px rgba(60,64,67,0.25); }
+.gsi-btn:disabled { opacity: 0.7; cursor: default; }
+.gsi-logo { flex: 0 0 auto; }
+.welcome-guest {
+  margin-top: 14px; color: var(--ink-soft); font-weight: 600; font-size: 14px;
+  padding: 6px 10px; border-radius: 8px; transition: color 0.15s, background 0.15s;
+}
+.welcome-guest:hover { color: var(--ink); background: var(--surface-2); }
+.welcome-note { font-size: 12.5px; color: var(--ink-faint); margin: 18px 2px 0; line-height: 1.5; }
+.welcome-err { font-size: 13px; color: var(--terra); margin: 10px 0 0; }
+
 /* reader loading */
 .reader-loading { display: grid; place-items: center; gap: 16px; min-height: 60vh; color: var(--ink-soft); }
 .reader-loading p { font-size: 15px; }

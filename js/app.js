@@ -1,6 +1,8 @@
 // App entry point: data init, hash routing, header + settings wiring.
 
 import { init, state, setSetting, weakCards, exportData, importData } from "./state.js";
+import { load as loadLS, save as saveLS } from "./storage.js";
+import { renderWelcome, renderAuthSplash } from "./welcome.js";
 import { renderDashboard } from "./dashboard.js";
 import { renderOverview } from "./overview.js";
 import { renderStudy } from "./flashcards.js";
@@ -53,7 +55,45 @@ function deckFor(param) {
     : null;
 }
 
+// ---- startup login gate -----------------------------------------------------
+//
+// When cloud sync is configured we show a full-screen welcome/login first, unless
+// the user is already signed in (skip straight to the app) or has previously
+// chosen to continue as a guest. It's skippable — guest mode is remembered.
+const GUEST_KEY = "guestMode";
+const isGuest = () => loadLS(GUEST_KEY, false) === true;
+let gateSettled = false; // once true, the app is showing and route() is live
+
+function enterApp() {
+  gateSettled = true;
+  document.body.classList.remove("gated");
+  route();
+}
+
+function showWelcome() {
+  document.body.classList.add("gated");
+  renderWelcome(view, {
+    onSignIn: () => sync.signIn(), // the auth-state handler swaps to the app on success
+    onGuest: () => {
+      saveLS(GUEST_KEY, true);
+      enterApp();
+    },
+  });
+}
+
+// Decide the gate from the first resolved auth state. Signed in → app (after the
+// initial sync merges); signed out → welcome; unreachable → fall back gracefully.
+function resolveGate(status) {
+  if (gateSettled) return;
+  const user = sync.currentUser();
+  if (status === "synced" && user) return enterApp();
+  if (status === "signed-out") return showWelcome();
+  if (status === "error") return user ? enterApp() : showWelcome();
+  // "init" / "syncing": keep the splash up until auth resolves
+}
+
 function route() {
+  if (!gateSettled) return; // don't render the app underneath the login gate
   const hash = location.hash.replace(/^#\/?/, "");
   const [section, a, b] = hash.split("/");
 
@@ -294,10 +334,23 @@ async function main() {
   initUI();
   initPlayer();
   initSurprise();
-  sync.initSync((status) => updateSyncUI(status)); // dormant unless FIREBASE_CONFIG is set
   window.__surprise = showSurpriseNow; // manual trigger for testing
   window.addEventListener("hashchange", route);
-  route();
+
+  // Gate on login only when sync is configured and the user hasn't opted out.
+  // Otherwise the app opens straight away and behaves exactly as before.
+  if (sync.isConfigured() && !isGuest()) {
+    renderAuthSplash(view);
+    document.body.classList.add("gated");
+  } else {
+    gateSettled = true;
+    route();
+  }
+
+  sync.initSync((status) => {
+    updateSyncUI(status);
+    resolveGate(status);
+  });
 }
 
 // Register the service worker for offline use + installability (no-op on file://).
