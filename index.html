@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#c2402d" />
+  <title>Colloquial Tamil — Learn</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23c2402d'/%3E%3Ctext x='50' y='54' font-size='64' text-anchor='middle' dominant-baseline='central' fill='white'%3E%E0%AE%A4%3C/text%3E%3C/svg%3E" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Tamil" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" id="brand" class="brand">
+      <span class="brand-mark">த</span>
+      <span class="brand-name">Colloquial&nbsp;Tamil</span>
+    </a>
+    <nav class="top-nav">
+      <a href="#/" id="nav-learn" class="navlink active">Learn</a>
+      <a href="#/script" id="nav-script" class="navlink">Script</a>
+      <a href="#/listen" id="nav-listen" class="navlink">Listen</a>
+      <a href="#/read" id="nav-read" class="navlink">Read</a>
+      <a href="#/dictionary" id="nav-dict" class="navlink">Words</a>
+    </nav>
+    <button id="settings-btn" class="icon-btn" aria-label="Settings">⚙</button>
+  </header>
+
+  <main id="view" class="view"></main>
+
+  <div id="settings-drawer" class="drawer">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h3>Settings</h3>
+        <button id="settings-close" class="icon-btn" aria-label="Close">✕</button>
+      </div>
+
+      <div class="setting">
+        <label>Theme</label>
+        <div class="seg">
+          <button data-set="theme:light">Light</button>
+          <button data-set="theme:dark">Dark</button>
+        </div>
+      </div>
+
+      <div class="setting">
+        <label>Show Tamil script <span class="tag">approx.</span></label>
+        <div class="seg">
+          <button data-set="script:false">Off</button>
+          <button data-set="script:true">On</button>
+        </div>
+        <p class="setting-note">Auto-generated தமிழ் script from the book's romanisation — a learning aid, not authoritative.</p>
+      </div>
+
+      <div class="setting">
+        <label>Invert PDF in dark mode</label>
+        <div class="seg">
+          <button data-set="invertPdf:false">Off</button>
+          <button data-set="invertPdf:true">On</button>
+        </div>
+        <p class="setting-note">In the reader, flips the page to light-on-dark. Turn off for colour pages.</p>
+      </div>
+
+      <div class="setting">
+        <label>Speak pronunciation on flip</label>
+        <div class="seg">
+          <button data-set="speakOnFlip:false">Off</button>
+          <button data-set="speakOnFlip:true">On</button>
+        </div>
+        <p class="setting-note">Uses your device's Tamil voice. Tap 🔊 on any card to hear it manually.</p>
+      </div>
+
+      <div class="setting">
+        <label>Flashcard direction</label>
+        <div class="seg">
+          <button data-set="direction:t2e">Tamil → English</button>
+          <button data-set="direction:e2t">English → Tamil</button>
+        </div>
+      </div>
+
+      <div class="setting">
+        <label>Answer mode</label>
+        <div class="seg seg-modes">
+          <button data-set="answerMode:flip">Flip</button>
+          <button data-set="answerMode:type">Type</button>
+          <button data-set="answerMode:cloze">Cloze</button>
+          <button data-set="answerMode:choice">Choice</button>
+          <button data-set="answerMode:random">Random</button>
+        </div>
+        <p class="setting-note">Flip = tap to reveal. Type = type the answer. Cloze = fill the blank in a sentence. Choice = pick from four similar words. Random = a different one of these each card.</p>
+      </div>
+
+      <div class="setting">
+        <label>New words / day</label>
+        <div class="seg seg-4">
+          <button data-set="newPerDay:10">10</button>
+          <button data-set="newPerDay:15">15</button>
+          <button data-set="newPerDay:25">25</button>
+          <button data-set="newPerDay:0">All</button>
+        </div>
+        <p class="setting-note">Caps how many brand-new words a normal session introduces per day, so reviews stay manageable. "Study ahead" ignores the cap.</p>
+      </div>
+
+      <div class="setting">
+        <label>Surprise quizzes</label>
+        <div class="seg seg-3">
+          <button data-set="surprise:off">Off</button>
+          <button data-set="surprise:occasional">Occasional</button>
+          <button data-set="surprise:frequent">Frequent</button>
+        </div>
+        <p class="setting-note">Pops up a quick multiple-choice test now and then while you use the app.</p>
+      </div>
+
+      <div class="setting" id="sync-setting" hidden>
+        <label>Cloud sync</label>
+        <div class="seg">
+          <button id="sync-btn" type="button">Sign in to sync</button>
+          <button id="sync-signout" type="button" hidden>Sign out</button>
+        </div>
+        <p id="sync-meta" class="setting-note">Sign in with Google to sync your progress &amp; notes across devices. The book PDF stays on each device.</p>
+      </div>
+
+      <div class="setting">
+        <label>Backup &amp; restore</label>
+        <div class="seg">
+          <button id="export-data" type="button">Export</button>
+          <button id="import-data" type="button">Import</button>
+        </div>
+        <input id="import-file" type="file" accept="application/json,.json" hidden />
+        <p class="setting-note">Download your progress as a file, or restore it on another device. Everything stays local — nothing is uploaded.</p>
+      </div>
+
+      <p class="drawer-foot">
+        Based on <em>Colloquial Tamil</em> by R.E. Asher &amp; E. Annamalai.
+        Progress &amp; notes are stored in this browser; optional Google sign-in syncs them across devices.
+      </p>
+    </div>
+  </div>
+
+  <div id="player" class="player hidden">
+    <audio id="audio-el" preload="metadata"></audio>
+    <div class="pl-controls">
+      <button id="pl-prev" class="pl-btn" aria-label="Previous">⏮</button>
+      <button id="pl-play" class="pl-btn pl-main" aria-label="Play / pause">▶</button>
+      <button id="pl-next" class="pl-btn" aria-label="Next">⏭</button>
+    </div>
+    <div class="pl-meta">
+      <span id="pl-title" class="pl-title">Track</span>
+      <span id="pl-sub" class="pl-sub"></span>
+    </div>
+    <span id="pl-cur" class="pl-time">0:00</span>
+    <input id="pl-seek" class="pl-seek" type="range" min="0" max="1000" value="0" aria-label="Seek" />
+    <span id="pl-dur" class="pl-time">0:00</span>
+    <button id="pl-loop" class="pl-btn" title="Loop track" aria-label="Loop">↻</button>
+    <select id="pl-rate" class="pl-rate" title="Playback speed" aria-label="Playback speed">
+      <option value="0.75">0.75×</option>
+      <option value="1" selected>1×</option>
+      <option value="1.25">1.25×</option>
+      <option value="1.5">1.5×</option>
+    </select>
+    <button id="pl-close" class="pl-btn" aria-label="Close player">✕</button>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+[
+ {
+  "id": "numbers",
+  "label": "Numbers",
+  "emoji": "🔢",
+  "count": 44
+ },
+ {
+  "id": "time",
+  "label": "Time & calendar",
+  "emoji": "🗓️",
+  "count": 50
+ },
+ {
+  "id": "family",
+  "label": "Family & people",
+  "emoji": "👪",
+  "count": 56
+ },
+ {
+  "id": "food",
+  "label": "Food & drink",
+  "emoji": "🍲",
+  "count": 75
+ },
+ {
+  "id": "clothing",
+  "label": "Clothing",
+  "emoji": "👕",
+  "count": 7
+ },
+ {
+  "id": "travel",
+  "label": "Travel & transport",
+  "emoji": "🚌",
+  "count": 23
+ },
+ {
+  "id": "places",
+  "label": "Places & directions",
+  "emoji": "🧭",
+  "count": 39
+ },
+ {
+  "id": "body",
+  "label": "Body & health",
+  "emoji": "🩺",
+  "count": 34
+ },
+ {
+  "id": "money",
+  "label": "Money & shopping",
+  "emoji": "🛍️",
+  "count": 19
+ },
+ {
+  "id": "greetings",
+  "label": "Greetings & courtesy",
+  "emoji": "🙏",
+  "count": 7
+ },
+ {
+  "id": "nature",
+  "label": "Nature & animals",
+  "emoji": "🌿",
+  "count": 45
+ },
+ {
+  "id": "home",
+  "label": "Home & household",
+  "emoji": "🏠",
+  "count": 10
+ },
+ {
+  "id": "qwords",
+  "label": "Pronouns & questions",
+  "emoji": "❓",
+  "count": 36
+ }
+]

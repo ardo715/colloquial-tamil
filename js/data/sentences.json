@@ -1,0 +1,1407 @@
+[
+ {
+  "lesson": 1,
+  "t": "vaṇakkam. niinga Robert Smith-aa?",
+  "e": "Greetings. Are you Robert Smith?"
+ },
+ {
+  "lesson": 1,
+  "t": "aamaa. naandaan Robert Smith. vaṇakkam.",
+  "e": "Yes. I am Robert Smith. Greetings."
+ },
+ {
+  "lesson": 1,
+  "t": "en peeru Murugan. peeraasiriyar Madivaaṇanooṭa maaṇavan.",
+  "e": "My name is Murugan. Professor Madhivanan's student."
+ },
+ {
+  "lesson": 1,
+  "t": "romba magiḻcci.",
+  "e": "Pleased to meet you. (lit. Much pleasure)"
+ },
+ {
+  "lesson": 1,
+  "t": "vaanga, ooṭṭalukku poovoom. ange konjam ooyvu eḍunga.",
+  "e": "Come. Let's go to the hotel. You can rest up a bit. (lit. Take some rest there)"
+ },
+ {
+  "lesson": 1,
+  "t": "sari. vaanga, poovoom.",
+  "e": "Fine. Come, let's go."
+ },
+ {
+  "lesson": 1,
+  "t": "saayangaalam enge poovoom?",
+  "e": "Where shall we go in the evening?"
+ },
+ {
+  "lesson": 1,
+  "t": "biiccukku poovamaa?",
+  "e": "Shall we go to the beach?"
+ },
+ {
+  "lesson": 1,
+  "t": "poovoom. biic peeru Merinaavaa?",
+  "e": "Yes. Is the name of the beach Marina?"
+ },
+ {
+  "lesson": 1,
+  "t": "aamaa. inda biic Cennekki perume.",
+  "e": "Yes. This beach is the pride of Chennai."
+ },
+ {
+  "lesson": 1,
+  "t": "Cenneyooḍa ingliṣ peeru Meḍraasaa?",
+  "e": "Is the English name of Chennai, Madras?"
+ },
+ {
+  "lesson": 1,
+  "t": "adu paḻeya peeru.",
+  "e": "That's the old name."
+ },
+ {
+  "lesson": 1,
+  "t": "niinga murukku saapḍuviingaḷaa?",
+  "e": "Will you eat some murukku?"
+ },
+ {
+  "lesson": 1,
+  "t": "adu inikkumaa?",
+  "e": "Is it sweet?"
+ },
+ {
+  "lesson": 1,
+  "t": "ille. karumbu caaru inikkum. adu kuḍinga.",
+  "e": "No. Sugar cane juice is sweet. Try that."
+ },
+ {
+  "lesson": 1,
+  "t": "aamaa. kuḍippaanga.",
+  "e": "Yes, they do."
+ },
+ {
+  "lesson": 1,
+  "t": "inge keḍekkumaa?",
+  "e": "Is it available here?"
+ },
+ {
+  "lesson": 1,
+  "t": "keḍekkum. vaanga, ange naḍappoom.",
+  "e": "It is. Come. Let's walk over there."
+ },
+ {
+  "lesson": 2,
+  "t": "Nungambaakkam varriyaa?",
+  "e": "Will you take us to Nungambakkam? (lit. Are you coming to . . . ?)"
+ },
+ {
+  "lesson": 2,
+  "t": "inda ṭaaksikkaarangaḷee ipḍittaan.",
+  "e": "These taxi drivers are like this."
+ },
+ {
+  "lesson": 2,
+  "t": "paravaayille. konja neeram kaattiruppoom.",
+  "e": "Never mind. Let's wait a little while."
+ },
+ {
+  "lesson": 2,
+  "t": "idoo, innoru ṭaaksi varudu . . . ṭaaksi, Nungambaakkam varriyaa?",
+  "e": "Look, another taxi's coming . . . Taxi, will you take us to Nungambakkam?"
+ },
+ {
+  "lesson": 2,
+  "t": "eerunga.",
+  "e": "Get in."
+ },
+ {
+  "lesson": 2,
+  "t": "Mr Smith, niinga pinnaale ukkaarunga. naan munnaale ukkaarreen.",
+  "e": "Mr Smith, You sit in the back. I'll sit in front."
+ },
+ {
+  "lesson": 2,
+  "t": "ille, ille. niingaḷum pinnaale ukkaarunga.",
+  "e": "No, no. You too sit in the back."
+ },
+ {
+  "lesson": 2,
+  "t": "enge pooriinga?",
+  "e": "Where are you going?"
+ },
+ {
+  "lesson": 2,
+  "t": "rayilvee sṭeeṣanukku.",
+  "e": "To the railway station."
+ },
+ {
+  "lesson": 2,
+  "t": "ukkaarunga. nuuru ruubaa kuḍunga.",
+  "e": "Sit down. Give me a hundred rupees."
+ },
+ {
+  "lesson": 2,
+  "t": "enna? nuuru ruubaayaa? pattu kiloomiiṭṭardaan irukkum. miiṭṭar pooḍu.",
+  "e": "What? A hundred rupees? It's only ten kilometres. Set the meter."
+ },
+ {
+  "lesson": 2,
+  "t": "aaṭṭookkaaranga ellaarum ipḍidaan solriinga. janangaḷe eemaatturiinga.",
+  "e": "All you auto drivers say this. You cheat people."
+ },
+ {
+  "lesson": 2,
+  "t": "peṭrool liṭṭar muppadu ruubaaykki vikkidu. pooliskaarangaḷukku maamuul kuḍukkaṇum.",
+  "e": "Petrol costs thirty rupees a litre. We have to give bribes to the police."
+ },
+ {
+  "lesson": 2,
+  "t": "sari. adeyee kuḍunga.",
+  "e": "Do you have a room? (lit. Is there a room?)"
+ },
+ {
+  "lesson": 2,
+  "t": "(Do you want) an AC (air conditioned) room or an ordinary room?",
+  "e": "An ordinary room will do."
+ },
+ {
+  "lesson": 3,
+  "t": "enna veeṇum?",
+  "e": "What would you like?"
+ },
+ {
+  "lesson": 3,
+  "t": "doose irukkaa?",
+  "e": "Do you have dosa?"
+ },
+ {
+  "lesson": 3,
+  "t": "masaalaa doose. saambaarum kuḍunga. iṇṇekki enna saambaar?",
+  "e": "Masala dosa. Let me have (lit. give) sambar also. What sambar (is it) today?"
+ },
+ {
+  "lesson": 3,
+  "t": "billu kuḍunga.",
+  "e": "Give me the bill please."
+ },
+ {
+  "lesson": 3,
+  "t": "vaanga. niinga uurukku pudusaa?",
+  "e": "Good morning (lit. Come). Are you new to the town?"
+ },
+ {
+  "lesson": 3,
+  "t": "aamaa. viiṭṭukku konjam saamaan vaangaṇum.",
+  "e": "Yes, I want to buy a few things for the house."
+ },
+ {
+  "lesson": 3,
+  "t": "nalla arisi irukku. evḷavu veeṇum?",
+  "e": "There's some good rice. How much do you want?"
+ },
+ {
+  "lesson": 3,
+  "t": "anju kiloo kuḍunga. koodume maavu irukkaa?",
+  "e": "Give me five kilos. Do you have wheat flour?"
+ },
+ {
+  "lesson": 3,
+  "t": "irukku. adu anju kiloo kuḍukkireen. veere enna veeṇum?",
+  "e": "We do. I'll give you five kilos. What else do you want?"
+ },
+ {
+  "lesson": 3,
+  "t": "samayalukku veere enna veeṇum?",
+  "e": "What else do I need for cooking?"
+ },
+ {
+  "lesson": 3,
+  "t": "aamaa, aamaa. indaanga.",
+  "e": "Yes. Here you are."
+ },
+ {
+  "lesson": 3,
+  "t": "evḷavu aagudu?",
+  "e": "How much is it?"
+ },
+ {
+  "lesson": 3,
+  "t": "inda kavarukku evḷavu sṭaampu oṭṭaṇum?",
+  "e": "How much will it cost to send this letter (lit. How much worth of stamps should I stick on this envelope)?"
+ },
+ {
+  "lesson": 3,
+  "t": "idu enge poogudu? Laṇḍanukkaa?",
+  "e": "Where is it going? To London?"
+ },
+ {
+  "lesson": 3,
+  "t": "aamaa.",
+  "e": "Yes."
+ },
+ {
+  "lesson": 3,
+  "t": "rijisṭar-paṇriingaḷaa?",
+  "e": "Are you registering it?"
+ },
+ {
+  "lesson": 3,
+  "t": "nuuru graam irukku. padinanju ruubaa sṭaampu oṭṭaṇum.",
+  "e": "It's a hundred grams. You need to put stamps to fifteen rupees."
+ },
+ {
+  "lesson": 3,
+  "t": "pattu padinanju ruubaa sṭaampu kuḍunga. Madurekki oru kavarukku evḷavu aagum?",
+  "e": "Give me ten fifteen-rupee stamps. How much is it for a letter to Madurai?"
+ },
+ {
+  "lesson": 4,
+  "t": "haloo, naan Smith peesureen. peeraasiriyar irukkaaraa?",
+  "e": "Hello. This is Smith. Is the professor in?"
+ },
+ {
+  "lesson": 4,
+  "t": "naandaan Madivaaṇan peesureen. epḍi irukkiinga?",
+  "e": "This is Madhivanan. How are you?"
+ },
+ {
+  "lesson": 4,
+  "t": "nallaa irukkeen. iṇṇekki ongaḷe paakka muḍiyumaa?",
+  "e": "I'm fine. Is it possible to see you today?"
+ },
+ {
+  "lesson": 4,
+  "t": "naalu maṇikki viiṭṭukku vaanga. epḍi vara pooriinga?",
+  "e": "Come to the house at four o'clock. How will you get here? (lit: How will you come?)"
+ },
+ {
+  "lesson": 4,
+  "t": "onga ooṭṭal munnaale eṭṭaam nambar bas nikkum. adule vaanga.",
+  "e": "The number 8 bus stops in front of your hotel. Take that one (lit. Come in that)."
+ },
+ {
+  "lesson": 4,
+  "t": "adu neere onga viiṭṭupakkam varudaa?",
+  "e": "Does it stop near your house? (lit: Does it come direct to the vicinity of your house?)"
+ },
+ {
+  "lesson": 4,
+  "t": "aamaa. niinga Layoolaa kaaleej sṭaaple erangunga. pattu miiṭṭarle eḍadu pakkam oru teru poogum. adule modal viiḍu enga viiḍu. viiṭṭu nambar oṇṇu.",
+  "e": "Yes. Get off (lit: down) at the Loyola College stop. After ten metres there is a street on the left. (lit: ten metres on left side a street goes.) Our house is the first one. (lit: the first house in it is our house.) The first house is our house. House number one."
+ },
+ {
+  "lesson": 4,
+  "t": "nalladu. apḍiyee seyreen.",
+  "e": "Good. I'll do that."
+ },
+ {
+  "lesson": 4,
+  "t": "enge poogaṇum?",
+  "e": "Where do you want to go?"
+ },
+ {
+  "lesson": 4,
+  "t": "Layoolaa kaaleejukku.",
+  "e": "To Loyola College."
+ },
+ {
+  "lesson": 4,
+  "t": "oṇṇare ruubaa kuḍunga.",
+  "e": "That'll be (lit. Give me) one and a half rupees."
+ },
+ {
+  "lesson": 4,
+  "t": "oṇṇare ruubaa ille; pattu ruubaaykki sillare irukkumaa?",
+  "e": "I don't have one and a half rupees; would you have change for ten rupees?"
+ },
+ {
+  "lesson": 4,
+  "t": "kuḍunga. munnaale eḍam irukku. ange ukkaarunga; vaḻile nikkaadinga.",
+  "e": "I do (lit. Give). There's space in front. Sit down there; don't stand in the gangway."
+ },
+ {
+  "lesson": 4,
+  "t": "munnaaledaan erangaṇumaa?",
+  "e": "Should I get off at the front?"
+ },
+ {
+  "lesson": 4,
+  "t": "(to the clerk at the information counter) Madurekki oru tikkaṭ risarv-paṇṇanum.",
+  "e": "(to the clerk at the information counter) I want to book a ticket to Madurai."
+ },
+ {
+  "lesson": 4,
+  "t": "eṇṇekki poogaṇum?",
+  "e": "When do you want to go?"
+ },
+ {
+  "lesson": 4,
+  "t": "pattaam teedi.",
+  "e": "The tenth."
+ },
+ {
+  "lesson": 4,
+  "t": "enda ṭreynle pooriinga?",
+  "e": "What train are you going on?"
+ },
+ {
+  "lesson": 4,
+  "t": "Paaṇḍiyanle.",
+  "e": "The Pandian."
+ },
+ {
+  "lesson": 4,
+  "t": "eḍam irukku . . . inimee boorḍule niingaḷee paakkaṇum . . . inda faaratte nerappunga. peragu anda varisele nillunga.",
+  "e": "There are seats . . . In future you should check on the board . . . Please fill in this form. Then stand in that queue."
+ },
+ {
+  "lesson": 5,
+  "t": "mannikkaṇum, taamadamaa varradukku.",
+  "e": "I am sorry that I am late. (lit: Please excuse me for coming late.)"
+ },
+ {
+  "lesson": 5,
+  "t": "basle oree kuuṭṭam. Layoolaa kaaleej sṭaappe paakka muḍiyale. kaṇḍakṭarum sollale.",
+  "e": "The bus was very crowded. I couldn't see the Loyola College stop. And the conductor didn't say."
+ },
+ {
+  "lesson": 5,
+  "t": "kaṇḍakṭar sollamaaṭṭaan. peragu enna aaccu?",
+  "e": "The conductor never says. Then what happened?"
+ },
+ {
+  "lesson": 5,
+  "t": "Layoolaa kaaleej sṭaaplerundu reṇḍaavadu sṭaap peeru enna? angerundu varreen.",
+  "e": "What's the name of the second stop from the Loyola College stop? I'm coming from there."
+ },
+ {
+  "lesson": 5,
+  "t": "aḍa paavamee! ukkaarunga. kaḷeppaa irukkum. kaapi saapḍriingaḷaa?",
+  "e": "What a pity! Sit down. You'll be tired. Will you have a coffee?"
+ },
+ {
+  "lesson": 5,
+  "t": "saapḍreen. konjam taṇṇiyum kuḍunga. (After some time)",
+  "e": "Yes. Please give me a little water also. (After some time)"
+ },
+ {
+  "lesson": 5,
+  "t": "naan aaru maṇikki oru kuuṭṭattukku poogaṇum. neeram aaccu. naama romba neeram peesa muḍiyale. mannikkaṇum.",
+  "e": "I have to go to a meeting at six o'clock. It's time. I can't talk for a long time. Please excuse me."
+ },
+ {
+  "lesson": 5,
+  "t": "ille, ille. en tappudaan. innoru naaḷekki varreen. nidaanamaa peesalaam.",
+  "e": "No, no. It's my fault. I'll come on another day. We can talk at leisure."
+ },
+ {
+  "lesson": 5,
+  "t": "vaanga, vaanga. romba naaḷaa ongaḷe paakka muḍiyale. neettu kuuṭṭattulekuuḍa ongaḷe kaaṇoom.",
+  "e": "Come (in). I've not been able to see you for a long time. You were even missing at the meeting yesterday. (lit: even at the meeting yesterday you were not to be seen.)"
+ },
+ {
+  "lesson": 5,
+  "t": "oru pustagam eḻudureen, illeyaa? adunaale veele konjam adigam. veḷiye pooradulle.",
+  "e": "I'm writing a book, aren't I? For that reason I am rather busy. I don't go out."
+ },
+ {
+  "lesson": 5,
+  "t": "pustagam eḻudurade patti romba magiḻcci. onga oḻeppe paaraaṭṭaṇum.",
+  "e": "I'm very happy that you're writing a book. I must congratulate you on your hard work."
+ },
+ {
+  "lesson": 5,
+  "t": "naan ongaḷukku paaraaṭṭu sollaṇum.",
+  "e": "I should congratulate you."
+ },
+ {
+  "lesson": 5,
+  "t": "edukku?",
+  "e": "For what?"
+ },
+ {
+  "lesson": 5,
+  "t": "ongaḷukku ilakkiya parisu keḍekka-pooradukku. adukkudaanee naaḷekki paaraaṭṭu kuuṭṭam?",
+  "e": "On your getting the literary award. Isn't the presentation meeting for that tomorrow?"
+ },
+ {
+  "lesson": 5,
+  "t": "onga paaraaṭṭukku nanri. naan perusaa oṇṇum seyyale. seyya veeṇḍiyadu innum evḷavoo irukku.",
+  "e": "Thanks for your congratulations. I've done nothing great. There's still a lot that needs to be done."
+ },
+ {
+  "lesson": 5,
+  "t": "naan Tamiḻnaaṭṭule aaru maasam tanga pooreen. ooṭṭalle irukka muḍiyaadu. vaaḍagekki oru viiḍu paakkaṇum.",
+  "e": "I'm going to stay in Tamil Nadu for six months. I can't be in the hotel. I must look for a house to rent."
+ },
+ {
+  "lesson": 5,
+  "t": "enakku oru viiṭṭu taragare teriyum. avarṭṭe poogalaam. (In the house)",
+  "e": "I know an estate agent. We can go to him. (In the house)"
+ },
+ {
+  "lesson": 5,
+  "t": "inda viiṭṭule ellaa vasadiyum irukku. ongaḷukku viiḍu piḍikkidaa?",
+  "e": "In this house there is every facility. Do you like the house?"
+ },
+ {
+  "lesson": 5,
+  "t": "taṇṇi eppavum varumaa?",
+  "e": "Is there water all the time (lit. Does water come always)?"
+ },
+ {
+  "lesson": 5,
+  "t": "koḻaayle eppavum varaadu. aanaa pinnaale oru keṇaru irukku.",
+  "e": "There isn't always water in the pipes. But there is a well behind (the house)."
+ },
+ {
+  "lesson": 5,
+  "t": "ivarukku taṇṇi erekka teriyaadu. paravaayille. vaaḍage evḷavu?",
+  "e": "He doesn't know how to draw water. Never mind. How much is the rent?"
+ },
+ {
+  "lesson": 5,
+  "t": "maasam reṇḍaayiram ruubaa. reṇḍu maasa vaaḍage munpaṇamaa kuḍukkaṇum.",
+  "e": "Two thousand rupees a month. You have to give two months rent in advance."
+ },
+ {
+  "lesson": 5,
+  "t": "ongaḷukku sammadamaa?",
+  "e": "Is that acceptable to you?"
+ },
+ {
+  "lesson": 5,
+  "t": "sammadam. naaḷekki paṇam kuḍukkireen. (Back in the hotel)",
+  "e": "Yes. I'll pay the money tomorrow. (Back in the hotel)"
+ },
+ {
+  "lesson": 5,
+  "t": "onga odavikki romba nanri. enakku taragar irukkiradu teriyaadu.",
+  "e": "Many thanks for your help. I didn't know there were agents."
+ },
+ {
+  "lesson": 5,
+  "t": "idu enna periya odavi! varaṭṭumaa?",
+  "e": "Don't mention it. (lit. What sort of big help is this!) May I go?"
+ },
+ {
+  "lesson": 6,
+  "t": "naaḷekki nyaayittukkeḻame. engeyaavadu veḷiye poogalaamaa?",
+  "e": "Tomorrow's Sunday. Could we go out somewhere?"
+ },
+ {
+  "lesson": 6,
+  "t": "Mahaabalipuram poovamaa?",
+  "e": "Shall we go to Mahabalipuram?"
+ },
+ {
+  "lesson": 6,
+  "t": "ange paakka enna irukku?",
+  "e": "What's there to see there?"
+ },
+ {
+  "lesson": 6,
+  "t": "ange aḻagaana kaḍalkare irukku. kaḍal ooramaa Pallavar kaala sirpangaḷ irukku.",
+  "e": "There's a very fine beach there. Close to the sea there are sculptures from the Pallava period."
+ },
+ {
+  "lesson": 6,
+  "t": "enakku sirpangaḷ paakka piḍikkum. angeyee poovoom.",
+  "e": "I like looking at sculptures. Let's go there."
+ },
+ {
+  "lesson": 6,
+  "t": "en tangacciyeyum kuuṭṭikiṭṭuvaraṭṭumaa?",
+  "e": "Can my younger sister come along too?"
+ },
+ {
+  "lesson": 6,
+  "t": "epḍi pooroom? basleyaa?",
+  "e": "How shall we go? By bus?"
+ },
+ {
+  "lesson": 6,
+  "t": "ille. enga pakkattu viiṭṭukaararṭṭe oru væn irukku. avarṭṭe ade keekkireen.",
+  "e": "No. Our next-door neighbour has a van. I'll ask him for it."
+ },
+ {
+  "lesson": 6,
+  "t": "saappaaṭṭukku enna seyradu?",
+  "e": "What shall we do about food?"
+ },
+ {
+  "lesson": 6,
+  "t": "naan ooṭṭalle samekka muḍiyaadee. naan enna koṇḍuvara?",
+  "e": "I can't cook in the hotel, can I? What should I bring?"
+ },
+ {
+  "lesson": 6,
+  "t": "niinga oṇṇum koṇḍuvara veeṇḍaam. paḻam vaanguradukku paṇam kuḍunga, poodum.",
+  "e": "You don't need to bring anything. If you give money for buying food, that will do."
+ },
+ {
+  "lesson": 6,
+  "t": "naaḷekki ettane maṇikki keḷamburoom? enge ellaarum sandikkiroom?",
+  "e": "At what time shall we set off tomorrow? Where shall we all meet?"
+ },
+ {
+  "lesson": 6,
+  "t": "kaalele pattu maṇikki keḷambuvoom. enga viiṭṭule sandippoom.",
+  "e": "Let's meet at ten in the morning. We'll meet at my house."
+ },
+ {
+  "lesson": 6,
+  "t": "ellaarum veḷeyaaḍa naan ciiṭṭukkaṭṭu koṇḍuvaravaa? ellaarukkum puḷiyoodare piḍikkumaa? naan ade koṇḍuvaraṭṭumaa?",
+  "e": "Shall I bring a pack of cards so that we can all play? Does everyone like tamarind rice? Should I bring that?"
+ },
+ {
+  "lesson": 6,
+  "t": "sari. naan puuri keḻangu koṇḍuvaravaa, alladu cappaatti kurumaa koṇḍuvaravaa?",
+  "e": "Fine. Am I to bring puri and potato, or chapati and kurma?"
+ },
+ {
+  "lesson": 6,
+  "t": "ellaarum naalekki kaalele sariyaa pattu maṇikki enga viiṭṭule irukkaṇum. sariyaa? ANI and SARAH: sari.",
+  "e": "Everybody must be at our house tomorrow at ten in the morning exactly. Right? ANI and SARAH: Right."
+ },
+ {
+  "lesson": 6,
+  "t": "onakku viṣayam teriyumaa?",
+  "e": "Have you heard the news?"
+ },
+ {
+  "lesson": 6,
+  "t": "enakku oṇṇum teriyaadu. enna viṣayam?",
+  "e": "I don't know anything. What news?"
+ },
+ {
+  "lesson": 6,
+  "t": "Aruṇukku parisu kuḍukka-pooraanga.",
+  "e": "They're going to give Arun a prize."
+ },
+ {
+  "lesson": 6,
+  "t": "edukku parisu?",
+  "e": "A prize for what?"
+ },
+ {
+  "lesson": 6,
+  "t": "denam sariyaana neerattukku veelekki varradukku.",
+  "e": "For coming to work at the correct time each day."
+ },
+ {
+  "lesson": 6,
+  "t": "eṇṇekki kuḍukka-pooraanga?",
+  "e": "On what day are they going to present it?"
+ },
+ {
+  "lesson": 6,
+  "t": "naaḷekki. onakku anda kuuṭṭattukku vara muḍiyumaa?",
+  "e": "Tomorrow. Can you come to the meeting?"
+ },
+ {
+  "lesson": 6,
+  "t": "ennaale muḍiyaadu. enakku Aruṇe piḍikkaadu.",
+  "e": "I can't. I don't like Arun."
+ },
+ {
+  "lesson": 6,
+  "t": "summaa peerukku vaa.",
+  "e": "Just come."
+ },
+ {
+  "lesson": 6,
+  "t": "ille. enakku naaḷekki veere veele irukku. maamaa viiṭṭukku oru viseeṣattukku poogaṇum.",
+  "e": "No. I have other work tomorrow. I have to go to a special function at uncle's house."
+ },
+ {
+  "lesson": 6,
+  "t": "enakku keṭṭikaarangaḷe paaraaṭṭaṇum. naan Aruṇukku paaraaṭṭu solla-pooreen.",
+  "e": "I have to congratulate prizewinners. I'm going to offer congratulations to Arun."
+ },
+ {
+  "lesson": 6,
+  "t": "nii naaḷekkaa uurukku poore?",
+  "e": "Are you going out of town tomorrow?"
+ },
+ {
+  "lesson": 6,
+  "t": "aamaa, naaḷekkidaan.",
+  "e": "Yes, tomorrow."
+ },
+ {
+  "lesson": 6,
+  "t": "naanum varaṭṭumaa?",
+  "e": "May I come too?"
+ },
+ {
+  "lesson": 6,
+  "t": "nii maṭṭumaa?",
+  "e": "Just you?"
+ },
+ {
+  "lesson": 6,
+  "t": "aamaa, naan maṭṭumdaan.",
+  "e": "Yes, just me."
+ },
+ {
+  "lesson": 6,
+  "t": "ivan on reṇḍaavadu tambi Kiraṇdaane?",
+  "e": "Is this your second younger brother Kiran?"
+ },
+ {
+  "lesson": 6,
+  "t": "aamaa, avaneedaan.",
+  "e": "Yes, it's him."
+ },
+ {
+  "lesson": 6,
+  "t": "ivane maṭṭumaavadu kuuṭṭikiṭṭuvaralaamee?",
+  "e": "Can't you at least bring him along?"
+ },
+ {
+  "lesson": 6,
+  "t": "ille, ivanukku neettudaan paricce aarambam.",
+  "e": "No, it was the beginning of his exams yesterday."
+ },
+ {
+  "lesson": 6,
+  "t": "naaḷekki kaaleleyee keḷambalaam, illeyaa?",
+  "e": "We can set of in the morning tomorrow, can't we?"
+ },
+ {
+  "lesson": 6,
+  "t": "aaru maṇikkee keḷambalaam. appadaan modal basse piḍikka muḍiyum.",
+  "e": "We can set off at six o'clock. Then we can catch the first bus."
+ },
+ {
+  "lesson": 7,
+  "t": "niinga enge pooriinga? Madurekkaa?",
+  "e": "Where are you going? To Madurai?"
+ },
+ {
+  "lesson": 7,
+  "t": "aamaa. niinga?",
+  "e": "Yes. You?"
+ },
+ {
+  "lesson": 7,
+  "t": "naanum Madurekkidaan. niinga Amerikkaavaa?",
+  "e": "I'm also going to Madurai. Are you from America?"
+ },
+ {
+  "lesson": 7,
+  "t": "ille. enakku Ingilaandu. Indiyaave sutti paakka vandeen.",
+  "e": "No. I'm from England. I've come to look around India."
+ },
+ {
+  "lesson": 7,
+  "t": "Tamiḻnaaṭṭule endenda uurukku pooniinga? enda uuru piḍiccudu?",
+  "e": "Which (lit: what are) places have you been to in Tamil Nadu? Which (lit: what) place did you like?"
+ },
+ {
+  "lesson": 7,
+  "t": "neettudaan Meḍraasule eranguneen. Madurekkaararu oruttaru Lanḍanle ennooḍa veele paakkiraaru. avaru modalle Madurekki pooga connaaru. pooreen.",
+  "e": "Yesterday I arrived in (lit: got down in) Madras. A man from Madurai works with me in London. He told me to go to Madurai first. I'm going there."
+ },
+ {
+  "lesson": 7,
+  "t": "neettu niinga sinimaavukku pooniingaḷaa?",
+  "e": "Did you go to the cinema yesterday?"
+ },
+ {
+  "lesson": 7,
+  "t": "aamaa, ongaḷukku yaaru sonnaanga?",
+  "e": "Yes; who told you?"
+ },
+ {
+  "lesson": 7,
+  "t": "onga manevi sonnaanga. paḍam epḍi irundudu?",
+  "e": "Your wife told me. How was the film?"
+ },
+ {
+  "lesson": 7,
+  "t": "naḍippu nallaa irundudu. kade avḷavu nallaa ille.",
+  "e": "The acting was good. The story was not so good."
+ },
+ {
+  "lesson": 7,
+  "t": "ongagiṭṭe oru odavi keekka vandeen.",
+  "e": "I've come to ask a favour of you."
+ },
+ {
+  "lesson": 7,
+  "t": "enna odavi? niinga yaarṭṭeyum odavikki poogamaaṭṭiingaḷee?",
+  "e": "What favour? You won't ask favours of anyone, will you?"
+ },
+ {
+  "lesson": 7,
+  "t": "veere oṇṇum ille. en tangacci bi. ii. paḍiccaa, illeyaa? avaḷukku Amerikkaavule paḍikka aase.",
+  "e": "It's not a big thing. My younger sister studied for a B.E., didn't she? She wants to study in America."
+ },
+ {
+  "lesson": 7,
+  "t": "ippadaan payyangaḷum poṇṇugaḷum nereya pooraangaḷee.",
+  "e": "Now lots of young men and women go, don't they?"
+ },
+ {
+  "lesson": 7,
+  "t": "avaḷukku appḷikeeṣanooḍa anuppa konjam ḍaalar teeve.",
+  "e": "She needs a few dollars to send with the application."
+ },
+ {
+  "lesson": 7,
+  "t": "idukkaa ivḷavu tayanguniinga? oṇṇum kaṣṭamee ille. naan innoru payyanukku cekku kuḍutteen. adee maadiri onga tangaccikkum kuḍukkireen.",
+  "e": "Why did you hesitate to ask for this? (lit: should you hesitate for this?) There's no problem. I gave a cheque to another young man. In the same way I'll give one to your sister."
+ },
+ {
+  "lesson": 7,
+  "t": "iṇṇekki Maariyamman tiruviḻaa aaccee. viiṭṭule enna saapṭiinga?",
+  "e": "Today is Mariyamman Festival, isn't it? What did you eat at home?"
+ },
+ {
+  "lesson": 7,
+  "t": "niinga epḍi saivam aaniinga?",
+  "e": "How did you become a vegetarian?"
+ },
+ {
+  "lesson": 7,
+  "t": "romba varuṣattukku munnaale Maariyamman tiruviḻaavukku enga viiṭṭuleyee oru aaṭṭe koṇṇaanga.",
+  "e": "Many years ago they killed a goat in our house for Mariyamman Festival."
+ },
+ {
+  "lesson": 7,
+  "t": "uṇḍu. ippavum kiraamangaḷḷe uṇḍu . . . naan romba aḻudeen. aṇṇekki raatri oru kanavu kaṇḍeen.",
+  "e": "It does. It exists in villages even now . . . I cried a lot. That night I had a dream."
+ },
+ {
+  "lesson": 7,
+  "t": "kanavule enna vandudu?",
+  "e": "What happened in the dream?"
+ },
+ {
+  "lesson": 7,
+  "t": "bayangaramaa oru alaral keeṭṭudu. oru aaḍu tale illaama ooḍuccu. adooḍa tale en kaalu munnaale uruṇḍudu.",
+  "e": "There was a terrible scream. A goat was running without a head. Its head rolled in front of my feet."
+ },
+ {
+  "lesson": 7,
+  "t": "niinga enna senjiinga?",
+  "e": "What did you do?"
+ },
+ {
+  "lesson": 7,
+  "t": "naan taleye eḍukka kuninjeen. tale maayamaa marenjidu.",
+  "e": "I bent down to pick up the head. The head disappeared without a trace."
+ },
+ {
+  "lesson": 7,
+  "t": "adulerundu kari saapḍaama irukkeen.",
+  "e": "From then on I have not eaten meat."
+ },
+ {
+  "lesson": 8,
+  "t": "aḍa, niinga eppa Indiyaavukku vandiinga?",
+  "e": "Hello! When did you come to India?"
+ },
+ {
+  "lesson": 8,
+  "t": "naan vandu oru vaaram aagudu. naan ongaḷe paattu reṇḍu varuṣam aaccule?",
+  "e": "It's a week since I came. It's two years since I saw you, isn't it?"
+ },
+ {
+  "lesson": 8,
+  "t": "aamaa. Laṇḍanle paḍippe muḍiccu inge vandu oru marundu kampenile seendu veele paakkireen. Ingilaandulerundu marundu erakkumadi senji vikkiroom.",
+  "e": "Yes. On coming here after finishing my studies in London, I took a job with a pharmaceuticals company. We import medicines from England and sell them."
+ },
+ {
+  "lesson": 8,
+  "t": "romba sandooṣam. naan Edinburgh-vukku pooyi oru tuṇi kampeni aarambiccu naḍattikiṭṭurukkeen.",
+  "e": "I'm very pleased (to hear about it). I went to Edinburgh and set up a clothing company which I run."
+ },
+ {
+  "lesson": 8,
+  "t": "vyaabaara viṣayamaa inge vandiingaḷaa?",
+  "e": "Did you come here on business?"
+ },
+ {
+  "lesson": 8,
+  "t": "Tamiḻnaaṭṭule ḍras tayaariccu Ingilaandule vittu paṇampaṇṇa oru tiṭṭampooṭṭu vandeen.",
+  "e": "I came with (lit. after making) a plan to make money by producing clothing in Tamil Nadu and selling it in England."
+ },
+ {
+  "lesson": 8,
+  "t": "onga tiṭṭappaḍi ellaa veeleyeyum muḍiccuṭṭiingaḷaa?",
+  "e": "Did you finish all the work in accordance with your plan?"
+ },
+ {
+  "lesson": 8,
+  "t": "paadi veele muḍinjirukku. ḍras kampenikaarangale paattu peesiṭṭeen. avanga reṇḍu maasattule sarakku anuppa ottukkiṭṭaanga.",
+  "e": "Half the work is finished. I've seen and spoken to the people at the clothing factory. They agreed to send the goods in two months."
+ },
+ {
+  "lesson": 8,
+  "t": "munpaṇam kuḍutturukkiingaḷaa?",
+  "e": "Have you given an advance payment?"
+ },
+ {
+  "lesson": 8,
+  "t": "ille. sarakke anuppiṭṭu bille anuppuvaanga. naan paṇatte kaṭṭi sarakke eḍukkaṇum.",
+  "e": "No. They'll send the goods and (then) send the invoice. I have to pay the money and pick up the goods."
+ },
+ {
+  "lesson": 8,
+  "t": "ḍras eettumadikki arasaangattooḍa anumadi keḍeccuruccaa?",
+  "e": "Have you got government permission for clothing exports?"
+ },
+ {
+  "lesson": 8,
+  "t": "adukkudaan alenjukiṭṭurukkoom.",
+  "e": "I'm running around for that very thing."
+ },
+ {
+  "lesson": 8,
+  "t": "idu Tamiḻnaaṭṭu kampenikaaranga veele, illeyaa?",
+  "e": "This is the Tamil Nadu company people's job, isn't it?"
+ },
+ {
+  "lesson": 8,
+  "t": "avanga veeledaan. avangadaan senjukiṭṭurukkaanga. aanaa veele veegamaa naḍakkale. naan mandiriye kuuḍa paattuṭṭeen.",
+  "e": "It is their job. They are doing it. But the work isn't happening quickly. I even saw the minister."
+ },
+ {
+  "lesson": 8,
+  "t": "arasaanga kaṭṭuppaaḍu innum muḻusaa poogale. ovvoru aafiisaraa fayil pooradukku oru maasam kuuḍa aayirum. adukkuḷḷe onga porume pooyirum.",
+  "e": "Government control still hasn't completely gone. Even for the file to go to each officer will take a month. By then your patience will be exhausted."
+ },
+ {
+  "lesson": 8,
+  "t": "inda veelekkaaga Indiyaavukku vandaaccu. epḍiyaavadu muḍiccuṭṭudaane poogaṇum?",
+  "e": "It was for this job that I came to India. Somehow I have to complete it, don't I?"
+ },
+ {
+  "lesson": 9,
+  "t": "niinga pooṭṭurukkira ḍras ongaḷukku ḍras anupra kaḍele vaangunadaa?",
+  "e": "Were the clothes you are wearing bought at the shop that supplies you with clothes?"
+ },
+ {
+  "lesson": 9,
+  "t": "ille. oru ṭeylarṭṭe aḷavu kuḍuttu taccukiṭṭeen.",
+  "e": "No. I gave the measurements and had them sewn at a tailor's."
+ },
+ {
+  "lesson": 9,
+  "t": "aḍe. niinga vikkira ḍrasse niingaḷee pooḍa maaṭṭiingaḷaa?",
+  "e": "Oh. Don't you want to wear the clothes you sell?"
+ },
+ {
+  "lesson": 9,
+  "t": "apḍi ille. naan indiyaavukku vandadunaale taccukiṭṭeen. enakku terinja tayyakaararu oruttaru inge irukkaaru. avaru taccukuḍuttaaru.",
+  "e": "It's not like that. I had it sewn because I came to India. There's a tailor I know here. He stitched it for me."
+ },
+ {
+  "lesson": 9,
+  "t": "summaa veḷeyaaṭṭukku sonneen . . . aḷavu saṭṭe kuḍuttiingaḷaa?",
+  "e": "I was only joking . . . Did you give a shirt as a model?"
+ },
+ {
+  "lesson": 9,
+  "t": "ille. en paḻaya saṭṭe ellaam konjam piḍikkidu. saṭṭe, pæṇṭs, kooṭṭu ellaattukkum pudusaa ṭeylar aḷavu eḍuttaaru. saṭṭe evḷavu poruttamaa irukku, paarunga.",
+  "e": "No. All my old shirts are a bit tight. For the shirt, trousers, jacket – everything – the tailor took measurements afresh. See what a good fit the shirt is."
+ },
+ {
+  "lesson": 9,
+  "t": "aamaa. onga naaṭṭule pudusaa vandurukkira sṭaylleyum irukku.",
+  "e": "Yes. It's in a style that's recently come into fashion in your country."
+ },
+ {
+  "lesson": 9,
+  "t": "olagam muḻusum ippa veeppamarattooḍa perumeye purinjukiṭṭurukkaanga.",
+  "e": "Now the whole world is getting to understand the greatness of the neem tree."
+ },
+ {
+  "lesson": 9,
+  "t": "enga pudu marunde vikkiradule oru periya piraccane irukku.",
+  "e": "In selling our new drug, there is a big problem."
+ },
+ {
+  "lesson": 9,
+  "t": "enna piraccane?",
+  "e": "What problem?"
+ },
+ {
+  "lesson": 9,
+  "t": "veeppamarattulerundu marundu tayaarikkira urimeye oru Amerikka kampeni vaangiyirukkaam. veere yaarum anda marunde tayaarikka kuuḍaadaam.",
+  "e": "It seems that an American company has obtained the rights for preparing drugs from the neem tree. It seems that nobody else is allowed to prepare drugs from the neem tree."
+ },
+ {
+  "lesson": 9,
+  "t": "idu enna aniyaayamaa irukku. veeppamarattooḍa nanmeye modalle terinjukiṭṭavanga inda naaṭṭukaaranga daane.",
+  "e": "How unjust this is! Those who first understood the benefits (to be derived from) the neem tree were people from this country."
+ },
+ {
+  "lesson": 9,
+  "t": "adu maṭṭum ille. poona maasam naan paḍicca viṣayam oṇṇu solreen. veeppa elelerundu eḍutta marundu anda kaalattule ingerundu veḷinaaṭṭukkukuuḍa pooccaam.",
+  "e": "Not only that. I'll tell you about the thing I read last month. It seems that at that time medicine extracted from neem leaves went from here to foreign countries."
+ },
+ {
+  "lesson": 9,
+  "t": "vaḷarra naaḍugaḷḷe irukkira inda maadiriyaana arivooḍa balan anda naaṭṭu makkaḷukku keḍekkira maadiri seyyaṇum.",
+  "e": "We should make it that the benefit of this sort of knowledge that exists in developing countries goes to the people of those countries."
+ },
+ {
+  "lesson": 10,
+  "t": "neettu oru kalyaaṇattukku pooyirundeen. Indiya vaaḻkkeye patti sila viṣayangaḷ terinjikiṭṭeen.",
+  "e": "Yesterday I went to a wedding. I got to know a few things about Indian life."
+ },
+ {
+  "lesson": 10,
+  "t": "pudusaa enna terinjikiṭṭiinga?",
+  "e": "What did you learn that's new?"
+ },
+ {
+  "lesson": 10,
+  "t": "kalyaaṇattukku munnaale payyanum poṇṇum peesunadee illeyaamee? oruttare oruttar paakkiradu maṭṭum kalyaaṇattukku poodumaa?",
+  "e": "It seems that before the marriage, the bride and groom don't speak at all, do they? Is it enough for marriage that they only see each other?"
+ },
+ {
+  "lesson": 10,
+  "t": "peesi paḻagaama epḍi oruttare oruttar purinjikiḍuvaanga? seendu kuḍumbam naḍattuvaanga?",
+  "e": "Without speaking and getting used to each other, how do they understand each other? How do they manage family life together?"
+ },
+ {
+  "lesson": 10,
+  "t": "purinjikiḍadu kalyaaṇattukku peragu aarambikkidu. adule periya piraccane varaama irukkiradukku oree maadiri kuḍumba suuḻnelele reṇḍu peerum vaḷandadu oru kaaraṇamaa irukkalaam.",
+  "e": "Understanding each other begins after marriage. A reason for there being no great problem in that may be that both were brought up in the same family background."
+ },
+ {
+  "lesson": 10,
+  "t": "pettavanga kuḍumbatte paattu naḍattivakkira kalyaṇattule ellaam piraccane varaama irukkaa?",
+  "e": "Are all marriages that parents arrange after checking the family (background) free of problems?"
+ },
+ {
+  "lesson": 10,
+  "t": "adu epḍi varaama poogum? piraccanegaḷe samaaḷikkiradukku vaḷanda vedam, kuḍumba aadaravu ellaam odavi seyyidu.",
+  "e": "How could it be so? The way one is brought up, family support – all these help in dealing with problems."
+ },
+ {
+  "lesson": 10,
+  "t": "neettu naama peesuna kalyaaṇa viṣayatte patti yoosiccupaatteen. innum teriya veeṇḍiya viṣayam nereya irukku.",
+  "e": "I've been trying to think about the subject of marriage that we spoke of yesterday. There are lots of things that I still need to know."
+ },
+ {
+  "lesson": 10,
+  "t": "toḍandu ade patti peesalaamee. niinga innum enna terinjikiḍaṇum?",
+  "e": "We can go on talking about it, can't we. What else do you want to know?"
+ },
+ {
+  "lesson": 10,
+  "t": "Indiyaavule vivaagarattu koreyaa irukkiradukku peṇṇukkoo payyanukkoo kalyaaṇatte patti tanippaṭṭa karuttu eduvum illaama irukkiradu oru kaaraṇamaa?",
+  "e": "Is a reason for there being little divorce in India the fact that neither the woman nor the man have any particular opinion about marriage?"
+ },
+ {
+  "lesson": 10,
+  "t": "irukkalaam. aanaa sandooṣamaa irukkira kuḍumbam ellaa naaṭṭuleyum kiṭṭattaṭṭa ore aḷavudaan irukkum. Indiyaavule vivaagarattukku eduraa irukkira samuuga manappaanme oru mukkiyamaana kaaraṇam.",
+  "e": "It could be. But in all countries there will be happy families up to a certain extent. In India an important reason is the social attitude that exists against divorce."
+ },
+ {
+  "lesson": 10,
+  "t": "appa kaṇavanum maneviyum veera vaḻi illaama manasukku piḍikkaama irukkira kalyaaṇatte poruttukiṭṭurukkaangaḷaa?",
+  "e": "Then do husband and wife put up with a marriage they don't like with the attitude that there is no other choice?"
+ },
+ {
+  "lesson": 10,
+  "t": "aamaa. ade maatta muḍiyale. adunaale eettukiḍraanga. idule peṇṇu romba viṭṭukuḍukkiraa.",
+  "e": "Yes. They can't change it. Therefore they accept it. In this, women give up a lot."
+ },
+ {
+  "lesson": 10,
+  "t": "peṇgaḷ sudandiram illaama irukkiradu avanga poruttupooradukku oru kaaraṇam, illeyaa?",
+  "e": "A reason for women putting up with it is that they have no freedom, isn't it?"
+ },
+ {
+  "lesson": 10,
+  "t": "aamaa. peṇgaḷ sudandiratte aaṇgaḷ ottukiḍradum avasiyam. appa kuḍumbam oḍeyaama irukkum.",
+  "e": "Yes. There's a need for men to accept women's freedom. Then families will not break up."
+ },
+ {
+  "lesson": 10,
+  "t": "niinga neettu sonnade yoosiccupaatteen. adu sariyaa paḍudu. aaṇ peṇ reṇḍu peerum kuḍumbattukkaaga tangaḷooḍa sonda viruppu veruppugaḷe konjam viṭṭukuḍukkiradu romba avasiyam. aanaa reṇḍu peerum samamaa irukkiradukku varadaccane oḻiyaṇum, illeyaa?",
+  "e": "I've been thinking about what you said yesterday. It sounds right. It is very necessary that for the sake of their families both man and woman should give up their likes and dislikes a little. But for both of them to be equal, the dowry has to be eliminated, doesn't it?"
+ },
+ {
+  "lesson": 10,
+  "t": "varadaccanekkaaga peṇṇe koḍumepaḍutturadepatti patrikkele paḍiccurukkeen. idu maarumaa?",
+  "e": "I've read in the newspaper how women are made to suffer for the sake of a dowry. Will this change?"
+ },
+ {
+  "lesson": 10,
+  "t": "ide oḻikkiradukku enna vaḻi?",
+  "e": "What's the way to eradicate this?"
+ },
+ {
+  "lesson": 10,
+  "t": "peṇgaḷ paḍiccu veelekki poogaṇum. varadaccane kuḍuttu kalyaaṇam paṇradukku padil kalyaaṇam paṇṇaamalee irukka tayaaraa irukkaṇum.",
+  "e": "Girls must study and go to work. Instead of giving dowry and marrying, they must be ready to remain unmarried."
+ },
+ {
+  "lesson": 10,
+  "t": "apḍi oru kaalam varumaa?",
+  "e": "Will a time like that come?"
+ },
+ {
+  "lesson": 10,
+  "t": "varaṇum. varum.",
+  "e": "It must come. It will come."
+ },
+ {
+  "lesson": 11,
+  "t": "naandaan vandu vandu onne paakkaṇumaa? nii enne paakkavarakkuuḍaadaa?",
+  "e": "Do I have to keep coming to see you? Couldn't you come to see me?"
+ },
+ {
+  "lesson": 11,
+  "t": "on room-ukku vara evḷavoo try-paṇṇuneen. muḍiyale. oree busy.",
+  "e": "I've tried so much to come to your room. I couldn't manage it. I was really busy."
+ },
+ {
+  "lesson": 11,
+  "t": "apḍi enna busy, friend-e kuuḍa paakka muḍiyaama?",
+  "e": "What's all this about being busy? Couldn't you even come to see a friend?"
+ },
+ {
+  "lesson": 11,
+  "t": "periya periya officers inspection-ukkaaga headquarters- lerundu vandurukkaanga enga office-ukku. avanga keeḷvigaḷukku answers ready-paṇṇi vaccuṭṭu viiṭṭukku vara night pattu, padinooru maṇi aaccu. one week idee maadiridaan.",
+  "e": "Top level officers have come to our office from headquarters for an inspection. Getting answers ready for their questions has meant that we got home at night at ten or eleven o'clock. It's been like this for aweek."
+ },
+ {
+  "lesson": 11,
+  "t": "onakku on veeleye viṭṭaa veere olagamee keḍeyaadu. sari. stereo-e on-paṇṇu. rahmaanooḍa latest music keeppoom.",
+  "e": "Apart from your work you have no other world. Fine. Turn on the stereo. Let's hear Rahman's latest album."
+ },
+ {
+  "lesson": 11,
+  "t": "score enna?",
+  "e": "What was the score?"
+ },
+ {
+  "lesson": 11,
+  "t": "Jayasuriya. easy-aa century pooṭṭaan.",
+  "e": "Jayasuriya. He easily made a century."
+ },
+ {
+  "lesson": 11,
+  "t": "nii match-e TV-le paattiyaa?",
+  "e": "Did you see the match on TV?"
+ },
+ {
+  "lesson": 11,
+  "t": "ille. iṇṇekki pagal puuraavum power cut. koobam koobamaa vandudu. enna seyradu? transistor-le running commentary keeṭṭeen.",
+  "e": "No. The whole morning today there was a power cut. I was really angry. What to do? I listened to the running commentary on the radio."
+ },
+ {
+  "lesson": 11,
+  "t": "niiyaavadu paravaayille. naan vanda train five hours late. naan taxi piḍiccu viiṭṭukku varradukkuḷḷe match muḍinjupooccu.",
+  "e": "Never mind you. The train I came in was five hours late. Before I got home by taxi the match was over."
+ },
+ {
+  "lesson": 11,
+  "t": "naama edukku romba aasepaḍramoo adu keḍekkaadu.",
+  "e": "Whatever we really want we don't get."
+ },
+ {
+  "lesson": 12,
+  "t": "apḍiyaa? ittane naaḷaa paakkaleyee? onga peeru enna?",
+  "e": "Is that so? I haven't seen you so far, have I? What's your name?"
+ },
+ {
+  "lesson": 12,
+  "t": "ange ippa university function paṇṇaleyoo?",
+  "e": "Isn't the university there functioning now?"
+ },
+ {
+  "lesson": 12,
+  "t": "function paṇr2adu. aanaa paḍippikkir2adile kana piraccinai.",
+  "e": "It's functioning. But there (are) many problems in teaching."
+ },
+ {
+  "lesson": 12,
+  "t": "ivaru Tamiḻ konjam vittiyaasamaa irukku-le?",
+  "e": "His Tamil's a bit different, isn't it?"
+ },
+ {
+  "lesson": 12,
+  "t": "peeccil taan vittiyaasam. eḻuttil cila collukaḷ taan vittiyaasam.",
+  "e": "The difference is only in speech. In writing just a few words are different."
+ },
+ {
+  "lesson": 12,
+  "t": "onga peeccu Tamiḻnaaṭṭule puriyidaa?",
+  "e": "Is what you say understood in Tamil Nadu?"
+ },
+ {
+  "lesson": 12,
+  "t": "Singapore, Malaysia-vule irukkiravanga peeccule romba vittiyaasam ille.",
+  "e": "There's not much difference in the speech of those who live in Singapore or Malaysia."
+ },
+ {
+  "lesson": 12,
+  "t": "niingaḷ colgir2adu cari taan. Yaaḻppaaṇa Tamiḻ taan vittiyaasam.",
+  "e": "What you say is true. It's Jaffna Tamil that's different."
+ },
+ {
+  "lesson": 12,
+  "t": "namma kaaleejule oru peeccu pooṭṭi irukku. 'naan ḍaakṭar aanaa'ngradu talappu. nii kalandukiḍriyaa?",
+  "e": "In our college there's a speaking competition. The title is 'If I were a doctor'. Are you taking part?"
+ },
+ {
+  "lesson": 12,
+  "t": "niccayamaa. enakku parisu vandaalum sari varaaṭṭaalum sari, peesa pooreen.",
+  "e": "Certainly. No matter whether I get the prize or not, I'm going to speak."
+ },
+ {
+  "lesson": 12,
+  "t": "nii kalandukiṭṭaa veere yaarukku parisu kedekkapoogudu. nii kalandukiḍradunaale mattavanga velagikiḍraangaḷoo ennamoo.",
+  "e": "If you take part, who else is going to get the prize? Because you are taking part, maybe the others will withdraw."
+ },
+ {
+  "lesson": 12,
+  "t": "adu epḍi solre? naan kalandukiḍradunaale raajaa niccayam pooṭṭikki varuvaan.",
+  "e": "How can you say that? If I take part, Raja will certainly take part in the competition."
+ },
+ {
+  "lesson": 12,
+  "t": "enna peesa poore-nnu peesi kaaṭṭu paappoom.",
+  "e": "Show us what you're going to say, and we'll see."
+ },
+ {
+  "lesson": 12,
+  "t": "poodum. piramaadam. inda maadiriyee peesune-nnaa parisu onakkudaan.",
+  "e": "That'll do. Splendid. If you speak like this, the prize is yours."
+ },
+ {
+  "lesson": 13,
+  "t": "haloo. Aṇṇaanagar naalaavadu kurukku teru enge irukku? PEDESTRIAN 1: naan uurukku pudusu. enakku teriyaadu.",
+  "e": "Excuse me. Where is 4th Cross Street in Anna Nagar? PEDESTRIAN 1: I'm new to town. I don't know."
+ },
+ {
+  "lesson": 13,
+  "t": "haloo. (Showing an address slip) inda eḍattukku epḍi pooradu? PEDESTRIAN 2: romba duuram ille. naḍandu pooriingaḷaa? basle pooriingaḷaa?",
+  "e": "Excuse me. (Showing an address slip) How does one get to this place? PEDESTRIAN 2: It's not far. Will you walk or go by bus?"
+ },
+ {
+  "lesson": 13,
+  "t": "adoo oru laari nikkidee, ange eḍadu pakkam tirumbunga.",
+  "e": "There's a lorry standing over there. Turn left there."
+ },
+ {
+  "lesson": 13,
+  "t": "tirumbi oru are kiloomiiṭṭar naḍandiinga-nnaa oru sinna kooyilu varum. ade viṭṭuṭṭu aḍutta teruvule valadu pakkam tirumbunga.",
+  "e": "If you turn and walk for half a kilometre, (you'll come to) a small temple. Go past that and turn right at the next street."
+ },
+ {
+  "lesson": 13,
+  "t": "sari. klinik anda teruvule irukkaa?",
+  "e": "Fine. Is the clinic in that street?"
+ },
+ {
+  "lesson": 13,
+  "t": "ille. adule konja duuram poonaa right-le oru dead end street varum. adule irukku inda klinik.",
+  "e": "No. If you follow it for a short distance you'll come to a dead-end street on the right. The clinic's in that (street)."
+ },
+ {
+  "lesson": 13,
+  "t": "Amerikkaavulerundu vandu nalla Tamiḻ peesuri- ingaḷee?",
+  "e": "You come from America and you speak good Tamil."
+ },
+ {
+  "lesson": 13,
+  "t": "vaanga. ukkaarunga. oḍambukku enna? What is your problem?",
+  "e": "Come in. Please sit down. What seems to be the problem?"
+ },
+ {
+  "lesson": 13,
+  "t": "enakku reṇḍu naaḷaa vayittupookkaa irukku.",
+  "e": "I've had diarrhoea for a couple of days."
+ },
+ {
+  "lesson": 13,
+  "t": "ille. aanaa koḍale peraṭṭikiṭṭu varudu.",
+  "e": "No. But there's been a sort of churning in my stomach."
+ },
+ {
+  "lesson": 13,
+  "t": "naakke kaaṭṭunga. (After examination)",
+  "e": "Let me see your tongue. (After examination)"
+ },
+ {
+  "lesson": 13,
+  "t": "serious-aa oṇṇum ille. mundaanaaḷu enna saapṭiinga?",
+  "e": "There's nothing serious. What did you eat the day before yesterday?"
+ },
+ {
+  "lesson": 13,
+  "t": "oru ooṭṭalle kooḻi briyaani saapṭeen.",
+  "e": "I ate chicken biryani in a restaurant."
+ },
+ {
+  "lesson": 13,
+  "t": "eppavum kodikka vacca taṇṇiyee kuḍinga. alladu mineral water kuḍinga. kaṇḍadeyum saapṭu peragu kaṣṭapaḍradukku jaakkiradeyaa irukkiradu nalladu, illeyaa?",
+  "e": "Always drink water that has been boiled. Or drink mineral water. It is better to be careful than eating just anything and then having problems, is it not?"
+ },
+ {
+  "lesson": 13,
+  "t": "aamaa, ḍaakṭar.",
+  "e": "Yes, doctor."
+ },
+ {
+  "lesson": 13,
+  "t": "oru maattire eḻudi tarreen. ade denam muuṇu veeḷe saappaaṭṭukku peragu saapḍunga. sariyaa pooyirum.",
+  "e": "I'll give you a prescription for some tablets. Take one three times a day after meals. It will be fine."
+ },
+ {
+  "lesson": 14,
+  "t": "Read these titbits. They make you laugh. Marriage",
+  "e": "I was married before my father."
+ },
+ {
+  "lesson": 14,
+  "t": "He sat down before the marriage platform. Film",
+  "e": "What film did you see in the end?"
+ },
+ {
+  "lesson": 14,
+  "t": "koḷattule kuḷiccuṭṭu varriingaḷaa?",
+  "e": "Are you coming from bathing in the tank?"
+ },
+ {
+  "lesson": 14,
+  "t": "aamaa. 'valile' panemarattulerundu 'kallu' erakkikiṭṭurundaanga. niṇṇu reṇḍu nongu tiṇṇuṭṭu varreen.",
+  "e": "Yes. On the way they were taking 'kallu' from a palmyra tree. I stopped and ate a couple of nongu."
+ },
+ {
+  "lesson": 14,
+  "t": "kallaa? adu epḍi panemarattu meele pooccu?",
+  "e": "'kallu'? How did a stone get on the tree?"
+ },
+ {
+  "lesson": 14,
+  "t": "kallu ille; kuḍikkira 'kallu'.",
+  "e": "Not a stone; 'kallu' for drinking."
+ },
+ {
+  "lesson": 15,
+  "t": "naan Tamiḻnaaṭṭule reṇḍu naaḷdaan irukka muḍiyum. reṇḍu naaḷule ennenna paakkalaam? TOURISM inda pustagattule Tamiḻnaaṭṭule paakka veeṇḍiya",
+  "e": "I can be in Tamil Nadu for only two days. What can one see within two days? TOURISM In this book are given details of places in Tamil Nadu"
+ },
+ {
+  "lesson": 15,
+  "t": "eḍangaḷe patti vevaramaa solliyirukku, idule illaada eḍamee ille.",
+  "e": "that ought to be seen. There is no place that is not in it."
+ },
+ {
+  "lesson": 15,
+  "t": "veḷinaaṭṭukaaranga saadaraṇamaa poogaada eḍattukku pooga naan aaseppaḍureen. TOURISM apḍiyaa? cooḻar kaalattu sirpangaḷe pugaḻaadavanga",
+  "e": "I want to go to places that foreigners do not usually go to. TOURISM Is that so? There are none who do not praise the"
+ },
+ {
+  "lesson": 15,
+  "t": "ille. adu piramaadamaa irukkira oru eḍam Taaraasuram. Kumbakooṇattukku pakkattule irukku. ange poonga.",
+  "e": "sculptures of the Chola period. A splendid place of that sort is Tarasuram. It's near Kumbakonam. (You should) go there."
+ },
+ {
+  "lesson": 15,
+  "t": "Taaraasuram pooniingaḷee; epḍi irundadu?",
+  "e": "You went to Tarasaram, didn't you? How was it?"
+ },
+ {
+  "lesson": 15,
+  "t": "naan Tamiḻnaaṭṭukku poonaa ennenna paakkalaam?",
+  "e": "If I go to Tamil Nadu, what are all the things I can see?"
+ },
+ {
+  "lesson": 15,
+  "t": "kooyil paakkiradu ellaarum seyradu. niinga pudusaa edaavadu seyyaṇum-naa sollunga.",
+  "e": "Looking at temples is something everyone does. Say if you want to see something new."
+ },
+ {
+  "lesson": 15,
+  "t": "aamaa. naan pudusaa edaavadu seyyaṇum-nu nenekkireen.",
+  "e": "Yes. I'm thinking of seeing something new."
+ },
+ {
+  "lesson": 15,
+  "t": "niinga apḍi nenekkiradunaale solreen. niinga saraṇaalayattukku poogalaam.",
+  "e": "It's because you're thinking like that that I mention it. You can go to a 'saranalayam'."
+ },
+ {
+  "lesson": 15,
+  "t": "saraṇaalayam-naa enna?",
+  "e": "What's a 'saranalayam'?"
+ },
+ {
+  "lesson": 15,
+  "t": "saraṇaalayam-naa kaaṭṭule miruganga paadukaappa irukkira oru pagudi. niinga puli-nnaa bayappaḍa maaṭṭiingaḷee?",
+  "e": "A 'saranalayam' is an area in the forest for the conservation of wild animals. You won't be afraid of tigers, will you?"
+ },
+ {
+  "lesson": 15,
+  "t": "payappaḍa maaṭṭeen. enda kaaṭṭukku poonaalum saraṇaalayam irukkumaa?",
+  "e": "I won't be afraid. Will there be a wildlife sanctuary, whatever forest one goes to?"
+ },
+ {
+  "lesson": 15,
+  "t": "ille. Tamiḻnaaṭṭule Mudumalele irukku. adu enga irukku-nnaa Uuṭṭilerundu Maisuurukku poora vaḻile irukku. ange kaaṭṭukkuḷḷe yaanemeele poogalaam.",
+  "e": "No. In Tamil Nadu there's Mudamalai. As for where it is, it's on the way from Ooty to Mysore. There you can go into the forest on an elephant."
+ },
+ {
+  "lesson": 15,
+  "t": "naan angeyee pooreen. yaane tiḍiirnu kaaṭṭukkuḷḷe ooḍa aarambiccurade?",
+  "e": "That's where I'll go. Will an elephant suddenly start to run in the forest."
+ },
+ {
+  "lesson": 15,
+  "t": "anda yaanega paḻaguna yaanega. aduga maḍamaḍannu kaaṭṭukkuḷḷe naḍakkirade paattaa payamaa irundaalum oru aabattum varaadu. tayriyamaa poogalaam.",
+  "e": "Those elephants are trained elephants. Even if you see them running fast in the forest and you feel scared, there's no danger. You can go there confidently."
+ },
+ {
+  "lesson": 16,
+  "t": "Tirukkuraḷ Tamiḻle oru siranda nuul-nu keeḷvippaṭṭirukkeen. ade patti konjam solriingaḷaa?",
+  "e": "I've heard that Tirukkural is a famous book in Tamil. Will you tell me a bit about it?"
+ },
+ {
+  "lesson": 16,
+  "t": "ade patti solrade viḍa adeyee paḍikkalaam. Tirukkuraḷooḍa sirappe terinjikkiḍuradukku adudaan nalla vaḻi-nnu solluveen.",
+  "e": "Better than telling about it we can read it. I would say that for getting to know the significance of Tirukkural, that is the best way."
+ },
+ {
+  "lesson": 16,
+  "t": "enakkum ade paḍikka aasedaan. paḻeya ilakkiyatte paḍiccaa puriyamaaṭṭengudu. Tirukkuraḷe naanee paḍikka muḍiyumaa?",
+  "e": "I too want to read it. If I read old literature, I don't understand it. So can I read Tirukkural?"
+ },
+ {
+  "lesson": 16,
+  "t": "inda kaalattule eḻuduna oru oreye kayyile vaccukkiṭṭiinga-nnaa paḍikkalaam. ippavee paḍiccu-paakkiriingaḷaa? ongaḷukku engeyum poogaveeṇḍiyadu illeyee?",
+  "e": "If you get hold of a commentary written in modern times, you can read it. Do you want to try reading it now? You don't need to go anywhere, do you?"
+ },
+ {
+  "lesson": 16,
+  "t": "ille.",
+  "e": "No."
+ },
+ {
+  "lesson": 16,
+  "t": "inda kuraḷ enna solludu-nnu paappoom. jPädhÌ RÂl Ãz: cḷshWÍ Mwhnj ehèdhÌ RÂl tL konjam vittiyaasam irundaalum idule irukkira ellaa vaartteyum ongaḷukku teriyum-nu nenekkireen.",
+  "e": "Let's see what this kural says. jädhÌ RÂl Ãz: cÛshWÍ Mwhnj ehädhÌ RÂl tL Although there's a bit of difference, I think you know all the words in it."
+ },
+ {
+  "lesson": 16,
+  "t": "apḍittaan teriyidu.",
+  "e": "So it seems."
+ },
+ {
+  "lesson": 16,
+  "t": "ippa ellaam puriyidu.",
+  "e": "Now I understand it all."
+ }
+]

@@ -1,0 +1,646 @@
+[
+ {
+  "n": 1,
+  "file": "audio/track-01.mp3",
+  "cd": 1,
+  "cdTrack": 1,
+  "lesson": 1
+ },
+ {
+  "n": 2,
+  "file": "audio/track-02.mp3",
+  "cd": 1,
+  "cdTrack": 2,
+  "lesson": 1
+ },
+ {
+  "n": 3,
+  "file": "audio/track-03.mp3",
+  "cd": 1,
+  "cdTrack": 3,
+  "lesson": 1
+ },
+ {
+  "n": 4,
+  "file": "audio/track-04.mp3",
+  "cd": 1,
+  "cdTrack": 4,
+  "lesson": 1
+ },
+ {
+  "n": 5,
+  "file": "audio/track-05.mp3",
+  "cd": 1,
+  "cdTrack": 5,
+  "lesson": 1
+ },
+ {
+  "n": 6,
+  "file": "audio/track-06.mp3",
+  "cd": 1,
+  "cdTrack": 6,
+  "lesson": 1
+ },
+ {
+  "n": 7,
+  "file": "audio/track-07.mp3",
+  "cd": 1,
+  "cdTrack": 7,
+  "lesson": 1
+ },
+ {
+  "n": 8,
+  "file": "audio/track-08.mp3",
+  "cd": 1,
+  "cdTrack": 8,
+  "lesson": 2
+ },
+ {
+  "n": 9,
+  "file": "audio/track-09.mp3",
+  "cd": 1,
+  "cdTrack": 9,
+  "lesson": 2
+ },
+ {
+  "n": 10,
+  "file": "audio/track-10.mp3",
+  "cd": 1,
+  "cdTrack": 10,
+  "lesson": 2
+ },
+ {
+  "n": 11,
+  "file": "audio/track-11.mp3",
+  "cd": 1,
+  "cdTrack": 11,
+  "lesson": 2
+ },
+ {
+  "n": 12,
+  "file": "audio/track-12.mp3",
+  "cd": 1,
+  "cdTrack": 12,
+  "lesson": 2
+ },
+ {
+  "n": 13,
+  "file": "audio/track-13.mp3",
+  "cd": 1,
+  "cdTrack": 13,
+  "lesson": 2
+ },
+ {
+  "n": 14,
+  "file": "audio/track-14.mp3",
+  "cd": 1,
+  "cdTrack": 14,
+  "lesson": 2
+ },
+ {
+  "n": 15,
+  "file": "audio/track-15.mp3",
+  "cd": 1,
+  "cdTrack": 15,
+  "lesson": 3
+ },
+ {
+  "n": 16,
+  "file": "audio/track-16.mp3",
+  "cd": 1,
+  "cdTrack": 16,
+  "lesson": 3
+ },
+ {
+  "n": 17,
+  "file": "audio/track-17.mp3",
+  "cd": 1,
+  "cdTrack": 17,
+  "lesson": 3
+ },
+ {
+  "n": 18,
+  "file": "audio/track-18.mp3",
+  "cd": 1,
+  "cdTrack": 18,
+  "lesson": 3
+ },
+ {
+  "n": 19,
+  "file": "audio/track-19.mp3",
+  "cd": 1,
+  "cdTrack": 19,
+  "lesson": 3
+ },
+ {
+  "n": 20,
+  "file": "audio/track-20.mp3",
+  "cd": 1,
+  "cdTrack": 20,
+  "lesson": 3
+ },
+ {
+  "n": 21,
+  "file": "audio/track-21.mp3",
+  "cd": 1,
+  "cdTrack": 21,
+  "lesson": 3
+ },
+ {
+  "n": 22,
+  "file": "audio/track-22.mp3",
+  "cd": 1,
+  "cdTrack": 22,
+  "lesson": 4
+ },
+ {
+  "n": 23,
+  "file": "audio/track-23.mp3",
+  "cd": 1,
+  "cdTrack": 23,
+  "lesson": 4
+ },
+ {
+  "n": 24,
+  "file": "audio/track-24.mp3",
+  "cd": 1,
+  "cdTrack": 24,
+  "lesson": 4
+ },
+ {
+  "n": 25,
+  "file": "audio/track-25.mp3",
+  "cd": 1,
+  "cdTrack": 25,
+  "lesson": 4
+ },
+ {
+  "n": 26,
+  "file": "audio/track-26.mp3",
+  "cd": 1,
+  "cdTrack": 26,
+  "lesson": 4
+ },
+ {
+  "n": 27,
+  "file": "audio/track-27.mp3",
+  "cd": 1,
+  "cdTrack": 27,
+  "lesson": 4
+ },
+ {
+  "n": 28,
+  "file": "audio/track-28.mp3",
+  "cd": 1,
+  "cdTrack": 28,
+  "lesson": 4
+ },
+ {
+  "n": 29,
+  "file": "audio/track-29.mp3",
+  "cd": 1,
+  "cdTrack": 29,
+  "lesson": 5
+ },
+ {
+  "n": 30,
+  "file": "audio/track-30.mp3",
+  "cd": 1,
+  "cdTrack": 30,
+  "lesson": 5
+ },
+ {
+  "n": 31,
+  "file": "audio/track-31.mp3",
+  "cd": 1,
+  "cdTrack": 31,
+  "lesson": 5
+ },
+ {
+  "n": 32,
+  "file": "audio/track-32.mp3",
+  "cd": 1,
+  "cdTrack": 32,
+  "lesson": 5
+ },
+ {
+  "n": 33,
+  "file": "audio/track-33.mp3",
+  "cd": 1,
+  "cdTrack": 33,
+  "lesson": 5
+ },
+ {
+  "n": 34,
+  "file": "audio/track-34.mp3",
+  "cd": 1,
+  "cdTrack": 34,
+  "lesson": 5
+ },
+ {
+  "n": 35,
+  "file": "audio/track-35.mp3",
+  "cd": 1,
+  "cdTrack": 35,
+  "lesson": 6
+ },
+ {
+  "n": 36,
+  "file": "audio/track-36.mp3",
+  "cd": 1,
+  "cdTrack": 36,
+  "lesson": 6
+ },
+ {
+  "n": 37,
+  "file": "audio/track-37.mp3",
+  "cd": 1,
+  "cdTrack": 37,
+  "lesson": 6
+ },
+ {
+  "n": 38,
+  "file": "audio/track-38.mp3",
+  "cd": 1,
+  "cdTrack": 38,
+  "lesson": 6
+ },
+ {
+  "n": 39,
+  "file": "audio/track-39.mp3",
+  "cd": 1,
+  "cdTrack": 39,
+  "lesson": 6
+ },
+ {
+  "n": 40,
+  "file": "audio/track-40.mp3",
+  "cd": 1,
+  "cdTrack": 40,
+  "lesson": 6
+ },
+ {
+  "n": 41,
+  "file": "audio/track-41.mp3",
+  "cd": 1,
+  "cdTrack": 41,
+  "lesson": 7
+ },
+ {
+  "n": 42,
+  "file": "audio/track-42.mp3",
+  "cd": 1,
+  "cdTrack": 42,
+  "lesson": 7
+ },
+ {
+  "n": 43,
+  "file": "audio/track-43.mp3",
+  "cd": 1,
+  "cdTrack": 43,
+  "lesson": 7
+ },
+ {
+  "n": 44,
+  "file": "audio/track-44.mp3",
+  "cd": 1,
+  "cdTrack": 44,
+  "lesson": 7
+ },
+ {
+  "n": 45,
+  "file": "audio/track-45.mp3",
+  "cd": 2,
+  "cdTrack": 1,
+  "lesson": 7
+ },
+ {
+  "n": 46,
+  "file": "audio/track-46.mp3",
+  "cd": 2,
+  "cdTrack": 2,
+  "lesson": 7
+ },
+ {
+  "n": 47,
+  "file": "audio/track-47.mp3",
+  "cd": 2,
+  "cdTrack": 3,
+  "lesson": 8
+ },
+ {
+  "n": 48,
+  "file": "audio/track-48.mp3",
+  "cd": 2,
+  "cdTrack": 4,
+  "lesson": 8
+ },
+ {
+  "n": 49,
+  "file": "audio/track-49.mp3",
+  "cd": 2,
+  "cdTrack": 5,
+  "lesson": 8
+ },
+ {
+  "n": 50,
+  "file": "audio/track-50.mp3",
+  "cd": 2,
+  "cdTrack": 6,
+  "lesson": 8
+ },
+ {
+  "n": 51,
+  "file": "audio/track-51.mp3",
+  "cd": 2,
+  "cdTrack": 7,
+  "lesson": 8
+ },
+ {
+  "n": 52,
+  "file": "audio/track-52.mp3",
+  "cd": 2,
+  "cdTrack": 8,
+  "lesson": 8
+ },
+ {
+  "n": 53,
+  "file": "audio/track-53.mp3",
+  "cd": 2,
+  "cdTrack": 9,
+  "lesson": 9
+ },
+ {
+  "n": 54,
+  "file": "audio/track-54.mp3",
+  "cd": 2,
+  "cdTrack": 10,
+  "lesson": 9
+ },
+ {
+  "n": 55,
+  "file": "audio/track-55.mp3",
+  "cd": 2,
+  "cdTrack": 11,
+  "lesson": 9
+ },
+ {
+  "n": 56,
+  "file": "audio/track-56.mp3",
+  "cd": 2,
+  "cdTrack": 12,
+  "lesson": 9
+ },
+ {
+  "n": 57,
+  "file": "audio/track-57.mp3",
+  "cd": 2,
+  "cdTrack": 13,
+  "lesson": 10
+ },
+ {
+  "n": 58,
+  "file": "audio/track-58.mp3",
+  "cd": 2,
+  "cdTrack": 14,
+  "lesson": 10
+ },
+ {
+  "n": 59,
+  "file": "audio/track-59.mp3",
+  "cd": 2,
+  "cdTrack": 15,
+  "lesson": 10
+ },
+ {
+  "n": 60,
+  "file": "audio/track-60.mp3",
+  "cd": 2,
+  "cdTrack": 16,
+  "lesson": 10
+ },
+ {
+  "n": 61,
+  "file": "audio/track-61.mp3",
+  "cd": 2,
+  "cdTrack": 17,
+  "lesson": 10
+ },
+ {
+  "n": 62,
+  "file": "audio/track-62.mp3",
+  "cd": 2,
+  "cdTrack": 18,
+  "lesson": 10
+ },
+ {
+  "n": 63,
+  "file": "audio/track-63.mp3",
+  "cd": 2,
+  "cdTrack": 19,
+  "lesson": 11
+ },
+ {
+  "n": 64,
+  "file": "audio/track-64.mp3",
+  "cd": 2,
+  "cdTrack": 20,
+  "lesson": 11
+ },
+ {
+  "n": 65,
+  "file": "audio/track-65.mp3",
+  "cd": 2,
+  "cdTrack": 21,
+  "lesson": 11
+ },
+ {
+  "n": 66,
+  "file": "audio/track-66.mp3",
+  "cd": 2,
+  "cdTrack": 22,
+  "lesson": 11
+ },
+ {
+  "n": 67,
+  "file": "audio/track-67.mp3",
+  "cd": 2,
+  "cdTrack": 23,
+  "lesson": 12
+ },
+ {
+  "n": 68,
+  "file": "audio/track-68.mp3",
+  "cd": 2,
+  "cdTrack": 24,
+  "lesson": 12
+ },
+ {
+  "n": 69,
+  "file": "audio/track-69.mp3",
+  "cd": 2,
+  "cdTrack": 25,
+  "lesson": 12
+ },
+ {
+  "n": 70,
+  "file": "audio/track-70.mp3",
+  "cd": 2,
+  "cdTrack": 26,
+  "lesson": 12
+ },
+ {
+  "n": 71,
+  "file": "audio/track-71.mp3",
+  "cd": 2,
+  "cdTrack": 27,
+  "lesson": 13
+ },
+ {
+  "n": 72,
+  "file": "audio/track-72.mp3",
+  "cd": 2,
+  "cdTrack": 28,
+  "lesson": 13
+ },
+ {
+  "n": 73,
+  "file": "audio/track-73.mp3",
+  "cd": 2,
+  "cdTrack": 29,
+  "lesson": 13
+ },
+ {
+  "n": 74,
+  "file": "audio/track-74.mp3",
+  "cd": 2,
+  "cdTrack": 30,
+  "lesson": 13
+ },
+ {
+  "n": 75,
+  "file": "audio/track-75.mp3",
+  "cd": 2,
+  "cdTrack": 31,
+  "lesson": 13
+ },
+ {
+  "n": 76,
+  "file": "audio/track-76.mp3",
+  "cd": 2,
+  "cdTrack": 32,
+  "lesson": 13
+ },
+ {
+  "n": 77,
+  "file": "audio/track-77.mp3",
+  "cd": 2,
+  "cdTrack": 33,
+  "lesson": 14
+ },
+ {
+  "n": 78,
+  "file": "audio/track-78.mp3",
+  "cd": 2,
+  "cdTrack": 34,
+  "lesson": 14
+ },
+ {
+  "n": 79,
+  "file": "audio/track-79.mp3",
+  "cd": 2,
+  "cdTrack": 35,
+  "lesson": 14
+ },
+ {
+  "n": 80,
+  "file": "audio/track-80.mp3",
+  "cd": 2,
+  "cdTrack": 36,
+  "lesson": 14
+ },
+ {
+  "n": 81,
+  "file": "audio/track-81.mp3",
+  "cd": 2,
+  "cdTrack": 37,
+  "lesson": 14
+ },
+ {
+  "n": 82,
+  "file": "audio/track-82.mp3",
+  "cd": 2,
+  "cdTrack": 38,
+  "lesson": 14
+ },
+ {
+  "n": 83,
+  "file": "audio/track-83.mp3",
+  "cd": 2,
+  "cdTrack": 39,
+  "lesson": 15
+ },
+ {
+  "n": 84,
+  "file": "audio/track-84.mp3",
+  "cd": 2,
+  "cdTrack": 40,
+  "lesson": 15
+ },
+ {
+  "n": 85,
+  "file": "audio/track-85.mp3",
+  "cd": 2,
+  "cdTrack": 41,
+  "lesson": 15
+ },
+ {
+  "n": 86,
+  "file": "audio/track-86.mp3",
+  "cd": 2,
+  "cdTrack": 42,
+  "lesson": 15
+ },
+ {
+  "n": 87,
+  "file": "audio/track-87.mp3",
+  "cd": 2,
+  "cdTrack": 43,
+  "lesson": 15
+ },
+ {
+  "n": 88,
+  "file": "audio/track-88.mp3",
+  "cd": 2,
+  "cdTrack": 44,
+  "lesson": 15
+ },
+ {
+  "n": 89,
+  "file": "audio/track-89.mp3",
+  "cd": 2,
+  "cdTrack": 45,
+  "lesson": 16
+ },
+ {
+  "n": 90,
+  "file": "audio/track-90.mp3",
+  "cd": 2,
+  "cdTrack": 46,
+  "lesson": 16
+ },
+ {
+  "n": 91,
+  "file": "audio/track-91.mp3",
+  "cd": 2,
+  "cdTrack": 47,
+  "lesson": 16
+ },
+ {
+  "n": 92,
+  "file": "audio/track-92.mp3",
+  "cd": 2,
+  "cdTrack": 48,
+  "lesson": 16
+ }
+]

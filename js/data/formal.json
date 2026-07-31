@@ -1,0 +1,23 @@
+{
+  "olagam":     { "roman": "ulagam",    "script": "உலகம்" },
+  "odavi":      { "roman": "udavi",     "script": "உதவி" },
+  "odaḍu":      { "roman": "udaḍu",     "script": "உதடு" },
+  "oḍambu":     { "roman": "uḍambu",    "script": "உடம்பு" },
+  "oḍane":      { "roman": "uḍane",     "script": "உடனே" },
+  "onga":       { "roman": "ungaḷ",     "script": "உங்கள்" },
+  "oyaraam":    { "roman": "uyaram",    "script": "உயரம்" },
+  "erakkam":    { "roman": "irakkam",   "script": "இரக்கம்" },
+  "erakkumadi": { "roman": "iṟakkumadi","script": "இறக்குமதி" },
+  "erangu":     { "roman": "iṟangu",    "script": "இறங்கு" },
+  "eranuuru":   { "roman": "irunuuru",  "script": "இருநூறு" },
+  "eḍadu":      { "roman": "iḍadu",     "script": "இடது" },
+  "eḍam":       { "roman": "iḍam",      "script": "இடம்" },
+  "oṇṇu":       { "roman": "onru",      "script": "ஒன்று" },
+  "reṇḍu":      { "roman": "iraṇḍu",    "script": "இரண்டு" },
+  "muuṇu":      { "roman": "muunru",    "script": "மூன்று" },
+  "naalu":      { "roman": "naangu",    "script": "நான்கு" },
+  "anju":       { "roman": "aindu",     "script": "ஐந்து" },
+  "ombadu":     { "roman": "onbadu",    "script": "ஒன்பது" },
+  "embadu":     { "roman": "eṇbadu",    "script": "எண்பது" },
+  "eḻanuuru":   { "roman": "eeḻunuuru", "script": "எழுநூறு" }
+}
