@@ -37,10 +37,11 @@ export function isConfigured() {
 
 let auth = null;
 let db = null;
-let fs = null; // firestore fns { doc, getDoc, setDoc, serverTimestamp }
+let fs = null; // firestore fns { doc, getDoc, setDoc, onSnapshot, serverTimestamp }
 let user = null;
 let statusCb = () => {};
 let dirty = new Set();
+let unsub = null; // detaches the real-time snapshot listener
 let debounceTimer = null;
 let pushing = false;
 let applyingRemote = false; // suppress the save-hook while writing pulled data
@@ -73,6 +74,7 @@ export async function initSync(onStatus) {
       doc: storeMod.doc,
       getDoc: storeMod.getDoc,
       setDoc: storeMod.setDoc,
+      onSnapshot: storeMod.onSnapshot,
       serverTimestamp: storeMod.serverTimestamp,
       GoogleAuthProvider: authMod.GoogleAuthProvider,
       signInWithPopup: authMod.signInWithPopup,
@@ -88,9 +90,11 @@ export async function initSync(onStatus) {
       user = u;
       if (u) {
         statusCb("syncing");
-        await syncNow();
+        await syncNow(); // one-shot pull+merge+push, so this device's data is uploaded
+        startListening(); // then keep a live listener for changes from other devices
         statusCb("synced");
       } else {
+        stopListening();
         statusCb("signed-out");
       }
     });
@@ -124,7 +128,8 @@ export async function syncNow() {
     const local = exportData().data;
     const merged = snap.exists() ? mergeAll(local, snap.data()) : local;
 
-    if (snap.exists()) applyMerged(merged);
+    // Only re-hydrate + re-render if the merge actually brought in something new.
+    if (snap.exists() && sig(merged) !== sig(local)) applyMerged(merged);
     await fs.setDoc(ref, { ...merged, _syncedAt: fs.serverTimestamp() }, { merge: true });
 
     saveLS(LAST_SYNCED, new Date().toISOString());
@@ -156,6 +161,53 @@ function applyMerged(merged) {
     applyingRemote = false;
   }
   window.dispatchEvent(new Event("sync-applied"));
+}
+
+// ---- real-time listener ------------------------------------------------------
+
+// A stable, key-sorted signature so we can tell a genuinely-new remote doc from
+// the echo of our own write (which comes back with identical content).
+function stable(v) {
+  if (Array.isArray(v)) return v.map(stable);
+  if (v && typeof v === "object") {
+    const o = {};
+    for (const k of Object.keys(v).sort()) o[k] = stable(v[k]);
+    return o;
+  }
+  return v;
+}
+const sig = (o) => JSON.stringify(stable(o));
+
+// Listen for changes from other devices and merge them in live. The initial
+// pull+push is handled by syncNow(); this only reacts to subsequent updates.
+function startListening() {
+  if (!user || unsub) return;
+  const ref = fs.doc(db, "users", user.uid);
+  unsub = fs.onSnapshot(
+    ref,
+    (snap) => {
+      // Skip our own not-yet-acknowledged writes — the confirmed echo is filtered
+      // below by comparing against local, so we don't merge-and-re-push in a loop.
+      if (!snap.exists() || snap.metadata.hasPendingWrites) return;
+      const local = exportData().data;
+      const merged = mergeAll(local, snap.data());
+      if (sig(merged) === sig(local)) return; // nothing new (our own echo, or no-op)
+      applyMerged(merged);
+      saveLS(LAST_SYNCED, new Date().toISOString());
+      statusCb("synced");
+    },
+    (err) => {
+      console.warn("live sync listener failed", err);
+      statusCb("error");
+    }
+  );
+}
+
+function stopListening() {
+  if (unsub) {
+    unsub();
+    unsub = null;
+  }
 }
 
 // ---- merge -------------------------------------------------------------------
