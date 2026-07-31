@@ -30,7 +30,17 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
-      # No build step — upload the repo root as-is (whatever is committed).
+      # Copyright: the book PDF + audio are © Routledge. They may live in the
+      # private repo, but must not be published to the public Pages site, so we
+      # strip them from the deployed artifact (this only affects the ephemeral CI
+      # checkout, not the repository). The Reader falls back to its local-file
+      # picker; Listen simply has no bundled audio on the public site.
+      - name: Strip copyrighted media from the public artifact
+        run: |
+          rm -f "Colloquial Tamil.pdf"
+          rm -rf audio
+
+      # No build step — upload the (media-stripped) repo root as-is.
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
