@@ -2,6 +2,7 @@
 
 import {
   state, lessonStats, overallStats, currentStreak, reviewsToday, weakCards, breakdown, newToday,
+  dailyReviewPlan, isLessonUnlocked,
 } from "./state.js";
 import { isDue } from "./srs.js";
 import { toTamilScript } from "./transliterate.js";
@@ -25,7 +26,8 @@ export function renderDashboard(root, nav) {
   const o = overallStats();
   const streak = currentStreak();
   const today = reviewsToday();
-  const totalDue = state.lessons.reduce((n, l) => n + lessonStats(l.id).due, 0);
+  const plan = dailyReviewPlan(); // reviews due + new-word allowance, unlocked lessons only
+  const totalDue = plan.sessionSize;
   const weakCount = weakCards().length;
 
   const hour = new Date().getHours();
@@ -109,11 +111,17 @@ export function renderDashboard(root, nav) {
 function lessonCard(l) {
   const s = lessonStats(l.id);
   const scriptOn = state.settings.script;
+  const locked = !isLessonUnlocked(l.id);
+  const topRight = locked
+    ? `<span class="lc-lock" title="Locked — master the previous lesson, or unlock it">🔒</span>`
+    : s.due
+    ? `<span class="lc-due">${s.due} due</span>`
+    : `<span class="lc-done">✓</span>`;
   return `
-    <button class="lesson-card" data-lesson="${l.id}">
+    <button class="lesson-card ${locked ? "locked" : ""}" data-lesson="${l.id}">
       <div class="lc-top">
         <span class="lc-num">${l.id}</span>
-        ${s.due ? `<span class="lc-due">${s.due} due</span>` : `<span class="lc-done">✓</span>`}
+        ${topRight}
       </div>
       <div class="lc-title">
         ${scriptOn ? `<div class="lc-script">${toTamilScript(l.tamil)}</div>` : ""}

@@ -25,7 +25,7 @@ const FIREBASE_CONFIG = {
 };
 
 const SDK = "https://www.gstatic.com/firebasejs/12.17.0";
-const BLOBS = ["schedules", "pins", "saved", "stats", "settings", "progress", "annotations"];
+const BLOBS = ["schedules", "pins", "saved", "unlocked", "stats", "settings", "progress", "annotations"];
 const DEBOUNCE_MS = 4000;
 const LAST_SYNCED = "lastSynced";
 
@@ -218,6 +218,7 @@ export function mergeAll(local, remote) {
   out.stats = mergeStats(local.stats || {}, remote.stats || {});
   out.progress = mergeProgress(local.progress || {}, remote.progress || {});
   out.saved = { ...(remote.saved || {}), ...(local.saved || {}) }; // union
+  out.unlocked = { ...(remote.unlocked || {}), ...(local.unlocked || {}) }; // union — once unlocked, stays unlocked
   out.pins = Object.keys(local.pins || {}).length ? local.pins : remote.pins || {};
   out.annotations = mergeAnnotations(local.annotations || {}, remote.annotations || {});
   // Settings: prefer local only if this device has explicitly set them.

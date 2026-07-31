@@ -18,6 +18,7 @@ export const state = {
   formal: {},      // colloquial head -> { roman, script } written/formal form
   pins: {},        // trackN -> lessonId (user-assigned track↔lesson links)
   saved: {},       // cardId -> true  (personal dictionary)
+  unlocked: {},    // lessonId -> true  (lessons skipped/unlocked ahead of mastery)
   stats: {},       // cardId -> { v: views, c: correct, t: lastSeen ms }
   settings: {
     script: false,       // show Tamil script alongside romanisation
@@ -98,6 +99,7 @@ export async function init() {
   state.schedules = store.load("schedules", {});
   state.pins = store.load("pins", {});
   state.saved = store.load("saved", {});
+  state.unlocked = store.load("unlocked", {});
   state.stats = store.load("stats", {});
   Object.assign(state.settings, store.load("settings", {}));
   Object.assign(state.progress, store.load("progress", {}));
@@ -304,6 +306,65 @@ export function overallStats() {
   return { total, mastered, seen, masteryPct: total ? Math.round((mastered / total) * 100) : 0 };
 }
 
+// ---- lesson unlocking -------------------------------------------------------
+//
+// Lessons unlock in order so a new learner isn't handed all ~950 words at once:
+// the first lesson is always open, and each next one unlocks when the previous
+// is ~80% mastered — or when the learner explicitly skips ahead (unlockLesson).
+
+const UNLOCK_MASTERY = 0.8;
+
+export function lessonComplete(lessonId) {
+  const s = lessonStats(lessonId);
+  return s.total > 0 && s.mastered / s.total >= UNLOCK_MASTERY;
+}
+
+export function isLessonUnlocked(lessonId) {
+  const idx = state.lessons.findIndex((l) => String(l.id) === String(lessonId));
+  if (idx <= 0) return true; // first lesson (or anything off the ordered list) is open
+  if (state.unlocked[lessonId]) return true; // explicitly skipped into
+  return lessonComplete(state.lessons[idx - 1].id);
+}
+
+// The lesson that gates this one (the previous in order), or null for the first.
+export function gatingLesson(lessonId) {
+  const idx = state.lessons.findIndex((l) => String(l.id) === String(lessonId));
+  return idx > 0 ? state.lessons[idx - 1] : null;
+}
+
+export function unlockLesson(lessonId) {
+  state.unlocked[lessonId] = true;
+  store.save("unlocked", state.unlocked);
+}
+
+export function unlockedLessons() {
+  return state.lessons.filter((l) => isLessonUnlocked(l.id));
+}
+
+// Cards eligible for Daily Review: everything in the lessons unlocked so far
+// (untagged "extra" glossary words are studied on their own, not here).
+export function dailyReviewCards() {
+  const out = [];
+  for (const l of unlockedLessons()) out.push(...(state.byLesson[l.id] || []));
+  return out;
+}
+
+// The *honest* size of today's review: reviews actually due now, plus however
+// many brand-new words the daily cap still allows — not every unseen word.
+export function dailyReviewPlan() {
+  const now = Date.now();
+  const cards = dailyReviewCards();
+  let due = 0;
+  let newAvail = 0;
+  for (const c of cards) {
+    const s = state.schedules[c.id];
+    if (!s || isNew(s)) newAvail += 1;
+    else if (s.due <= now) due += 1;
+  }
+  const newToShow = Math.min(newAllowance(), newAvail);
+  return { total: cards.length, due, newAvail, newToShow, sessionSize: due + newToShow };
+}
+
 // ---- weak spots -------------------------------------------------------------
 
 // Words you keep missing: reviewed at least once and either below the accuracy
@@ -340,7 +401,7 @@ export function breakdown(cards) {
 
 // ---- backup / restore -------------------------------------------------------
 
-const PERSIST_KEYS = ["schedules", "pins", "saved", "stats", "settings", "progress", "annotations"];
+const PERSIST_KEYS = ["schedules", "pins", "saved", "unlocked", "stats", "settings", "progress", "annotations"];
 
 export function exportData() {
   const data = {};
@@ -360,6 +421,7 @@ export function importData(payload) {
   state.schedules = store.load("schedules", {});
   state.pins = store.load("pins", {});
   state.saved = store.load("saved", {});
+  state.unlocked = store.load("unlocked", {});
   state.stats = store.load("stats", {});
   Object.assign(state.settings, store.load("settings", {}));
   Object.assign(state.progress, store.load("progress", {}));

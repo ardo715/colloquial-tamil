@@ -1,7 +1,10 @@
 // Lesson / deck synopsis shown before a study session — a calm "here's what
 // you're getting into" screen you can read through before testing yourself.
 
-import { state, lessonStats, scheduleFor, pinnedTracks } from "./state.js";
+import {
+  state, lessonStats, scheduleFor, pinnedTracks,
+  isLessonUnlocked, unlockLesson, gatingLesson, dailyReviewPlan,
+} from "./state.js";
 import { isNew } from "./srs.js";
 import { toTamilScript } from "./transliterate.js";
 import { speak, ttsSupported } from "./tts.js";
@@ -35,6 +38,9 @@ export function renderOverview(root, deck, nav) {
   const { cards, title, kind, lesson } = deck;
   const st = statBlock(cards);
   const scriptOn = state.settings.script;
+  const locked = kind === "lesson" && lesson && !isLessonUnlocked(lesson.id);
+  const gate = locked ? gatingLesson(lesson.id) : null;
+  const plan = kind === "due" ? dailyReviewPlan() : null;
 
   // Hero copy adapts to lesson vs aggregate decks.
   let num, heroScript, heroTamil, heroEn, theme;
@@ -59,20 +65,25 @@ export function renderOverview(root, deck, nav) {
   } else {
     num = "✦";
     heroTamil = title;
-    const lessonsWithDue = state.lessons.filter((l) => lessonStats(l.id).due > 0).length;
     heroEn =
       kind === "due"
-        ? `${st.due} word${st.due === 1 ? "" : "s"} due across ${lessonsWithDue} lesson${lessonsWithDue === 1 ? "" : "s"}`
+        ? plan.sessionSize === 0
+          ? "You're all caught up — nothing due right now"
+          : `${plan.sessionSize} to study now · ${plan.due} review${plan.due === 1 ? "" : "s"} + ${plan.newToShow} new`
         : kind === "extra"
         ? "Words from the glossary without a lesson tag"
         : "Every word in the course";
     theme = "";
   }
 
+  // The primary button reflects what a real session will serve: for Daily Review
+  // that's the capped plan size; for a lesson it's the due count; weak spots run
+  // the whole list.
+  const startCount = kind === "due" ? plan.sessionSize : st.due;
   const startLabel =
-    kind === "weak" ? "Drill these" : st.due > 0 ? `Start review · ${st.due} due` : "Start studying";
+    kind === "weak" ? "Drill these" : startCount > 0 ? `Start review · ${startCount}` : "Start studying";
   const startHash =
-    kind === "weak" || st.due === 0 ? `#/study/${deck.key}/all` : `#/study/${deck.key}`;
+    kind === "weak" || startCount === 0 ? `#/study/${deck.key}/all` : `#/study/${deck.key}`;
 
   // Book audio pinned to this lesson (if any).
   const tracks = kind === "lesson" ? pinnedTracks(lesson.id) : [];
@@ -162,8 +173,16 @@ export function renderOverview(root, deck, nav) {
       </div>
 
       <div class="ov-actions">
-        <button class="primary big start-btn">${startLabel}</button>
-        ${st.due > 0 ? `<button class="ghost big all-btn">Study all ${st.total} words</button>` : ""}
+        ${
+          locked
+            ? `<div class="ov-locked">
+                 <span class="ov-lock-icon">🔒</span>
+                 <p>Locked${gate ? ` — master ~80% of <strong>Lesson ${gate.id}</strong> to open this next` : ""}.</p>
+                 <button class="primary big unlock-btn">Unlock anyway</button>
+               </div>`
+            : `<button class="primary big start-btn">${startLabel}</button>
+               ${st.due > 0 ? `<button class="ghost big all-btn">Study all ${st.total} words</button>` : ""}`
+        }
         ${
           kind === "lesson" && (state.dialogues[lesson.id] || []).length
             ? `<button class="ghost big dlg-btn">Read the dialogues →</button>`
@@ -185,9 +204,16 @@ export function renderOverview(root, deck, nav) {
     </div>`;
 
   root.querySelector(".back-btn").onclick = nav.home;
-  root.querySelector(".start-btn").onclick = () => (location.hash = startHash);
+  const startBtn = root.querySelector(".start-btn");
+  if (startBtn) startBtn.onclick = () => (location.hash = startHash);
   root.querySelector(".all-btn") && (root.querySelector(".all-btn").onclick = () => (location.hash = `#/study/${deck.key}/all`));
   root.querySelector(".dlg-btn") && (root.querySelector(".dlg-btn").onclick = () => (location.hash = `#/dialogue/${deck.key}`));
+  const unlockBtn = root.querySelector(".unlock-btn");
+  if (unlockBtn)
+    unlockBtn.onclick = () => {
+      unlockLesson(lesson.id);
+      renderOverview(root, deck, nav); // re-render now that it's open
+    };
 
   const byId = Object.fromEntries(cards.map((c) => [c.id, c]));
   root.querySelectorAll("[data-speak]").forEach((b) => {

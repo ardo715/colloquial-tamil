@@ -1,6 +1,6 @@
 // App entry point: data init, hash routing, header + settings wiring.
 
-import { init, state, setSetting, weakCards, exportData, importData } from "./state.js";
+import { init, state, setSetting, weakCards, exportData, importData, dailyReviewCards, isLessonUnlocked } from "./state.js";
 import { load as loadLS, save as saveLS } from "./storage.js";
 import { renderWelcome, renderAuthSplash } from "./welcome.js";
 import { renderDashboard } from "./dashboard.js";
@@ -36,7 +36,7 @@ const nav = {
 
 function deckFor(param) {
   if (param === "due")
-    return { cards: state.vocab, title: "Daily review", kind: "due", key: "due", lesson: null };
+    return { cards: dailyReviewCards(), title: "Daily review", kind: "due", key: "due", lesson: null };
   if (param === "all")
     return { cards: state.vocab, title: "All vocabulary", kind: "all", key: "all", lesson: null };
   if (param === "weak")
@@ -109,6 +109,12 @@ function route() {
   if (section === "study") {
     const deck = deckFor(a);
     if (!deck) return nav.home();
+    // A locked lesson can't be studied directly — send them to its overview,
+    // where they can read it and choose to unlock.
+    if (deck.kind === "lesson" && !isLessonUnlocked(deck.lesson.id)) {
+      location.hash = `#/overview/${deck.key}`;
+      return;
+    }
     const ahead = b === "all" || deck.kind === "all" || deck.kind === "weak";
     renderStudy(view, {
       cards: deck.cards,
