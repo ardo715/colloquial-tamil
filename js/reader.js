@@ -170,8 +170,18 @@ async function loadPdfData() {
 // ---- main render ------------------------------------------------------------
 
 export async function renderReader(root, { jumpTo } = {}) {
+  // Paint a loading state immediately — resolving the PDF bytes, importing pdf.js
+  // from the CDN, and parsing the document all happen below and can take a moment
+  // on first open, during which the previous view would otherwise linger.
+  renderReaderLoading(root);
+
   const data = await loadPdfData();
   if (!data) return renderLoadPrompt(root, () => renderReader(root, { jumpTo }));
+
+  // Load pdf.js + parse the document while the spinner is still up, so the built
+  // reader appears in one step rather than an empty toolbar filling in.
+  const lib = await getPdfjs();
+  const pdf = await lib.getDocument({ data }).promise;
 
   history.undo = []; // fresh undo history per reader session
   history.redo = [];
@@ -226,8 +236,6 @@ export async function renderReader(root, { jumpTo } = {}) {
   wireToolbar(root);
 
   const pagesEl = root.querySelector(".pages");
-  const lib = await getPdfjs();
-  const pdf = await lib.getDocument({ data }).promise;
 
   const total = pdf.numPages;
   const pageEls = [];
@@ -683,7 +691,15 @@ function addText(layer, overlay, pageNum, p, w) {
   requestAnimationFrame(() => el.focus()); // let the placement click settle first
 }
 
-// ---- load prompt ------------------------------------------------------------
+// ---- loading / load prompt --------------------------------------------------
+
+function renderReaderLoading(root) {
+  root.innerHTML = `
+    <div class="reader-loading">
+      <div class="reader-spinner" aria-hidden="true"></div>
+      <p>Opening the book…</p>
+    </div>`;
+}
 
 function renderLoadPrompt(root, onLoaded) {
   root.innerHTML = `
