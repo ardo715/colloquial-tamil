@@ -16,10 +16,12 @@ import { exportData, importData, dayStat } from "./state.js";
 // ---- configuration ----------------------------------------------------------
 
 const FIREBASE_CONFIG = {
-  // apiKey: "…",
-  // authDomain: "your-project.firebaseapp.com",
-  // projectId: "your-project",
-  // appId: "1:…:web:…",
+  apiKey: "AIzaSyBYEOOudXiS45-t6LDMk5qT7_LVdDnhm3k",
+  authDomain: "colloquial-tamil.firebaseapp.com",
+  projectId: "colloquial-tamil",
+  storageBucket: "colloquial-tamil.firebasestorage.app",
+  messagingSenderId: "888270517447",
+  appId: "1:888270517447:web:7f6d750238decfbea57ae2",
 };
 
 const SDK = "https://www.gstatic.com/firebasejs/12.17.0";
