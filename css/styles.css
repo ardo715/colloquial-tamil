@@ -1051,6 +1051,12 @@ html[data-theme="dark"] .badge.warn { color: #201c17; }
   display: flex; flex-direction: column; gap: 14px;
   margin-bottom: 20px; animation: fadeIn 0.2s ease;
 }
+.ac-prompt { text-align: center; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.ac-prompt .face-tamil .script { font-size: 22px; }
+.ac-prompt .face-tamil .roman { font-size: 24px; }
+.ac-prompt .face-tamil .roman .speak-btn { font-size: 16px; }
+.ac-prompt .face-tamil .hint { margin-top: 4px; font-size: 13px; }
+.ac-prompt .face-english { font-size: 24px; }
 .answer-card .word-footer { margin: 0; }
 .answer-card .example-panel { margin: 0; }
 .ac-chips { display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; }

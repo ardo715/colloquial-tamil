@@ -196,13 +196,19 @@ export function renderStudy(root, { cards, title, onExit, studyAhead = false }) 
 
   // The enriched "fact card" shown once a word is revealed — same panel whether
   // you got it right or wrong, so every card doubles as a mini-lesson.
-  function answerCard(card, task) {
+  function answerCard(card, task, front) {
     const missNote =
       lastCorrect === false
         ? `<div class="ac-note">↺ Added to your weak spots — you'll see this one again soon.</div>`
         : "";
+    // In flip mode the 3D card hides the prompt once turned, so restate it here —
+    // now the reveal shows both the word and its meaning together. The other modes
+    // keep the prompt on screen already, so they don't need this.
+    const promptHeader =
+      task.kind === "flip" ? `<div class="ac-prompt">${front}</div>` : "";
     return `
       <div class="answer-card ${lastCorrect === false ? "miss" : lastCorrect === true ? "hit" : ""}">
+        ${promptHeader}
         ${wordFooter(card)}
         ${formalHint(card) ? `<div class="ac-formal">${formalHint(card)}</div>` : ""}
         ${tagChips(card)}
@@ -381,7 +387,7 @@ export function renderStudy(root, { cards, title, onExit, studyAhead = false }) 
         <div class="progress-track"><div class="progress-fill" style="width:${Math.min(100, (done / queue.length) * 100)}%"></div></div>
 
         ${stage}
-        ${flipped ? answerCard(card, task) : ""}
+        ${flipped ? answerCard(card, task, front) : ""}
 
         <div class="rating ${flipped ? "" : "hidden"}">
           ${RATINGS.map(
