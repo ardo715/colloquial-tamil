@@ -170,18 +170,40 @@ async function loadPdfData() {
 // ---- main render ------------------------------------------------------------
 
 export async function renderReader(root, { jumpTo } = {}) {
+  teardownReader?.(); // tear down any previous reader session first
+
+  // A different PDF may be loaded below — never search the old book's index.
+  findState.query = "";
+  findState.pageText = null;
+  findState.matches = [];
+  findState.current = -1;
+
+  // If the user navigates away during one of the slow awaits below, the resumed
+  // render must not clobber the new view.
+  const leftReader = () => !location.hash.startsWith("#/read");
+
   // Paint a loading state immediately — resolving the PDF bytes, importing pdf.js
   // from the CDN, and parsing the document all happen below and can take a moment
   // on first open, during which the previous view would otherwise linger.
   renderReaderLoading(root);
 
   const data = await loadPdfData();
+  if (leftReader()) return;
   if (!data) return renderLoadPrompt(root, () => renderReader(root, { jumpTo }));
 
   // Load pdf.js + parse the document while the spinner is still up, so the built
   // reader appears in one step rather than an empty toolbar filling in.
   const lib = await getPdfjs();
-  const pdf = await lib.getDocument({ data }).promise;
+  if (leftReader()) return;
+  let pdf;
+  try {
+    pdf = await lib.getDocument({ data }).promise;
+  } catch {
+    // Corrupt/unreadable PDF — fall back to the picker instead of spinning forever.
+    if (leftReader()) return;
+    return renderLoadPrompt(root, () => renderReader(root, { jumpTo }));
+  }
+  if (leftReader()) return pdf.destroy();
 
   history.undo = []; // fresh undo history per reader session
   history.redo = [];
@@ -210,10 +232,10 @@ export async function renderReader(root, { jumpTo } = {}) {
             <button class="tool redo-btn" title="Redo (Ctrl/⌘+Shift+Z)" disabled>↷</button>
           </div>
           <div class="tool-group palette">
-            ${PALETTE.map((c) => `<button class="swatch" data-color="${c}" style="--sw:${c}"></button>`).join("")}
+            ${PALETTE.map((c) => `<button class="swatch" data-color="${c}" style="--sw:${c}" aria-label="Colour ${c}"></button>`).join("")}
           </div>
           <div class="tool-group">
-            <input type="range" class="size-range" min="1" max="14" value="${tool.size}" title="Brush size" />
+            <input type="range" class="size-range" min="1" max="14" value="${tool.size}" title="Brush size" aria-label="Brush size" />
           </div>
           <div class="tool-group right">
             <span class="page-indicator">–</span>
@@ -362,9 +384,29 @@ export async function renderReader(root, { jumpTo } = {}) {
     },
     { signal: readerKeys.signal }
   );
+
+  // Leaving the reader (back button, nav, etc.) tears the session down — see
+  // arcade.js: drop the global key handling, stop the lazy page observer and
+  // free the pdf.js worker. Aborting readerKeys also removes this hashchange
+  // listener itself, so it can't accumulate across visits.
+  teardownReader = () => {
+    teardownReader = null;
+    readerKeys?.abort();
+    readerKeys = null;
+    io?.disconnect();
+    pdf?.destroy();
+  };
+  window.addEventListener(
+    "hashchange",
+    () => {
+      if (!location.hash.startsWith("#/read")) teardownReader?.();
+    },
+    { signal: readerKeys.signal }
+  );
 }
 
 let readerKeys = null;
+let teardownReader = null; // set per reader session; runs on leaving the reader
 
 function toolBtn(mode, glyph, title) {
   return `<button class="tool ${tool.mode === mode ? "active" : ""}" data-tool="${mode}" title="${title}">${glyph}</button>`;
@@ -557,8 +599,7 @@ function attachDrawing(overlay, textLayer, pageNum) {
     }
     drawing = true;
     if (tool.mode === "eraser") {
-      pushUndo(pageNum); // one undo step per eraser drag
-      eraseAt(overlay, pageNum, pos(e));
+      eraseAt(overlay, pageNum, pos(e)); // eraseAt pushes undo only if it removes
       return;
     }
     // Store size as a fraction of page width so strokes scale with any zoom.
@@ -615,6 +656,7 @@ function eraseAt(overlay, pageNum, p) {
     (s) => !s.points.some((pt) => Math.hypot(pt.x - p.x, pt.y - p.y) < thr)
   );
   if (data.strokes.length !== before) {
+    pushUndo(pageNum); // snapshot the pre-erase state before persisting the removal
     setAnnotations(pageNum, data);
     drawOverlay(overlay, pageNum);
   }
