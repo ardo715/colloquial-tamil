@@ -8,6 +8,7 @@ export const state = {
   vocab: [],       // [{ id, tamil, hint, english, lesson }]
   lessons: [],     // [{ id, tamil, english, pdfStart, pdfEnd, theme }]
   byLesson: {},    // lessonId -> [cards]
+  byId: {},        // cardId -> card (stable-id lookup)
   categories: [],  // [{ id, label, emoji, count }]
   byTag: {},       // tag -> [cards]
   schedules: {},   // cardId -> schedule
@@ -74,7 +75,27 @@ export async function init() {
     fetch("js/data/formal.json").then((r) => r.json()).catch(() => ({})),
   ]);
 
-  state.vocab = vocab.map((v, i) => ({ id: i, ...v }));
+  // Cards carry an explicit, stable `id` from vocab.json. All progress (schedules,
+  // stats, saved, and cloud sync) is keyed by that id, so reordering or inserting
+  // rows never remaps a learner's history. A row missing an id gets a fresh unique
+  // one (max+1) — never a positional index — so it can't collide with existing ids.
+  let maxId = -1;
+  for (const v of vocab) if (typeof v.id === "number") maxId = Math.max(maxId, v.id);
+  let nextId = maxId + 1;
+  let missingIds = 0;
+  state.vocab = vocab.map((v) => {
+    if (v.id != null) return { ...v };
+    missingIds += 1;
+    return { ...v, id: nextId++ };
+  });
+  if (missingIds) console.warn(`vocab: ${missingIds} entries had no id — assigned fresh ids`);
+
+  state.byId = {};
+  for (const card of state.vocab) {
+    if (state.byId[card.id] != null) console.warn("vocab: duplicate id", card.id);
+    state.byId[card.id] = card;
+  }
+
   state.lessons = lessons;
   state.audio = audio;
   state.sentences = sentences;
@@ -163,7 +184,7 @@ export function scheduleFor(cardId) {
 
 export function commitReview(cardId, updated, rating = 2) {
   const wasNew = !(state.stats[cardId] && state.stats[cardId].v > 0);
-  const lessonId = state.vocab[cardId] ? state.vocab[cardId].lesson : null;
+  const lessonId = state.byId[cardId] ? state.byId[cardId].lesson : null;
   state.schedules[cardId] = updated;
   store.save("schedules", state.schedules);
   recordReview({ rating, wasNew, lessonId });

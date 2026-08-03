@@ -1,5 +1,6 @@
 [
  {
+  "id": 0,
   "tamil": "aa(gu) (-r-,",
   "hint": "",
   "english": "-n-) become, be",
@@ -7,6 +8,7 @@
   "tags": []
  },
  {
+  "id": 1,
   "tamil": "aaccariyam",
   "hint": "",
   "english": "surprise",
@@ -14,6 +16,7 @@
   "tags": []
  },
  {
+  "id": 2,
   "tamil": "aaccee",
   "hint": "",
   "english": "is it not (equivalent to the tag question form illeyaa)",
@@ -21,6 +24,7 @@
   "tags": []
  },
  {
+  "id": 3,
   "tamil": "aaccu",
   "hint": "",
   "english": "happened",
@@ -28,6 +32,7 @@
   "tags": []
  },
  {
+  "id": 4,
   "tamil": "aadaravu",
   "hint": "",
   "english": "support",
@@ -35,6 +40,7 @@
   "tags": []
  },
  {
+  "id": 5,
   "tamil": "aaḍi",
   "hint": "",
   "english": "the name of the fourth month in the Tamil calendar",
@@ -44,6 +50,7 @@
   ]
  },
  {
+  "id": 6,
   "tamil": "aaḍu",
   "hint": "aaṭṭ-",
   "english": "goat, sheep",
@@ -53,6 +60,7 @@
   ]
  },
  {
+  "id": 7,
   "tamil": "aaḍu",
   "hint": "-r-, -n-",
   "english": "play (a game)",
@@ -60,6 +68,7 @@
   "tags": []
  },
  {
+  "id": 8,
   "tamil": "aafiis/aapiis",
   "hint": "",
   "english": "office",
@@ -69,6 +78,7 @@
   ]
  },
  {
+  "id": 9,
   "tamil": "aafiisar",
   "hint": "",
   "english": "officer",
@@ -76,6 +86,7 @@
   "tags": []
  },
  {
+  "id": 10,
   "tamil": "aaḷu",
   "hint": "",
   "english": "man, person",
@@ -85,6 +96,7 @@
   ]
  },
  {
+  "id": 11,
   "tamil": "aamaa",
   "hint": "",
   "english": "yes",
@@ -92,6 +104,7 @@
   "tags": []
  },
  {
+  "id": 12,
   "tamil": "aanaa",
   "hint": "",
   "english": "but",
@@ -99,6 +112,7 @@
   "tags": []
  },
  {
+  "id": 13,
   "tamil": "aani",
   "hint": "",
   "english": "the name of the third month in the Tamil calendar",
@@ -108,6 +122,7 @@
   ]
  },
  {
+  "id": 14,
   "tamil": "aaṇ",
   "hint": "",
   "english": "man (aaṇgaḷ 'men')",
@@ -117,6 +132,7 @@
   ]
  },
  {
+  "id": 15,
   "tamil": "aaraaycci",
   "hint": "",
   "english": "research",
@@ -124,6 +140,7 @@
   "tags": []
  },
  {
+  "id": 16,
   "tamil": "aarambam",
   "hint": "-kkir,-cc-",
   "english": "beginning, start",
@@ -131,6 +148,7 @@
   "tags": []
  },
  {
+  "id": 17,
   "tamil": "aarambi",
   "hint": "",
   "english": "begin, start",
@@ -138,6 +156,7 @@
   "tags": []
  },
  {
+  "id": 18,
   "tamil": "aaru",
   "hint": "",
   "english": "six",
@@ -147,6 +166,7 @@
   ]
  },
  {
+  "id": 19,
   "tamil": "aaru (-∅-,",
   "hint": "",
   "english": "-n-) heal (intransitive)",
@@ -156,6 +176,7 @@
   ]
  },
  {
+  "id": 20,
   "tamil": "aase",
   "hint": "",
   "english": "desire (noun)",
@@ -163,6 +184,7 @@
   "tags": []
  },
  {
+  "id": 21,
   "tamil": "aasepaḍu",
   "hint": "-r-, -ṭṭ-",
   "english": "desire (verb)",
@@ -170,6 +192,7 @@
   "tags": []
  },
  {
+  "id": 22,
   "tamil": "aasiriyar",
   "hint": "",
   "english": "teacher",
@@ -179,6 +202,7 @@
   ]
  },
  {
+  "id": 23,
   "tamil": "aaṭci",
   "hint": "",
   "english": "government",
@@ -186,6 +210,7 @@
   "tags": []
  },
  {
+  "id": 24,
   "tamil": "aaṭṭam",
   "hint": "",
   "english": "game",
@@ -193,6 +218,7 @@
   "tags": []
  },
  {
+  "id": 25,
   "tamil": "aaṭṭoo/ aaṭṭoorikṣaa",
   "hint": "",
   "english": "autorickshaw",
@@ -202,6 +228,7 @@
   ]
  },
  {
+  "id": 26,
   "tamil": "aaṭṭook- kaaranga(ḷ)",
   "hint": "",
   "english": "autorickshaw drivers",
@@ -211,6 +238,7 @@
   ]
  },
  {
+  "id": 27,
   "tamil": "aaṭṭukkari",
   "hint": "",
   "english": "mutton",
@@ -220,6 +248,7 @@
   ]
  },
  {
+  "id": 28,
   "tamil": "aavaṇi",
   "hint": "",
   "english": "the name of the fifth month in the Tamil calendar",
@@ -229,6 +258,7 @@
   ]
  },
  {
+  "id": 29,
   "tamil": "aayiram",
   "hint": "",
   "english": "thousand",
@@ -238,6 +268,7 @@
   ]
  },
  {
+  "id": 30,
   "tamil": "adee maadiri",
   "hint": "",
   "english": "likewise, in the same manner",
@@ -245,6 +276,7 @@
   "tags": []
  },
  {
+  "id": 31,
   "tamil": "adigam",
   "hint": "",
   "english": "much",
@@ -252,6 +284,7 @@
   "tags": []
  },
  {
+  "id": 32,
   "tamil": "adigamaagudu",
   "hint": "",
   "english": "it gets worse",
@@ -259,6 +292,7 @@
   "tags": []
  },
  {
+  "id": 33,
   "tamil": "adu",
   "hint": "",
   "english": "that, it",
@@ -268,6 +302,7 @@
   ]
  },
  {
+  "id": 34,
   "tamil": "aduga(ḷ)",
   "hint": "",
   "english": "they (neuter)",
@@ -277,6 +312,7 @@
   ]
  },
  {
+  "id": 35,
   "tamil": "adunaale",
   "hint": "",
   "english": "because of that, so, therefore",
@@ -284,6 +320,7 @@
   "tags": []
  },
  {
+  "id": 36,
   "tamil": "aḍa",
   "hint": "",
   "english": "expression of surprise",
@@ -291,6 +328,7 @@
   "tags": []
  },
  {
+  "id": 37,
   "tamil": "aḍakku (-r-,",
   "hint": "",
   "english": "-n-) control, subdue",
@@ -298,6 +336,7 @@
   "tags": []
  },
  {
+  "id": 38,
   "tamil": "aḍa paavamee",
   "hint": "",
   "english": "what a pity",
@@ -305,6 +344,7 @@
   "tags": []
  },
  {
+  "id": 39,
   "tamil": "aḍi (-kkir-,",
   "hint": "",
   "english": "-cc-) hit, beat",
@@ -312,6 +352,7 @@
   "tags": []
  },
  {
+  "id": 40,
   "tamil": "aḍikkaḍi",
   "hint": "",
   "english": "often",
@@ -319,6 +360,7 @@
   "tags": []
  },
  {
+  "id": 41,
   "tamil": "aḍippaḍai/ aḍippaḍe",
   "hint": "",
   "english": "core, basis",
@@ -326,6 +368,7 @@
   "tags": []
  },
  {
+  "id": 42,
   "tamil": "aḍutta",
   "hint": "",
   "english": "next",
@@ -333,6 +376,7 @@
   "tags": []
  },
  {
+  "id": 43,
   "tamil": "akkaa",
   "hint": "",
   "english": "elder sister",
@@ -342,6 +386,7 @@
   ]
  },
  {
+  "id": 44,
   "tamil": "alaral",
   "hint": "",
   "english": "scream",
@@ -349,6 +394,7 @@
   "tags": []
  },
  {
+  "id": 45,
   "tamil": "alaru",
   "hint": "-r-, -n-",
   "english": "scream",
@@ -356,6 +402,7 @@
   "tags": []
  },
  {
+  "id": 46,
   "tamil": "ale",
   "hint": "-yr-, -nj-",
   "english": "run around, wander",
@@ -363,6 +410,7 @@
   "tags": []
  },
  {
+  "id": 47,
   "tamil": "alladu",
   "hint": "",
   "english": "or",
@@ -370,6 +418,7 @@
   "tags": []
  },
  {
+  "id": 48,
   "tamil": "aḷavu",
   "hint": "",
   "english": "measurement",
@@ -377,6 +426,7 @@
   "tags": []
  },
  {
+  "id": 49,
   "tamil": "aḷavu saṭṭe",
   "hint": "",
   "english": "model shirt (for measurement)",
@@ -386,6 +436,7 @@
   ]
  },
  {
+  "id": 50,
   "tamil": "aḷuvalagam",
   "hint": "",
   "english": "office",
@@ -395,6 +446,7 @@
   ]
  },
  {
+  "id": 51,
   "tamil": "ambadu",
   "hint": "",
   "english": "fifty",
@@ -404,6 +456,7 @@
   ]
  },
  {
+  "id": 52,
   "tamil": "ame (-kkir-,",
   "hint": "",
   "english": "-cc-) make, set up",
@@ -411,6 +464,7 @@
   "tags": []
  },
  {
+  "id": 53,
   "tamil": "Amerikkaa",
   "hint": "",
   "english": "USA",
@@ -418,6 +472,7 @@
   "tags": []
  },
  {
+  "id": 54,
   "tamil": "ammaa",
   "hint": "",
   "english": "mother",
@@ -427,6 +482,7 @@
   ]
  },
  {
+  "id": 55,
   "tamil": "anda",
   "hint": "",
   "english": "that, those (adj)",
@@ -436,6 +492,7 @@
   ]
  },
  {
+  "id": 56,
   "tamil": "ange",
   "hint": "",
   "english": "there",
@@ -445,6 +502,7 @@
   ]
  },
  {
+  "id": 57,
   "tamil": "aniyaayam",
   "hint": "",
   "english": "unfairness, injustice",
@@ -452,6 +510,7 @@
   "tags": []
  },
  {
+  "id": 58,
   "tamil": "anju",
   "hint": "",
   "english": "five",
@@ -461,6 +520,7 @@
   ]
  },
  {
+  "id": 59,
   "tamil": "anumadi",
   "hint": "",
   "english": "approval, permission",
@@ -468,6 +528,7 @@
   "tags": []
  },
  {
+  "id": 60,
   "tamil": "anuppu",
   "hint": "-r-, -n-",
   "english": "send",
@@ -475,6 +536,7 @@
   "tags": []
  },
  {
+  "id": 61,
   "tamil": "aṇṇan",
   "hint": "",
   "english": "elder brother",
@@ -484,6 +546,7 @@
   ]
  },
  {
+  "id": 62,
   "tamil": "aṇṇekki",
   "hint": "",
   "english": "on that day, then",
@@ -493,6 +556,7 @@
   ]
  },
  {
+  "id": 63,
   "tamil": "apḍi",
   "hint": "",
   "english": "like that, so",
@@ -500,6 +564,7 @@
   "tags": []
  },
  {
+  "id": 64,
   "tamil": "appa",
   "hint": "",
   "english": "then",
@@ -507,6 +572,7 @@
   "tags": []
  },
  {
+  "id": 65,
   "tamil": "appaa",
   "hint": "",
   "english": "father",
@@ -516,6 +582,7 @@
   ]
  },
  {
+  "id": 66,
   "tamil": "appaa ammaa",
   "hint": "",
   "english": "parents",
@@ -525,6 +592,7 @@
   ]
  },
  {
+  "id": 67,
   "tamil": "appḷikeeṣan",
   "hint": "",
   "english": "application",
@@ -532,6 +600,7 @@
   "tags": []
  },
  {
+  "id": 68,
   "tamil": "aranuuru",
   "hint": "",
   "english": "six hundred",
@@ -541,6 +610,7 @@
   ]
  },
  {
+  "id": 69,
   "tamil": "arasaangam",
   "hint": "",
   "english": "government",
@@ -548,6 +618,7 @@
   "tags": []
  },
  {
+  "id": 70,
   "tamil": "are",
   "hint": "",
   "english": "half",
@@ -557,6 +628,7 @@
   ]
  },
  {
+  "id": 71,
   "tamil": "are",
   "hint": "",
   "english": "room",
@@ -566,6 +638,7 @@
   ]
  },
  {
+  "id": 72,
   "tamil": "ariñargaḷ",
   "hint": "",
   "english": "scholars",
@@ -573,6 +646,7 @@
   "tags": []
  },
  {
+  "id": 73,
   "tamil": "arisi",
   "hint": "",
   "english": "rice (uncooked)",
@@ -582,6 +656,7 @@
   ]
  },
  {
+  "id": 74,
   "tamil": "arivu",
   "hint": "",
   "english": "knowledge",
@@ -589,6 +664,7 @@
   "tags": []
  },
  {
+  "id": 75,
   "tamil": "arttam",
   "hint": "",
   "english": "meaning, sense",
@@ -596,6 +672,7 @@
   "tags": []
  },
  {
+  "id": 76,
   "tamil": "aruvadu",
   "hint": "",
   "english": "sixty",
@@ -605,6 +682,7 @@
   ]
  },
  {
+  "id": 77,
   "tamil": "attane",
   "hint": "",
   "english": "that many",
@@ -612,6 +690,7 @@
   "tags": []
  },
  {
+  "id": 78,
   "tamil": "atte",
   "hint": "",
   "english": "aunt",
@@ -621,6 +700,7 @@
   ]
  },
  {
+  "id": 79,
   "tamil": "ava(ḷ)",
   "hint": "",
   "english": "she",
@@ -630,6 +710,7 @@
   ]
  },
  {
+  "id": 80,
   "tamil": "avan",
   "hint": "",
   "english": "he",
@@ -639,6 +720,7 @@
   ]
  },
  {
+  "id": 81,
   "tamil": "avanga(ḷ)",
   "hint": "",
   "english": "they, she (polite)",
@@ -648,6 +730,7 @@
   ]
  },
  {
+  "id": 82,
   "tamil": "avaru",
   "hint": "",
   "english": "he (polite)",
@@ -657,6 +740,7 @@
   ]
  },
  {
+  "id": 83,
   "tamil": "avasiyam",
   "hint": "",
   "english": "necessity, essential",
@@ -664,6 +748,7 @@
   "tags": []
  },
  {
+  "id": 84,
   "tamil": "avḷavu",
   "hint": "",
   "english": "that much, so much",
@@ -671,6 +756,7 @@
   "tags": []
  },
  {
+  "id": 85,
   "tamil": "aynuuru",
   "hint": "",
   "english": "five hundred",
@@ -680,6 +766,7 @@
   ]
  },
  {
+  "id": 86,
   "tamil": "ayppasi",
   "hint": "",
   "english": "the name of the seventh month in the Tamil calendar",
@@ -689,6 +776,7 @@
   ]
  },
  {
+  "id": 87,
   "tamil": "aḻagaana",
   "hint": "",
   "english": "beautiful",
@@ -696,6 +784,7 @@
   "tags": []
  },
  {
+  "id": 88,
   "tamil": "aḻagu",
   "hint": "",
   "english": "beauty",
@@ -703,6 +792,7 @@
   "tags": []
  },
  {
+  "id": 89,
   "tamil": "aḻu",
   "hint": "-r-, -d-",
   "english": "cry, weep",
@@ -710,6 +800,7 @@
   "tags": []
  },
  {
+  "id": 90,
   "tamil": "baanku/bænk",
   "hint": "",
   "english": "bank",
@@ -720,6 +811,7 @@
   ]
  },
  {
+  "id": 91,
   "tamil": "Bangḷadeeṣu",
   "hint": "",
   "english": "Bangladesh",
@@ -727,6 +819,7 @@
   "tags": []
  },
  {
+  "id": 92,
   "tamil": "bas/bassu",
   "hint": "",
   "english": "bus",
@@ -736,6 +829,7 @@
   ]
  },
  {
+  "id": 93,
   "tamil": "bayam/payam",
   "hint": "",
   "english": "fear",
@@ -743,6 +837,7 @@
   "tags": []
  },
  {
+  "id": 94,
   "tamil": "bayangaram/ payangaram",
   "hint": "",
   "english": "something terrible",
@@ -750,6 +845,7 @@
   "tags": []
  },
  {
+  "id": 95,
   "tamil": "biic, biiccu",
   "hint": "",
   "english": "beach",
@@ -759,6 +855,7 @@
   ]
  },
  {
+  "id": 96,
   "tamil": "bi ii",
   "hint": "",
   "english": "B(achelor of) E(ngineering)",
@@ -766,6 +863,7 @@
   "tags": []
  },
  {
+  "id": 97,
   "tamil": "biins",
   "hint": "",
   "english": "beans",
@@ -775,6 +873,7 @@
   ]
  },
  {
+  "id": 98,
   "tamil": "billu",
   "hint": "",
   "english": "bill, invoice",
@@ -784,6 +883,7 @@
   ]
  },
  {
+  "id": 99,
   "tamil": "boorḍu",
   "hint": "",
   "english": "board",
@@ -791,6 +891,7 @@
   "tags": []
  },
  {
+  "id": 100,
   "tamil": "Britiṣ",
   "hint": "",
   "english": "British",
@@ -798,6 +899,7 @@
   "tags": []
  },
  {
+  "id": 101,
   "tamil": "budankkeḻame",
   "hint": "",
   "english": "Wednesday",
@@ -807,6 +909,7 @@
   ]
  },
  {
+  "id": 102,
   "tamil": "caaru",
   "hint": "",
   "english": "juice",
@@ -816,6 +919,7 @@
   ]
  },
  {
+  "id": 103,
   "tamil": "cakkaram",
   "hint": "",
   "english": "wheel",
@@ -825,6 +929,7 @@
   ]
  },
  {
+  "id": 104,
   "tamil": "cakkare",
   "hint": "",
   "english": "sugar",
@@ -834,6 +939,7 @@
   ]
  },
  {
+  "id": 105,
   "tamil": "cappaatti",
   "hint": "",
   "english": "chapati",
@@ -843,6 +949,7 @@
   ]
  },
  {
+  "id": 106,
   "tamil": "carc, carccu",
   "hint": "",
   "english": "church",
@@ -852,6 +959,7 @@
   ]
  },
  {
+  "id": 107,
   "tamil": "caṭni",
   "hint": "",
   "english": "chutney",
@@ -861,6 +969,7 @@
   ]
  },
  {
+  "id": 108,
   "tamil": "cekku",
   "hint": "",
   "english": "cheque",
@@ -870,6 +979,7 @@
   ]
  },
  {
+  "id": 109,
   "tamil": "Cenne",
   "hint": "",
   "english": "Chennai (the capital city of Tamil Nadu)",
@@ -877,6 +987,7 @@
   "tags": []
  },
  {
+  "id": 110,
   "tamil": "Cidambaram",
   "hint": "",
   "english": "Chidambaram (name of a town)",
@@ -884,6 +995,7 @@
   "tags": []
  },
  {
+  "id": 111,
   "tamil": "ciiṭṭukaṭṭu",
   "hint": "",
   "english": "pack of playing cards",
@@ -891,6 +1003,7 @@
   "tags": []
  },
  {
+  "id": 112,
   "tamil": "cinna/sinna",
   "hint": "",
   "english": "small",
@@ -898,6 +1011,7 @@
   "tags": []
  },
  {
+  "id": 113,
   "tamil": "cinnammaa",
   "hint": "",
   "english": "mother's younger sister",
@@ -907,6 +1021,7 @@
   ]
  },
  {
+  "id": 114,
   "tamil": "cirpam",
   "hint": "",
   "english": "sculpture",
@@ -914,6 +1029,7 @@
   "tags": []
  },
  {
+  "id": 115,
   "tamil": "cittappaa",
   "hint": "",
   "english": "father's younger brother",
@@ -923,6 +1039,7 @@
   ]
  },
  {
+  "id": 116,
   "tamil": "citti",
   "hint": "",
   "english": "aunt (mother's younger sister)",
@@ -932,6 +1049,7 @@
   ]
  },
  {
+  "id": 117,
   "tamil": "collu (colr-, conn-)/sollu",
   "hint": "",
   "english": "say",
@@ -939,6 +1057,7 @@
   "tags": []
  },
  {
+  "id": 118,
   "tamil": "cooru/sooru",
   "hint": "",
   "english": "rice",
@@ -948,6 +1067,7 @@
   ]
  },
  {
+  "id": 119,
   "tamil": "Cooḻarkaalam",
   "hint": "",
   "english": "the period of Chola dynasty",
@@ -955,6 +1075,7 @@
   "tags": []
  },
  {
+  "id": 120,
   "tamil": "denam",
   "hint": "",
   "english": "daily",
@@ -964,6 +1085,7 @@
   ]
  },
  {
+  "id": 121,
   "tamil": "doose",
   "hint": "",
   "english": "dosa (a pancake made of fermented rice and black gram flour)",
@@ -973,6 +1095,7 @@
   ]
  },
  {
+  "id": 122,
   "tamil": "duuram",
   "hint": "",
   "english": "distance",
@@ -982,6 +1105,7 @@
   ]
  },
  {
+  "id": 123,
   "tamil": "ḍaaktar",
   "hint": "",
   "english": "doctor",
@@ -991,6 +1115,7 @@
   ]
  },
  {
+  "id": 124,
   "tamil": "ḍaalar",
   "hint": "",
   "english": "US dollar",
@@ -1000,6 +1125,7 @@
   ]
  },
  {
+  "id": 125,
   "tamil": "ḍras",
   "hint": "",
   "english": "garment, dress, clothing",
@@ -1009,6 +1135,7 @@
   ]
  },
  {
+  "id": 126,
   "tamil": "edirpakkam",
   "hint": "",
   "english": "opposite side",
@@ -1018,6 +1145,7 @@
   ]
  },
  {
+  "id": 127,
   "tamil": "edu",
   "hint": "",
   "english": "what (pronoun), which (adj)",
@@ -1027,6 +1155,7 @@
   ]
  },
  {
+  "id": 128,
   "tamil": "eduraa",
   "hint": "",
   "english": "against",
@@ -1034,6 +1163,7 @@
   "tags": []
  },
  {
+  "id": 129,
   "tamil": "eḍadu",
   "hint": "",
   "english": "left (side)",
@@ -1043,6 +1173,7 @@
   ]
  },
  {
+  "id": 130,
   "tamil": "eḍam",
   "hint": "",
   "english": "place, seat",
@@ -1052,6 +1183,7 @@
   ]
  },
  {
+  "id": 131,
   "tamil": "eḍele",
   "hint": "",
   "english": "between, among",
@@ -1061,6 +1193,7 @@
   ]
  },
  {
+  "id": 132,
   "tamil": "eḍu (-kkir-,",
   "hint": "",
   "english": "-tt-) take, pick up",
@@ -1068,6 +1201,7 @@
   "tags": []
  },
  {
+  "id": 133,
   "tamil": "ee si",
   "hint": "",
   "english": "AC (air conditioned)",
@@ -1075,6 +1209,7 @@
   "tags": []
  },
  {
+  "id": 134,
   "tamil": "eeḻu",
   "hint": "",
   "english": "seven",
@@ -1084,6 +1219,7 @@
   ]
  },
  {
+  "id": 135,
   "tamil": "eemaattu",
   "hint": "-r-, -n-",
   "english": "cheat",
@@ -1091,6 +1227,7 @@
   "tags": []
  },
  {
+  "id": 136,
   "tamil": "een",
   "hint": "",
   "english": "why",
@@ -1100,6 +1237,7 @@
   ]
  },
  {
+  "id": 137,
   "tamil": "eer leṭṭar",
   "hint": "",
   "english": "air letter",
@@ -1107,6 +1245,7 @@
   "tags": []
  },
  {
+  "id": 138,
   "tamil": "eeru",
   "hint": "-r-, -n-",
   "english": "climb, get on (a vehicle)",
@@ -1116,6 +1255,7 @@
   ]
  },
  {
+  "id": 139,
   "tamil": "eettukiḍu",
   "hint": "-r-, -ṭṭ-",
   "english": "accept",
@@ -1123,6 +1263,7 @@
   "tags": []
  },
  {
+  "id": 140,
   "tamil": "eettumadi",
   "hint": "",
   "english": "export",
@@ -1132,6 +1273,7 @@
   ]
  },
  {
+  "id": 141,
   "tamil": "eli",
   "hint": "",
   "english": "rat, mouse",
@@ -1141,6 +1283,7 @@
   ]
  },
  {
+  "id": 142,
   "tamil": "ellaam",
   "hint": "",
   "english": "all",
@@ -1148,6 +1291,7 @@
   "tags": []
  },
  {
+  "id": 143,
   "tamil": "ellaarum",
   "hint": "",
   "english": "all (humans)",
@@ -1155,6 +1299,7 @@
   "tags": []
  },
  {
+  "id": 144,
   "tamil": "embadu",
   "hint": "",
   "english": "eighty",
@@ -1164,6 +1309,7 @@
   ]
  },
  {
+  "id": 145,
   "tamil": "en",
   "hint": "",
   "english": "my",
@@ -1173,6 +1319,7 @@
   ]
  },
  {
+  "id": 146,
   "tamil": "enda",
   "hint": "",
   "english": "which (adj)",
@@ -1182,6 +1329,7 @@
   ]
  },
  {
+  "id": 147,
   "tamil": "enga",
   "hint": "",
   "english": "our",
@@ -1191,6 +1339,7 @@
   ]
  },
  {
+  "id": 148,
   "tamil": "enge",
   "hint": "",
   "english": "where",
@@ -1201,6 +1350,7 @@
   ]
  },
  {
+  "id": 149,
   "tamil": "engeyoo",
   "hint": "",
   "english": "somewhere",
@@ -1208,6 +1358,7 @@
   "tags": []
  },
  {
+  "id": 150,
   "tamil": "enna",
   "hint": "",
   "english": "what",
@@ -1217,6 +1368,7 @@
   ]
  },
  {
+  "id": 151,
   "tamil": "eṇṇe",
   "hint": "",
   "english": "oil",
@@ -1226,6 +1378,7 @@
   ]
  },
  {
+  "id": 152,
   "tamil": "eṇṇekki",
   "hint": "",
   "english": "on what day, when",
@@ -1236,6 +1389,7 @@
   ]
  },
  {
+  "id": 153,
   "tamil": "eṇṇuuru",
   "hint": "",
   "english": "eight hundred",
@@ -1245,6 +1399,7 @@
   ]
  },
  {
+  "id": 154,
   "tamil": "epḍi",
   "hint": "",
   "english": "how",
@@ -1254,6 +1409,7 @@
   ]
  },
  {
+  "id": 155,
   "tamil": "eppa",
   "hint": "",
   "english": "when",
@@ -1264,6 +1420,7 @@
   ]
  },
  {
+  "id": 156,
   "tamil": "eppavum",
   "hint": "",
   "english": "always",
@@ -1271,6 +1428,7 @@
   "tags": []
  },
  {
+  "id": 157,
   "tamil": "erakkam",
   "hint": "",
   "english": "pity, sympathy",
@@ -1278,6 +1436,7 @@
   "tags": []
  },
  {
+  "id": 158,
   "tamil": "erakkumadi",
   "hint": "",
   "english": "import (noun)",
@@ -1287,6 +1446,7 @@
   ]
  },
  {
+  "id": 159,
   "tamil": "erakkumadi seyyi",
   "hint": "seyr-, senj-",
   "english": "import (verb)",
@@ -1296,6 +1456,7 @@
   ]
  },
  {
+  "id": 160,
   "tamil": "erangu (-r-,",
   "hint": "",
   "english": "-n-) climb down, get off (a vehicle)",
@@ -1305,6 +1466,7 @@
   ]
  },
  {
+  "id": 161,
   "tamil": "eranuuru",
   "hint": "",
   "english": "two hundred",
@@ -1314,6 +1476,7 @@
   ]
  },
  {
+  "id": 162,
   "tamil": "ere",
   "hint": "-kkir-, -cc-",
   "english": "draw (water from a well)",
@@ -1321,6 +1484,7 @@
   "tags": []
  },
  {
+  "id": 163,
   "tamil": "ericcal",
   "hint": "",
   "english": "annoyance",
@@ -1328,6 +1492,7 @@
   "tags": []
  },
  {
+  "id": 164,
   "tamil": "ettane",
   "hint": "",
   "english": "how many",
@@ -1335,6 +1500,7 @@
   "tags": []
  },
  {
+  "id": 165,
   "tamil": "eṭṭu",
   "hint": "",
   "english": "eight",
@@ -1344,6 +1510,7 @@
   ]
  },
  {
+  "id": 166,
   "tamil": "eva(ḷ)",
   "hint": "",
   "english": "which (female) person",
@@ -1354,6 +1521,7 @@
   ]
  },
  {
+  "id": 167,
   "tamil": "evan",
   "hint": "",
   "english": "which (male) person",
@@ -1364,6 +1532,7 @@
   ]
  },
  {
+  "id": 168,
   "tamil": "evanga(ḷ)",
   "hint": "",
   "english": "which persons",
@@ -1374,6 +1543,7 @@
   ]
  },
  {
+  "id": 169,
   "tamil": "evaru",
   "hint": "",
   "english": "which (male) person (polite)",
@@ -1384,6 +1554,7 @@
   ]
  },
  {
+  "id": 170,
   "tamil": "evḷavu",
   "hint": "",
   "english": "how much",
@@ -1393,6 +1564,7 @@
   ]
  },
  {
+  "id": 171,
   "tamil": "eyḍs",
   "hint": "",
   "english": "AIDS",
@@ -1402,6 +1574,7 @@
   ]
  },
  {
+  "id": 172,
   "tamil": "eḻanuuru",
   "hint": "",
   "english": "seven hundred",
@@ -1411,6 +1584,7 @@
   ]
  },
  {
+  "id": 173,
   "tamil": "eḻudi kuḍu",
   "hint": "-kkir-, -tt-",
   "english": "prescribe",
@@ -1420,6 +1594,7 @@
   ]
  },
  {
+  "id": 174,
   "tamil": "eḻudu",
   "hint": "-r-, -n-",
   "english": "write",
@@ -1427,6 +1602,7 @@
   "tags": []
  },
  {
+  "id": 175,
   "tamil": "eḻuttu",
   "hint": "",
   "english": "writing, letter",
@@ -1434,6 +1610,7 @@
   "tags": []
  },
  {
+  "id": 176,
   "tamil": "eḻuvadu",
   "hint": "",
   "english": "seventy",
@@ -1443,6 +1620,7 @@
   ]
  },
  {
+  "id": 177,
   "tamil": "faaram/paaram",
   "hint": "",
   "english": "form",
@@ -1450,6 +1628,7 @@
   "tags": []
  },
  {
+  "id": 178,
   "tamil": "fayil",
   "hint": "",
   "english": "file",
@@ -1457,6 +1636,7 @@
   "tags": []
  },
  {
+  "id": 179,
   "tamil": "Fraansu",
   "hint": "",
   "english": "France",
@@ -1464,6 +1644,7 @@
   "tags": []
  },
  {
+  "id": 180,
   "tamil": "Frencukkaaran",
   "hint": "",
   "english": "Frenchman",
@@ -1471,6 +1652,7 @@
   "tags": []
  },
  {
+  "id": 181,
   "tamil": "graam",
   "hint": "",
   "english": "gram",
@@ -1478,6 +1660,7 @@
   "tags": []
  },
  {
+  "id": 182,
   "tamil": "haloo",
   "hint": "",
   "english": "hello",
@@ -1487,6 +1670,7 @@
   ]
  },
  {
+  "id": 183,
   "tamil": "Hindi/Indi",
   "hint": "",
   "english": "Hindi",
@@ -1494,6 +1678,7 @@
   "tags": []
  },
  {
+  "id": 184,
   "tamil": "hooṭṭalu/ooṭṭalu",
   "hint": "",
   "english": "hotel",
@@ -1503,6 +1688,7 @@
   ]
  },
  {
+  "id": 185,
   "tamil": "idoo",
   "hint": "",
   "english": "look here, here it is",
@@ -1512,6 +1698,7 @@
   ]
  },
  {
+  "id": 186,
   "tamil": "idu",
   "hint": "",
   "english": "it, this",
@@ -1521,6 +1708,7 @@
   ]
  },
  {
+  "id": 187,
   "tamil": "iduga(ḷ)",
   "hint": "",
   "english": "they (neuter)",
@@ -1530,6 +1718,7 @@
   ]
  },
  {
+  "id": 188,
   "tamil": "iḍli",
   "hint": "",
   "english": "steamed cake made from ground rice and black gram",
@@ -1539,6 +1728,7 @@
   ]
  },
  {
+  "id": 189,
   "tamil": "iiram",
   "hint": "",
   "english": "dampness, wetness",
@@ -1546,6 +1736,7 @@
   "tags": []
  },
  {
+  "id": 190,
   "tamil": "ilakkiyam",
   "hint": "",
   "english": "literature",
@@ -1553,6 +1744,7 @@
   "tags": []
  },
  {
+  "id": 191,
   "tamil": "Ilange",
   "hint": "",
   "english": "Sri Lanka",
@@ -1560,6 +1752,7 @@
   "tags": []
  },
  {
+  "id": 192,
   "tamil": "illaadadu",
   "hint": "",
   "english": "not being, something which is not",
@@ -1567,6 +1760,7 @@
   "tags": []
  },
  {
+  "id": 193,
   "tamil": "illaama",
   "hint": "",
   "english": "without",
@@ -1574,6 +1768,7 @@
   "tags": []
  },
  {
+  "id": 194,
   "tamil": "ille",
   "hint": "",
   "english": "no, not",
@@ -1581,6 +1776,7 @@
   "tags": []
  },
  {
+  "id": 195,
   "tamil": "inda",
   "hint": "",
   "english": "this, these (adj)",
@@ -1590,6 +1786,7 @@
   ]
  },
  {
+  "id": 196,
   "tamil": "Indi/Hindi",
   "hint": "",
   "english": "Hindi",
@@ -1597,6 +1794,7 @@
   "tags": []
  },
  {
+  "id": 197,
   "tamil": "Indiya",
   "hint": "",
   "english": "Indian (adj)",
@@ -1604,6 +1802,7 @@
   "tags": []
  },
  {
+  "id": 198,
   "tamil": "Indiyaa",
   "hint": "",
   "english": "India",
@@ -1611,6 +1810,7 @@
   "tags": []
  },
  {
+  "id": 199,
   "tamil": "inge",
   "hint": "",
   "english": "here",
@@ -1620,6 +1820,7 @@
   ]
  },
  {
+  "id": 200,
   "tamil": "Ingilaandu",
   "hint": "",
   "english": "England",
@@ -1627,6 +1828,7 @@
   "tags": []
  },
  {
+  "id": 201,
   "tamil": "Ingliṣ",
   "hint": "",
   "english": "English",
@@ -1634,6 +1836,7 @@
   "tags": []
  },
  {
+  "id": 202,
   "tamil": "ini",
   "hint": "-kk-, -cc-",
   "english": "be sweet",
@@ -1643,6 +1846,7 @@
   ]
  },
  {
+  "id": 203,
   "tamil": "inippu",
   "hint": "",
   "english": "sweetness",
@@ -1652,6 +1856,7 @@
   ]
  },
  {
+  "id": 204,
   "tamil": "inji",
   "hint": "",
   "english": "ginger",
@@ -1661,6 +1866,7 @@
   ]
  },
  {
+  "id": 205,
   "tamil": "inlaaṇḍ",
   "hint": "",
   "english": "inland letter form",
@@ -1668,6 +1874,7 @@
   "tags": []
  },
  {
+  "id": 206,
   "tamil": "innoru",
   "hint": "",
   "english": "another",
@@ -1675,6 +1882,7 @@
   "tags": []
  },
  {
+  "id": 207,
   "tamil": "innum",
   "hint": "",
   "english": "still, yet",
@@ -1682,6 +1890,7 @@
   "tags": []
  },
  {
+  "id": 208,
   "tamil": "iṇṇekki",
   "hint": "",
   "english": "today",
@@ -1691,6 +1900,7 @@
   ]
  },
  {
+  "id": 209,
   "tamil": "ipḍi",
   "hint": "",
   "english": "like this, in this manner",
@@ -1698,6 +1908,7 @@
   "tags": []
  },
  {
+  "id": 210,
   "tamil": "ipḍipaṭṭa",
   "hint": "",
   "english": "this sort of",
@@ -1705,6 +1916,7 @@
   "tags": []
  },
  {
+  "id": 211,
   "tamil": "ippa",
   "hint": "",
   "english": "now",
@@ -1714,6 +1926,7 @@
   ]
  },
  {
+  "id": 212,
   "tamil": "iru",
   "hint": "-kk-, -nd-",
   "english": "be, have, wait",
@@ -1721,6 +1934,7 @@
   "tags": []
  },
  {
+  "id": 213,
   "tamil": "iruṭṭu (-∅-,",
   "hint": "",
   "english": "-in-) get dark",
@@ -1728,6 +1942,7 @@
   "tags": []
  },
  {
+  "id": 214,
   "tamil": "iruvadu",
   "hint": "",
   "english": "twenty",
@@ -1737,6 +1952,7 @@
   ]
  },
  {
+  "id": 215,
   "tamil": "Ittaali",
   "hint": "",
   "english": "Italy",
@@ -1744,6 +1960,7 @@
   "tags": []
  },
  {
+  "id": 216,
   "tamil": "iva(ḷ)",
   "hint": "",
   "english": "she",
@@ -1753,6 +1970,7 @@
   ]
  },
  {
+  "id": 217,
   "tamil": "ivan",
   "hint": "",
   "english": "he",
@@ -1762,6 +1980,7 @@
   ]
  },
  {
+  "id": 218,
   "tamil": "ivanga(ḷ)",
   "hint": "",
   "english": "they",
@@ -1771,6 +1990,7 @@
   ]
  },
  {
+  "id": 219,
   "tamil": "ivaru",
   "hint": "",
   "english": "he (polite)",
@@ -1780,6 +2000,7 @@
   ]
  },
  {
+  "id": 220,
   "tamil": "ivḷavu",
   "hint": "",
   "english": "this much",
@@ -1787,6 +2008,7 @@
   "tags": []
  },
  {
+  "id": 221,
   "tamil": "iḻu (-kkir-,",
   "hint": "",
   "english": "-tt-) pull",
@@ -1794,6 +2016,7 @@
   "tags": []
  },
  {
+  "id": 222,
   "tamil": "jananga(ḷ)",
   "hint": "",
   "english": "people",
@@ -1803,6 +2026,7 @@
   ]
  },
  {
+  "id": 223,
   "tamil": "Japaan",
   "hint": "",
   "english": "Japan",
@@ -1810,6 +2034,7 @@
   "tags": []
  },
  {
+  "id": 224,
   "tamil": "Jermani",
   "hint": "",
   "english": "Germany",
@@ -1817,6 +2042,7 @@
   "tags": []
  },
  {
+  "id": 225,
   "tamil": "juram",
   "hint": "",
   "english": "fever",
@@ -1826,6 +2052,7 @@
   ]
  },
  {
+  "id": 226,
   "tamil": "juulay",
   "hint": "",
   "english": "July",
@@ -1835,6 +2062,7 @@
   ]
  },
  {
+  "id": 227,
   "tamil": "juun",
   "hint": "",
   "english": "June",
@@ -1844,6 +2072,7 @@
   ]
  },
  {
+  "id": 228,
   "tamil": "juus",
   "hint": "",
   "english": "juice",
@@ -1853,6 +2082,7 @@
   ]
  },
  {
+  "id": 229,
   "tamil": "kaa (-kkir-,",
   "hint": "",
   "english": "-tt-) wait",
@@ -1860,6 +2090,7 @@
   "tags": []
  },
  {
+  "id": 230,
   "tamil": "kaa(y)",
   "hint": "-∅-, -nd-",
   "english": "become heated up, become dry",
@@ -1867,6 +2098,7 @@
   "tags": []
  },
  {
+  "id": 231,
   "tamil": "kaadalan",
   "hint": "",
   "english": "lover (masc)",
@@ -1876,6 +2108,7 @@
   ]
  },
  {
+  "id": 232,
   "tamil": "kaadali",
   "hint": "",
   "english": "lover (fem)",
@@ -1885,6 +2118,7 @@
   ]
  },
  {
+  "id": 233,
   "tamil": "kaaḍu",
   "hint": "kaaṭṭ-",
   "english": "forest, jungle",
@@ -1894,6 +2128,7 @@
   ]
  },
  {
+  "id": 234,
   "tamil": "kaakkaa",
   "hint": "",
   "english": "crow",
@@ -1903,6 +2138,7 @@
   ]
  },
  {
+  "id": 235,
   "tamil": "kaal",
   "hint": "",
   "english": "quarter",
@@ -1912,6 +2148,7 @@
   ]
  },
  {
+  "id": 236,
   "tamil": "kaaleej",
   "hint": "",
   "english": "college",
@@ -1921,6 +2158,7 @@
   ]
  },
  {
+  "id": 237,
   "tamil": "kaalu",
   "hint": "",
   "english": "leg",
@@ -1930,6 +2168,7 @@
   ]
  },
  {
+  "id": 238,
   "tamil": "kaaṇoom",
   "hint": "",
   "english": "not to be found, missing",
@@ -1937,6 +2176,7 @@
   "tags": []
  },
  {
+  "id": 239,
   "tamil": "kaaṇu",
   "hint": "kaangr-, kaṇḍ-",
   "english": "see (restricted to a few object nouns like kanavu)",
@@ -1944,6 +2184,7 @@
   "tags": []
  },
  {
+  "id": 240,
   "tamil": "kaapi",
   "hint": "",
   "english": "coffee",
@@ -1953,6 +2194,7 @@
   ]
  },
  {
+  "id": 241,
   "tamil": "kaaram",
   "hint": "",
   "english": "hotness, pungency",
@@ -1962,6 +2204,7 @@
   ]
  },
  {
+  "id": 242,
   "tamil": "kaaraṇam",
   "hint": "",
   "english": "reason",
@@ -1969,6 +2212,7 @@
   "tags": []
  },
  {
+  "id": 243,
   "tamil": "kaaru",
   "hint": "",
   "english": "car",
@@ -1978,6 +2222,7 @@
   ]
  },
  {
+  "id": 244,
   "tamil": "kaarttige",
   "hint": "",
   "english": "the name of the eighth month in the Tamil calendar",
@@ -1987,6 +2232,7 @@
   ]
  },
  {
+  "id": 245,
   "tamil": "kaattiru",
   "hint": "-kk-, -nd-",
   "english": "wait",
@@ -1994,6 +2240,7 @@
   "tags": []
  },
  {
+  "id": 246,
   "tamil": "kacceeri",
   "hint": "",
   "english": "concert, recital",
@@ -2001,6 +2248,7 @@
   "tags": []
  },
  {
+  "id": 247,
   "tamil": "kadavu",
   "hint": "",
   "english": "door",
@@ -2010,6 +2258,7 @@
   ]
  },
  {
+  "id": 248,
   "tamil": "kade",
   "hint": "",
   "english": "story",
@@ -2017,6 +2266,7 @@
   "tags": []
  },
  {
+  "id": 249,
   "tamil": "kaḍalkare",
   "hint": "",
   "english": "beach, sea shore",
@@ -2027,6 +2277,7 @@
   ]
  },
  {
+  "id": 250,
   "tamil": "kaḍe",
   "hint": "",
   "english": "shop",
@@ -2037,6 +2288,7 @@
   ]
  },
  {
+  "id": 251,
   "tamil": "kaḍekkaaran",
   "hint": "",
   "english": "shopkeeper",
@@ -2044,6 +2296,7 @@
   "tags": []
  },
  {
+  "id": 252,
   "tamil": "kaḍesi",
   "hint": "",
   "english": "end",
@@ -2051,6 +2304,7 @@
   "tags": []
  },
  {
+  "id": 253,
   "tamil": "kaḍesile",
   "hint": "",
   "english": "finally",
@@ -2058,6 +2312,7 @@
   "tags": []
  },
  {
+  "id": 254,
   "tamil": "kalainigaḻcci/ kale-",
   "hint": "",
   "english": "cultural programme",
@@ -2065,6 +2320,7 @@
   "tags": []
  },
  {
+  "id": 255,
   "tamil": "kalandukiḍu",
   "hint": "-r-, -ṭṭ-",
   "english": "take part",
@@ -2072,6 +2328,7 @@
   "tags": []
  },
  {
+  "id": 256,
   "tamil": "Kalkattaa",
   "hint": "",
   "english": "Calcutta",
@@ -2079,6 +2336,7 @@
   "tags": []
  },
  {
+  "id": 257,
   "tamil": "kalyaaṇam",
   "hint": "",
   "english": "marriage, marriage function, married life",
@@ -2086,6 +2344,7 @@
   "tags": []
  },
  {
+  "id": 258,
   "tamil": "kalyaaṇam paṇṇu (-r-,",
   "hint": "",
   "english": "marry -n-)",
@@ -2093,6 +2352,7 @@
   "tags": []
  },
  {
+  "id": 259,
   "tamil": "kaḷeppaa",
   "hint": "",
   "english": "tired",
@@ -2102,6 +2362,7 @@
   ]
  },
  {
+  "id": 260,
   "tamil": "kaḷeppu",
   "hint": "",
   "english": "tiredness",
@@ -2111,6 +2372,7 @@
   ]
  },
  {
+  "id": 261,
   "tamil": "kaḷḷu",
   "hint": "",
   "english": "toddy",
@@ -2120,6 +2382,7 @@
   ]
  },
  {
+  "id": 262,
   "tamil": "kampeni",
   "hint": "",
   "english": "company, firm",
@@ -2127,6 +2390,7 @@
   "tags": []
  },
  {
+  "id": 263,
   "tamil": "kana",
   "hint": "",
   "english": "a lot of, many",
@@ -2134,6 +2398,7 @@
   "tags": []
  },
  {
+  "id": 264,
   "tamil": "kanam",
   "hint": "",
   "english": "heaviness",
@@ -2141,6 +2406,7 @@
   "tags": []
  },
  {
+  "id": 265,
   "tamil": "kanavu",
   "hint": "",
   "english": "dream",
@@ -2148,6 +2414,7 @@
   "tags": []
  },
  {
+  "id": 266,
   "tamil": "kanavu kaaṇu",
   "hint": "kaangr-, kaṇḍ-",
   "english": "have a dream",
@@ -2155,6 +2422,7 @@
   "tags": []
  },
  {
+  "id": 267,
   "tamil": "kannam",
   "hint": "",
   "english": "cheek",
@@ -2164,6 +2432,7 @@
   ]
  },
  {
+  "id": 268,
   "tamil": "Kanniyaakumari",
   "hint": "",
   "english": "Kanya Kumari/ Cape Comorin",
@@ -2171,6 +2440,7 @@
   "tags": []
  },
  {
+  "id": 269,
   "tamil": "kaṇakku",
   "hint": "",
   "english": "calculation, account",
@@ -2180,6 +2450,7 @@
   ]
  },
  {
+  "id": 270,
   "tamil": "kaṇavan",
   "hint": "",
   "english": "husband",
@@ -2189,6 +2460,7 @@
   ]
  },
  {
+  "id": 271,
   "tamil": "kaṇḍa",
   "hint": "",
   "english": "any (indiscriminately) (lit. that you see)",
@@ -2196,6 +2468,7 @@
   "tags": []
  },
  {
+  "id": 272,
   "tamil": "kaṇḍakṭar",
   "hint": "",
   "english": "bus conductor",
@@ -2205,6 +2478,7 @@
   ]
  },
  {
+  "id": 273,
   "tamil": "kaṇṇu",
   "hint": "",
   "english": "eye",
@@ -2214,6 +2488,7 @@
   ]
  },
  {
+  "id": 274,
   "tamil": "kaṇṇukkuṭṭi",
   "hint": "",
   "english": "calf",
@@ -2223,6 +2498,7 @@
   ]
  },
  {
+  "id": 275,
   "tamil": "kappal",
   "hint": "",
   "english": "ship",
@@ -2232,6 +2508,7 @@
   ]
  },
  {
+  "id": 276,
   "tamil": "karaṇṭ",
   "hint": "",
   "english": "electricity, power",
@@ -2239,6 +2516,7 @@
   "tags": []
  },
  {
+  "id": 277,
   "tamil": "karaḍi",
   "hint": "",
   "english": "bear",
@@ -2248,6 +2526,7 @@
   ]
  },
  {
+  "id": 278,
   "tamil": "kari",
   "hint": "",
   "english": "meat",
@@ -2257,6 +2536,7 @@
   ]
  },
  {
+  "id": 279,
   "tamil": "karumbu",
   "hint": "",
   "english": "sugar cane",
@@ -2266,6 +2546,7 @@
   ]
  },
  {
+  "id": 280,
   "tamil": "karuttu",
   "hint": "",
   "english": "opinion",
@@ -2273,6 +2554,7 @@
   "tags": []
  },
  {
+  "id": 281,
   "tamil": "kasa",
   "hint": "-kk-, -nd-",
   "english": "be bitter, have a bitter taste",
@@ -2282,6 +2564,7 @@
   ]
  },
  {
+  "id": 282,
   "tamil": "kasappu",
   "hint": "",
   "english": "bitterness",
@@ -2291,6 +2574,7 @@
   ]
  },
  {
+  "id": 283,
   "tamil": "kaṣṭam",
   "hint": "",
   "english": "difficulty, suffering",
@@ -2298,6 +2582,7 @@
   "tags": []
  },
  {
+  "id": 284,
   "tamil": "kattarikkaa(y)",
   "hint": "",
   "english": "brinjal, aubergine, egg plant",
@@ -2307,6 +2592,7 @@
   ]
  },
  {
+  "id": 285,
   "tamil": "kaṭṭaayam",
   "hint": "",
   "english": "certainty, certainly",
@@ -2314,6 +2600,7 @@
   "tags": []
  },
  {
+  "id": 286,
   "tamil": "kaṭṭu",
   "hint": "-r-, -n-",
   "english": "fasten, tie, pay",
@@ -2323,6 +2610,7 @@
   ]
  },
  {
+  "id": 287,
   "tamil": "kaṭṭuppaaḍu",
   "hint": "",
   "english": "control",
@@ -2330,6 +2618,7 @@
   "tags": []
  },
  {
+  "id": 288,
   "tamil": "kaṭṭure",
   "hint": "",
   "english": "essay",
@@ -2337,6 +2626,7 @@
   "tags": []
  },
  {
+  "id": 289,
   "tamil": "kavale",
   "hint": "",
   "english": "sorrow, concern",
@@ -2344,6 +2634,7 @@
   "tags": []
  },
  {
+  "id": 290,
   "tamil": "kavaru",
   "hint": "",
   "english": "envelope, cover",
@@ -2351,6 +2642,7 @@
   "tags": []
  },
  {
+  "id": 291,
   "tamil": "kayiru",
   "hint": "",
   "english": "rope",
@@ -2358,6 +2650,7 @@
   "tags": []
  },
  {
+  "id": 292,
   "tamil": "kayyeḻuttu",
   "hint": "",
   "english": "handwriting, signature",
@@ -2365,6 +2658,7 @@
   "tags": []
  },
  {
+  "id": 293,
   "tamil": "kayyi",
   "hint": "",
   "english": "hand",
@@ -2374,6 +2668,7 @@
   ]
  },
  {
+  "id": 294,
   "tamil": "kaḻi",
   "hint": "-kkir-,-cc-",
   "english": "subtract",
@@ -2381,6 +2676,7 @@
   "tags": []
  },
  {
+  "id": 295,
   "tamil": "kaḻude",
   "hint": "",
   "english": "donkey",
@@ -2390,6 +2686,7 @@
   ]
  },
  {
+  "id": 296,
   "tamil": "kaḻuvu",
   "hint": "-r-, -n-",
   "english": "wash",
@@ -2397,6 +2694,7 @@
   "tags": []
  },
  {
+  "id": 297,
   "tamil": "keḍe",
   "hint": "-kk-, -cc-",
   "english": "get, be available (with dative subject)",
@@ -2404,6 +2702,7 @@
   "tags": []
  },
  {
+  "id": 298,
   "tamil": "keeḷu",
   "hint": "keekkir-, keeṭṭ-",
   "english": "ask, ask for; hear, listen; work, be effective (e.g. a medicine)",
@@ -2411,6 +2710,7 @@
   "tags": []
  },
  {
+  "id": 299,
   "tamil": "keeḷvi",
   "hint": "",
   "english": "question",
@@ -2418,6 +2718,7 @@
   "tags": []
  },
  {
+  "id": 300,
   "tamil": "keeḷvipaḍu",
   "hint": "-r-, -ṭṭ-",
   "english": "hear about, hear tell",
@@ -2425,6 +2726,7 @@
   "tags": []
  },
  {
+  "id": 301,
   "tamil": "keeppe",
   "hint": "",
   "english": "millet",
@@ -2432,6 +2734,7 @@
   "tags": []
  },
  {
+  "id": 302,
   "tamil": "keḷambu",
   "hint": "-r-, -n-",
   "english": "start, set out, leave",
@@ -2439,6 +2742,7 @@
   "tags": []
  },
  {
+  "id": 303,
   "tamil": "keṇaru",
   "hint": "",
   "english": "well",
@@ -2446,6 +2750,7 @@
   "tags": []
  },
  {
+  "id": 304,
   "tamil": "keṭṭikkaaran",
   "hint": "",
   "english": "clever person (masc)",
@@ -2455,6 +2760,7 @@
   ]
  },
  {
+  "id": 305,
   "tamil": "keṭṭikkaari",
   "hint": "",
   "english": "clever person (fem)",
@@ -2464,6 +2770,7 @@
   ]
  },
  {
+  "id": 306,
   "tamil": "keṭṭupoo",
   "hint": "-r-,-n-",
   "english": "be ruined",
@@ -2471,6 +2778,7 @@
   "tags": []
  },
  {
+  "id": 307,
   "tamil": "keḻame",
   "hint": "",
   "english": "day of the week",
@@ -2480,6 +2788,7 @@
   ]
  },
  {
+  "id": 308,
   "tamil": "keḻangu",
   "hint": "",
   "english": "potato curry, root vegetable",
@@ -2489,6 +2798,7 @@
   ]
  },
  {
+  "id": 309,
   "tamil": "kiiḻe",
   "hint": "",
   "english": "down, below",
@@ -2496,6 +2806,7 @@
   "tags": []
  },
  {
+  "id": 310,
   "tamil": "kiloo",
   "hint": "",
   "english": "kilogram",
@@ -2503,6 +2814,7 @@
   "tags": []
  },
  {
+  "id": 311,
   "tamil": "kiloomiiṭṭar",
   "hint": "",
   "english": "kilometre",
@@ -2510,6 +2822,7 @@
   "tags": []
  },
  {
+  "id": 312,
   "tamil": "kiḷi",
   "hint": "",
   "english": "parrot",
@@ -2519,6 +2832,7 @@
   ]
  },
  {
+  "id": 313,
   "tamil": "kiraamam",
   "hint": "",
   "english": "village",
@@ -2528,6 +2842,7 @@
   ]
  },
  {
+  "id": 314,
   "tamil": "kiṭṭattaṭṭa",
   "hint": "",
   "english": "about, approximately",
@@ -2535,6 +2850,7 @@
   "tags": []
  },
  {
+  "id": 315,
   "tamil": "kiḻi",
   "hint": "-y-, -nj-",
   "english": "tear (intransitive, and hence with neuter subects only)",
@@ -2542,6 +2858,7 @@
   "tags": []
  },
  {
+  "id": 316,
   "tamil": "klinik",
   "hint": "",
   "english": "clinic (where one consults a doctor)",
@@ -2551,6 +2868,7 @@
   ]
  },
  {
+  "id": 317,
   "tamil": "koṇḍuvaa",
   "hint": "-varr-, -vand-",
   "english": "bring",
@@ -2558,6 +2876,7 @@
   "tags": []
  },
  {
+  "id": 318,
   "tamil": "kodi (-kk-,",
   "hint": "",
   "english": "-cc-) boil (intransitive)",
@@ -2567,6 +2886,7 @@
   ]
  },
  {
+  "id": 319,
   "tamil": "kodikka vay (vakkir-,",
   "hint": "",
   "english": "boil (transitive), vacc-) make boil",
@@ -2576,6 +2896,7 @@
   ]
  },
  {
+  "id": 320,
   "tamil": "koḍale pera- ṭṭikiṭṭuvaa",
   "hint": "varr-, vand-",
   "english": "feel nauseous",
@@ -2585,6 +2906,7 @@
   ]
  },
  {
+  "id": 321,
   "tamil": "koḍalu",
   "hint": "",
   "english": "intestine",
@@ -2594,6 +2916,7 @@
   ]
  },
  {
+  "id": 322,
   "tamil": "koḍam",
   "hint": "",
   "english": "pot",
@@ -2601,6 +2924,7 @@
   "tags": []
  },
  {
+  "id": 323,
   "tamil": "koḍumepaḍuttu",
   "hint": "-r-,-n-",
   "english": "ill-treat, make suffer",
@@ -2608,6 +2932,7 @@
   "tags": []
  },
  {
+  "id": 324,
   "tamil": "kollu",
   "hint": "kolr-, koṇṇ-",
   "english": "kill",
@@ -2615,6 +2940,7 @@
   "tags": []
  },
  {
+  "id": 325,
   "tamil": "koḷam",
   "hint": "",
   "english": "irrigation tank or lake",
@@ -2624,6 +2950,7 @@
   ]
  },
  {
+  "id": 326,
   "tamil": "konjam",
   "hint": "",
   "english": "a little, some, somewhat",
@@ -2631,6 +2958,7 @@
   "tags": []
  },
  {
+  "id": 327,
   "tamil": "koṇapaḍuttu",
   "hint": "-r-, -n-",
   "english": "cure, treat",
@@ -2640,6 +2968,7 @@
   ]
  },
  {
+  "id": 328,
   "tamil": "koobam",
   "hint": "",
   "english": "anger",
@@ -2647,6 +2976,7 @@
   "tags": []
  },
  {
+  "id": 329,
   "tamil": "koodume",
   "hint": "",
   "english": "wheat",
@@ -2656,6 +2986,7 @@
   ]
  },
  {
+  "id": 330,
   "tamil": "kooḍi",
   "hint": "",
   "english": "crore, ten million",
@@ -2665,6 +2996,7 @@
   ]
  },
  {
+  "id": 331,
   "tamil": "kooḍikaṇakkaa",
   "hint": "",
   "english": "in crores, in tens of millions",
@@ -2672,6 +3004,7 @@
   "tags": []
  },
  {
+  "id": 332,
   "tamil": "kooḍu",
   "hint": "",
   "english": "line, stripe",
@@ -2679,6 +3012,7 @@
   "tags": []
  },
  {
+  "id": 333,
   "tamil": "kooṭṭu",
   "hint": "",
   "english": "coat, jacket",
@@ -2688,6 +3022,7 @@
   ]
  },
  {
+  "id": 334,
   "tamil": "kooyil",
   "hint": "",
   "english": "temple",
@@ -2697,6 +3032,7 @@
   ]
  },
  {
+  "id": 335,
   "tamil": "kooḻi",
   "hint": "",
   "english": "hen, fowl",
@@ -2706,6 +3042,7 @@
   ]
  },
  {
+  "id": 336,
   "tamil": "korangu",
   "hint": "",
   "english": "monkey",
@@ -2715,6 +3052,7 @@
   ]
  },
  {
+  "id": 337,
   "tamil": "kore",
   "hint": "",
   "english": "shortage, lack",
@@ -2722,6 +3060,7 @@
   "tags": []
  },
  {
+  "id": 338,
   "tamil": "kore (-∅-,",
   "hint": "",
   "english": "-nj-) diminish, lessen",
@@ -2729,6 +3068,7 @@
   "tags": []
  },
  {
+  "id": 339,
   "tamil": "kosu",
   "hint": "",
   "english": "mosquito",
@@ -2738,6 +3078,7 @@
   ]
  },
  {
+  "id": 340,
   "tamil": "koḻaa(y)",
   "hint": "",
   "english": "tap, faucet",
@@ -2745,6 +3086,7 @@
   "tags": []
  },
  {
+  "id": 341,
   "tamil": "koḻande",
   "hint": "",
   "english": "child",
@@ -2754,6 +3096,7 @@
   ]
  },
  {
+  "id": 342,
   "tamil": "krikeṭ",
   "hint": "",
   "english": "cricket",
@@ -2761,6 +3104,7 @@
   "tags": []
  },
  {
+  "id": 343,
   "tamil": "kristumas",
   "hint": "",
   "english": "Christmas",
@@ -2768,6 +3112,7 @@
   "tags": []
  },
  {
+  "id": 344,
   "tamil": "kristumas taattaa",
   "hint": "",
   "english": "Father Christmas",
@@ -2777,6 +3122,7 @@
   ]
  },
  {
+  "id": 345,
   "tamil": "kudi (-kkir-,",
   "hint": "",
   "english": "-cc-) jump",
@@ -2784,6 +3130,7 @@
   "tags": []
  },
  {
+  "id": 346,
   "tamil": "kudire",
   "hint": "",
   "english": "horse",
@@ -2793,6 +3140,7 @@
   ]
  },
  {
+  "id": 347,
   "tamil": "kuḍi (-kkir-,",
   "hint": "",
   "english": "-cc-) drink",
@@ -2802,6 +3150,7 @@
   ]
  },
  {
+  "id": 348,
   "tamil": "kuḍu (-kkir-,",
   "hint": "",
   "english": "-tt-) give",
@@ -2809,6 +3158,7 @@
   "tags": []
  },
  {
+  "id": 349,
   "tamil": "kuḍumbam",
   "hint": "",
   "english": "family",
@@ -2818,6 +3168,7 @@
   ]
  },
  {
+  "id": 350,
   "tamil": "Kumbakooṇam",
   "hint": "",
   "english": "name of a town",
@@ -2827,6 +3178,7 @@
   ]
  },
  {
+  "id": 351,
   "tamil": "kuni",
   "hint": "-r-, -nj-",
   "english": "bend down",
@@ -2834,6 +3186,7 @@
   "tags": []
  },
  {
+  "id": 352,
   "tamil": "kunju",
   "hint": "",
   "english": "young one (generally of birds)",
@@ -2843,6 +3196,7 @@
   ]
  },
  {
+  "id": 353,
   "tamil": "kurukku teru",
   "hint": "",
   "english": "cross street",
@@ -2852,6 +3206,7 @@
   ]
  },
  {
+  "id": 354,
   "tamil": "kurukku vaḻi",
   "hint": "",
   "english": "short cut",
@@ -2859,6 +3214,7 @@
   "tags": []
  },
  {
+  "id": 355,
   "tamil": "kurumaa",
   "hint": "",
   "english": "thick spiced sauce with potato and other vegetables or meat",
@@ -2868,6 +3224,7 @@
   ]
  },
  {
+  "id": 356,
   "tamil": "kuṣi",
   "hint": "",
   "english": "jollity, bubbling enthusiasm",
@@ -2875,6 +3232,7 @@
   "tags": []
  },
  {
+  "id": 357,
   "tamil": "kuṭṭe",
   "hint": "",
   "english": "short(ness)",
@@ -2882,6 +3240,7 @@
   "tags": []
  },
  {
+  "id": 358,
   "tamil": "kuṭṭi",
   "hint": "",
   "english": "child, young of an animal",
@@ -2892,6 +3251,7 @@
   ]
  },
  {
+  "id": 359,
   "tamil": "kuuḍa",
   "hint": "",
   "english": "even",
@@ -2899,6 +3259,7 @@
   "tags": []
  },
  {
+  "id": 360,
   "tamil": "kuuḍaadu",
   "hint": "",
   "english": "must not",
@@ -2906,6 +3267,7 @@
   "tags": []
  },
  {
+  "id": 361,
   "tamil": "kuuḍu (-r-,",
   "hint": "",
   "english": "-n-) gather, come together, meet",
@@ -2913,6 +3275,7 @@
   "tags": []
  },
  {
+  "id": 362,
   "tamil": "kuuḍum",
   "hint": "",
   "english": "can, be possible",
@@ -2920,6 +3283,7 @@
   "tags": []
  },
  {
+  "id": 363,
   "tamil": "kuupḍu (-r-,",
   "hint": "",
   "english": "-ṭ-) call, invite",
@@ -2927,6 +3291,7 @@
   "tags": []
  },
  {
+  "id": 364,
   "tamil": "kuuṭṭam",
   "hint": "",
   "english": "crowd, meeting",
@@ -2934,6 +3299,7 @@
   "tags": []
  },
  {
+  "id": 365,
   "tamil": "kuuṭṭikiṭṭuvaa",
   "hint": "-varr-, -vand-",
   "english": "bring along",
@@ -2941,6 +3307,7 @@
   "tags": []
  },
  {
+  "id": 366,
   "tamil": "laaḍj",
   "hint": "",
   "english": "lodge, modest hotel",
@@ -2950,6 +3317,7 @@
   ]
  },
  {
+  "id": 367,
   "tamil": "laari",
   "hint": "",
   "english": "lorry, truck",
@@ -2959,6 +3327,7 @@
   ]
  },
  {
+  "id": 368,
   "tamil": "Laṇḍan",
   "hint": "",
   "english": "London",
@@ -2966,6 +3335,7 @@
   "tags": []
  },
  {
+  "id": 369,
   "tamil": "laṭcam",
   "hint": "",
   "english": "lakh, 100,000",
@@ -2975,6 +3345,7 @@
   ]
  },
  {
+  "id": 370,
   "tamil": "leesaa",
   "hint": "",
   "english": "slightly",
@@ -2982,6 +3353,7 @@
   "tags": []
  },
  {
+  "id": 371,
   "tamil": "leesu",
   "hint": "",
   "english": "light (in weight), easy",
@@ -2989,6 +3361,7 @@
   "tags": []
  },
  {
+  "id": 372,
   "tamil": "liṭṭar",
   "hint": "",
   "english": "litre",
@@ -2996,6 +3369,7 @@
   "tags": []
  },
  {
+  "id": 373,
   "tamil": "maadiri",
   "hint": "",
   "english": "manner; like, as, as if",
@@ -3003,6 +3377,7 @@
   "tags": []
  },
  {
+  "id": 374,
   "tamil": "maaḍi viiḍu",
   "hint": "",
   "english": "storeyed house",
@@ -3012,6 +3387,7 @@
   ]
  },
  {
+  "id": 375,
   "tamil": "maaḍu",
   "hint": "maaṭṭ-",
   "english": "ox, any bovine creature",
@@ -3021,6 +3397,7 @@
   ]
  },
  {
+  "id": 376,
   "tamil": "maale/maalay",
   "hint": "",
   "english": "afternoon",
@@ -3030,6 +3407,7 @@
   ]
  },
  {
+  "id": 377,
   "tamil": "maamaa",
   "hint": "",
   "english": "uncle",
@@ -3039,6 +3417,7 @@
   ]
  },
  {
+  "id": 378,
   "tamil": "maambaḻam",
   "hint": "",
   "english": "mango",
@@ -3048,6 +3427,7 @@
   ]
  },
  {
+  "id": 379,
   "tamil": "maamuul",
   "hint": "",
   "english": "bribe",
@@ -3055,6 +3435,7 @@
   "tags": []
  },
  {
+  "id": 380,
   "tamil": "maangaa(y)",
   "hint": "",
   "english": "mango (unripe)",
@@ -3064,6 +3445,7 @@
   ]
  },
  {
+  "id": 381,
   "tamil": "maanu",
   "hint": "",
   "english": "deer",
@@ -3073,6 +3455,7 @@
   ]
  },
  {
+  "id": 382,
   "tamil": "maaṇavan",
   "hint": "",
   "english": "student (male)",
@@ -3082,6 +3465,7 @@
   ]
  },
  {
+  "id": 383,
   "tamil": "maaṇavi",
   "hint": "",
   "english": "student (female)",
@@ -3091,6 +3475,7 @@
   ]
  },
  {
+  "id": 384,
   "tamil": "maargaḻi",
   "hint": "",
   "english": "the name of the ninth month in the Tamil calendar",
@@ -3100,6 +3485,7 @@
   ]
  },
  {
+  "id": 385,
   "tamil": "Maariyamman",
   "hint": "",
   "english": "goddess of rain",
@@ -3107,6 +3493,7 @@
   "tags": []
  },
  {
+  "id": 386,
   "tamil": "maark",
   "hint": "",
   "english": "mark",
@@ -3114,6 +3501,7 @@
   "tags": []
  },
  {
+  "id": 387,
   "tamil": "maaru",
   "hint": "-r-, -n-",
   "english": "change (intransitive)",
@@ -3121,6 +3509,7 @@
   "tags": []
  },
  {
+  "id": 388,
   "tamil": "maasam",
   "hint": "",
   "english": "month",
@@ -3130,6 +3519,7 @@
   ]
  },
  {
+  "id": 389,
   "tamil": "maasi",
   "hint": "",
   "english": "the name of the eleventh month in the Tamil calendar",
@@ -3139,6 +3529,7 @@
   ]
  },
  {
+  "id": 390,
   "tamil": "maattire",
   "hint": "",
   "english": "tablet",
@@ -3148,6 +3539,7 @@
   ]
  },
  {
+  "id": 391,
   "tamil": "maattu",
   "hint": "-r-, -n-",
   "english": "change (transitive)",
@@ -3155,6 +3547,7 @@
   "tags": []
  },
  {
+  "id": 392,
   "tamil": "maaṭṭ-",
   "hint": "",
   "english": "will not",
@@ -3162,6 +3555,7 @@
   "tags": []
  },
  {
+  "id": 393,
   "tamil": "maaṭṭukkari",
   "hint": "",
   "english": "beef",
@@ -3171,6 +3565,7 @@
   ]
  },
  {
+  "id": 394,
   "tamil": "maavu",
   "hint": "",
   "english": "flour",
@@ -3180,6 +3575,7 @@
   ]
  },
  {
+  "id": 395,
   "tamil": "maayamaa",
   "hint": "",
   "english": "without a trace",
@@ -3187,6 +3583,7 @@
   "tags": []
  },
  {
+  "id": 396,
   "tamil": "maddiyatara",
   "hint": "",
   "english": "middle-class",
@@ -3194,6 +3591,7 @@
   "tags": []
  },
  {
+  "id": 397,
   "tamil": "Madure",
   "hint": "",
   "english": "Madurai, a major city in Tamil Nadu",
@@ -3203,6 +3601,7 @@
   ]
  },
  {
+  "id": 398,
   "tamil": "madyaanam",
   "hint": "",
   "english": "afternoon (from noon till about p.m.)",
@@ -3212,6 +3611,7 @@
   ]
  },
  {
+  "id": 399,
   "tamil": "maḍamaḍa",
   "hint": "",
   "english": "onomatopoeic word for speed",
@@ -3219,6 +3619,7 @@
   "tags": []
  },
  {
+  "id": 400,
   "tamil": "maga(ḷ)",
   "hint": "",
   "english": "daughter",
@@ -3228,6 +3629,7 @@
   ]
  },
  {
+  "id": 401,
   "tamil": "magan",
   "hint": "",
   "english": "son",
@@ -3237,6 +3639,7 @@
   ]
  },
  {
+  "id": 402,
   "tamil": "magiḻcci",
   "hint": "",
   "english": "happiness",
@@ -3244,6 +3647,7 @@
   "tags": []
  },
  {
+  "id": 403,
   "tamil": "makkaḷ",
   "hint": "",
   "english": "people",
@@ -3253,6 +3657,7 @@
   ]
  },
  {
+  "id": 404,
   "tamil": "Malayaaḷam",
   "hint": "",
   "english": "Malayalam",
@@ -3260,6 +3665,7 @@
   "tags": []
  },
  {
+  "id": 405,
   "tamil": "Malayaaḷi",
   "hint": "",
   "english": "Malayalee",
@@ -3267,6 +3673,7 @@
   "tags": []
  },
  {
+  "id": 406,
   "tamil": "Maleṣiyaa",
   "hint": "",
   "english": "Malaysia",
@@ -3274,6 +3681,7 @@
   "tags": []
  },
  {
+  "id": 407,
   "tamil": "manappaanme",
   "hint": "",
   "english": "attitude",
@@ -3281,6 +3689,7 @@
   "tags": []
  },
  {
+  "id": 408,
   "tamil": "manastaabam",
   "hint": "",
   "english": "difference of mind, misunderstanding",
@@ -3288,6 +3697,7 @@
   "tags": []
  },
  {
+  "id": 409,
   "tamil": "manasu",
   "hint": "",
   "english": "mind, heart",
@@ -3295,6 +3705,7 @@
   "tags": []
  },
  {
+  "id": 410,
   "tamil": "mandiri",
   "hint": "",
   "english": "minister",
@@ -3302,6 +3713,7 @@
   "tags": []
  },
  {
+  "id": 411,
   "tamil": "manevi",
   "hint": "",
   "english": "wife",
@@ -3311,6 +3723,7 @@
   ]
  },
  {
+  "id": 412,
   "tamil": "manni",
   "hint": "-kkir-, -cc-",
   "english": "excuse, forgive, pardon",
@@ -3320,6 +3733,7 @@
   ]
  },
  {
+  "id": 413,
   "tamil": "mannippu",
   "hint": "",
   "english": "forgiveness, pardon",
@@ -3329,6 +3743,7 @@
   ]
  },
  {
+  "id": 414,
   "tamil": "manram",
   "hint": "",
   "english": "hall, auditorium",
@@ -3336,6 +3751,7 @@
   "tags": []
  },
  {
+  "id": 415,
   "tamil": "maṇi",
   "hint": "",
   "english": "hour, time",
@@ -3345,6 +3761,7 @@
   ]
  },
  {
+  "id": 416,
   "tamil": "mara",
   "hint": "-kkir-, -nd-",
   "english": "forget",
@@ -3352,6 +3769,7 @@
   "tags": []
  },
  {
+  "id": 417,
   "tamil": "maram",
   "hint": "",
   "english": "tree, wood",
@@ -3361,6 +3779,7 @@
   ]
  },
  {
+  "id": 418,
   "tamil": "mare",
   "hint": "-r-, -nj-",
   "english": "disappear",
@@ -3368,6 +3787,7 @@
   "tags": []
  },
  {
+  "id": 419,
   "tamil": "marundu",
   "hint": "",
   "english": "medicine, pharmaceuticals",
@@ -3377,6 +3797,7 @@
   ]
  },
  {
+  "id": 420,
   "tamil": "marundu kaḍe",
   "hint": "",
   "english": "pharmacy",
@@ -3386,6 +3807,7 @@
   ]
  },
  {
+  "id": 421,
   "tamil": "maruttuvam",
   "hint": "",
   "english": "medical practice, medical treatment",
@@ -3395,6 +3817,7 @@
   ]
  },
  {
+  "id": 422,
   "tamil": "masaalaa",
   "hint": "",
   "english": "spice, curry made of potatoes and ground spices",
@@ -3404,6 +3827,7 @@
   ]
  },
  {
+  "id": 423,
   "tamil": "masaalaa vaḍe",
   "hint": "",
   "english": "savoury snack made of yellow split pea flour and deep fried",
@@ -3413,6 +3837,7 @@
   ]
  },
  {
+  "id": 424,
   "tamil": "matta",
   "hint": "",
   "english": "other",
@@ -3420,6 +3845,7 @@
   "tags": []
  },
  {
+  "id": 425,
   "tamil": "mattapaḍi",
   "hint": "",
   "english": "otherwise",
@@ -3427,6 +3853,7 @@
   "tags": []
  },
  {
+  "id": 426,
   "tamil": "mattavanga(ḷ)",
   "hint": "",
   "english": "others",
@@ -3434,6 +3861,7 @@
   "tags": []
  },
  {
+  "id": 427,
   "tamil": "maṭṭum",
   "hint": "",
   "english": "only",
@@ -3441,6 +3869,7 @@
   "tags": []
  },
  {
+  "id": 428,
   "tamil": "Maysuur",
   "hint": "",
   "english": "Mysore",
@@ -3448,6 +3877,7 @@
   "tags": []
  },
  {
+  "id": 429,
   "tamil": "maḻe",
   "hint": "",
   "english": "rain",
@@ -3457,6 +3887,7 @@
   ]
  },
  {
+  "id": 430,
   "tamil": "maḻe kaalam",
   "hint": "",
   "english": "rainy season, monsoon",
@@ -3464,6 +3895,7 @@
   "tags": []
  },
  {
+  "id": 431,
   "tamil": "maḻe piḍi",
   "hint": "",
   "english": "start to rain heavily",
@@ -3473,6 +3905,7 @@
   ]
  },
  {
+  "id": 432,
   "tamil": "medu vaḍe",
   "hint": "",
   "english": "savoury snack made of black gram flour and deep fried",
@@ -3482,6 +3915,7 @@
   ]
  },
  {
+  "id": 433,
   "tamil": "meduvaa",
   "hint": "",
   "english": "softly, gently, slowly",
@@ -3489,6 +3923,7 @@
   "tags": []
  },
  {
+  "id": 434,
   "tamil": "meduvaana",
   "hint": "",
   "english": "soft",
@@ -3496,6 +3931,7 @@
   "tags": []
  },
  {
+  "id": 435,
   "tamil": "Meḍraas",
   "hint": "",
   "english": "Madras (now Chennai)",
@@ -3503,6 +3939,7 @@
   "tags": []
  },
  {
+  "id": 436,
   "tamil": "meeḍe",
   "hint": "",
   "english": "platform, dais, stage",
@@ -3512,6 +3949,7 @@
   ]
  },
  {
+  "id": 437,
   "tamil": "meele",
   "hint": "",
   "english": "on, above",
@@ -3519,6 +3957,7 @@
   "tags": []
  },
  {
+  "id": 438,
   "tamil": "meese",
   "hint": "",
   "english": "table",
@@ -3528,6 +3967,7 @@
   ]
  },
  {
+  "id": 439,
   "tamil": "Meriinaa",
   "hint": "",
   "english": "Marina",
@@ -3535,6 +3975,7 @@
   "tags": []
  },
  {
+  "id": 440,
   "tamil": "meḷagaa(y)",
   "hint": "",
   "english": "chilli",
@@ -3544,6 +3985,7 @@
   ]
  },
  {
+  "id": 441,
   "tamil": "miiṭṭar",
   "hint": "",
   "english": "meter; metre",
@@ -3551,6 +3993,7 @@
   "tags": []
  },
  {
+  "id": 442,
   "tamil": "mikka",
   "hint": "",
   "english": "very, extremely",
@@ -3558,6 +4001,7 @@
   "tags": []
  },
  {
+  "id": 443,
   "tamil": "mirugakkaacci saale",
   "hint": "",
   "english": "zoological garden",
@@ -3565,6 +4009,7 @@
   "tags": []
  },
  {
+  "id": 444,
   "tamil": "mirugam",
   "hint": "",
   "english": "animal",
@@ -3574,6 +4019,7 @@
   ]
  },
  {
+  "id": 445,
   "tamil": "modal",
   "hint": "",
   "english": "first",
@@ -3581,6 +4027,7 @@
   "tags": []
  },
  {
+  "id": 446,
   "tamil": "modalle",
   "hint": "",
   "english": "at first",
@@ -3588,6 +4035,7 @@
   "tags": []
  },
  {
+  "id": 447,
   "tamil": "mogam",
   "hint": "",
   "english": "face",
@@ -3597,6 +4045,7 @@
   ]
  },
  {
+  "id": 448,
   "tamil": "mooru",
   "hint": "",
   "english": "buttermilk",
@@ -3606,6 +4055,7 @@
   ]
  },
  {
+  "id": 449,
   "tamil": "moosamaana",
   "hint": "",
   "english": "bad, of poor quality",
@@ -3613,6 +4063,7 @@
   "tags": []
  },
  {
+  "id": 450,
   "tamil": "more",
   "hint": "",
   "english": "system",
@@ -3620,6 +4071,7 @@
   "tags": []
  },
  {
+  "id": 451,
   "tamil": "moḻi",
   "hint": "",
   "english": "language",
@@ -3627,6 +4079,7 @@
   "tags": []
  },
  {
+  "id": 452,
   "tamil": "Mudumale",
   "hint": "",
   "english": "Mudumalai",
@@ -3634,6 +4087,7 @@
   "tags": []
  },
  {
+  "id": 453,
   "tamil": "muḍi",
   "hint": "-kkir,-cc-",
   "english": "finish",
@@ -3641,6 +4095,7 @@
   "tags": []
  },
  {
+  "id": 454,
   "tamil": "muḍi",
   "hint": "-y-, -nj-",
   "english": "be over",
@@ -3648,6 +4103,7 @@
   "tags": []
  },
  {
+  "id": 455,
   "tamil": "muḍivu",
   "hint": "",
   "english": "decision",
@@ -3655,6 +4111,7 @@
   "tags": []
  },
  {
+  "id": 456,
   "tamil": "muḍivu seyyi",
   "hint": "-r-, senj-",
   "english": "decide",
@@ -3662,6 +4119,7 @@
   "tags": []
  },
  {
+  "id": 457,
   "tamil": "muḍiyaadu",
   "hint": "",
   "english": "cannot",
@@ -3669,6 +4127,7 @@
   "tags": []
  },
  {
+  "id": 458,
   "tamil": "muḍiyum",
   "hint": "",
   "english": "can, be able, be possible",
@@ -3676,6 +4135,7 @@
   "tags": []
  },
  {
+  "id": 459,
   "tamil": "muguurttam",
   "hint": "",
   "english": "in a wedding ceremony, the main event of tying the taali",
@@ -3683,6 +4143,7 @@
   "tags": []
  },
  {
+  "id": 460,
   "tamil": "mukkiyam",
   "hint": "",
   "english": "that which is important",
@@ -3690,6 +4151,7 @@
   "tags": []
  },
  {
+  "id": 461,
   "tamil": "mukkiyamaa",
   "hint": "",
   "english": "particularly, mainly, chiefly",
@@ -3697,6 +4159,7 @@
   "tags": []
  },
  {
+  "id": 462,
   "tamil": "mundaanaaḷu",
   "hint": "",
   "english": "day before yesterday",
@@ -3706,6 +4169,7 @@
   ]
  },
  {
+  "id": 463,
   "tamil": "munnaale",
   "hint": "",
   "english": "before, in the front",
@@ -3715,6 +4179,7 @@
   ]
  },
  {
+  "id": 464,
   "tamil": "munnuuru",
   "hint": "",
   "english": "three hundred",
@@ -3724,6 +4189,7 @@
   ]
  },
  {
+  "id": 465,
   "tamil": "munpaṇam",
   "hint": "",
   "english": "advance",
@@ -3731,6 +4197,7 @@
   "tags": []
  },
  {
+  "id": 466,
   "tamil": "muppadu",
   "hint": "",
   "english": "thirty",
@@ -3740,6 +4207,7 @@
   ]
  },
  {
+  "id": 467,
   "tamil": "murukku",
   "hint": "",
   "english": "a snack (shaped like pretzel)",
@@ -3749,6 +4217,7 @@
   ]
  },
  {
+  "id": 468,
   "tamil": "muuḍu",
   "hint": "-r-, -n-",
   "english": "close",
@@ -3756,6 +4225,7 @@
   "tags": []
  },
  {
+  "id": 469,
   "tamil": "muuṇu",
   "hint": "",
   "english": "three",
@@ -3765,6 +4235,7 @@
   ]
  },
  {
+  "id": 470,
   "tamil": "muuccu",
   "hint": "",
   "english": "breath",
@@ -3772,6 +4243,7 @@
   "tags": []
  },
  {
+  "id": 471,
   "tamil": "muyarci",
   "hint": "",
   "english": "effort, attempt",
@@ -3779,6 +4251,7 @@
   "tags": []
  },
  {
+  "id": 472,
   "tamil": "muyarci paṇṇu",
   "hint": "-r-, -n-",
   "english": "try",
@@ -3786,6 +4259,7 @@
   "tags": []
  },
  {
+  "id": 473,
   "tamil": "muḻusaa",
   "hint": "",
   "english": "completely",
@@ -3793,6 +4267,7 @@
   "tags": []
  },
  {
+  "id": 474,
   "tamil": "muḻusum",
   "hint": "",
   "english": "whole, all",
@@ -3800,6 +4275,7 @@
   "tags": []
  },
  {
+  "id": 475,
   "tamil": "naakku",
   "hint": "",
   "english": "tongue",
@@ -3809,6 +4285,7 @@
   ]
  },
  {
+  "id": 476,
   "tamil": "naalu",
   "hint": "",
   "english": "four",
@@ -3818,6 +4295,7 @@
   ]
  },
  {
+  "id": 477,
   "tamil": "naaḷekaḻicci",
   "hint": "",
   "english": "day after tomorrow",
@@ -3827,6 +4305,7 @@
   ]
  },
  {
+  "id": 478,
   "tamil": "naaḷekki",
   "hint": "",
   "english": "tomorrow",
@@ -3836,6 +4315,7 @@
   ]
  },
  {
+  "id": 479,
   "tamil": "naaḷu",
   "hint": "",
   "english": "day (24 hours)",
@@ -3845,6 +4325,7 @@
   ]
  },
  {
+  "id": 480,
   "tamil": "naama(ḷ)",
   "hint": "nam-",
   "english": "we (inclusive)",
@@ -3854,6 +4335,7 @@
   ]
  },
  {
+  "id": 481,
   "tamil": "naan",
   "hint": "en-",
   "english": "I",
@@ -3863,6 +4345,7 @@
   ]
  },
  {
+  "id": 482,
   "tamil": "naanga(ḷ) (enga(ḷ)-)",
   "hint": "",
   "english": "we (exclusive)",
@@ -3872,6 +4355,7 @@
   ]
  },
  {
+  "id": 483,
   "tamil": "naanuuru",
   "hint": "",
   "english": "four hundred",
@@ -3881,6 +4365,7 @@
   ]
  },
  {
+  "id": 484,
   "tamil": "naappadu",
   "hint": "",
   "english": "forty",
@@ -3890,6 +4375,7 @@
   ]
  },
  {
+  "id": 485,
   "tamil": "naaval",
   "hint": "",
   "english": "novel",
@@ -3897,6 +4383,7 @@
   "tags": []
  },
  {
+  "id": 486,
   "tamil": "naaykuṭṭi",
   "hint": "",
   "english": "puppy",
@@ -3906,6 +4393,7 @@
   ]
  },
  {
+  "id": 487,
   "tamil": "naayi",
   "hint": "",
   "english": "dog",
@@ -3915,6 +4403,7 @@
   ]
  },
  {
+  "id": 488,
   "tamil": "naḍa",
   "hint": "-kkir-, -nd-",
   "english": "walk",
@@ -3922,6 +4411,7 @@
   "tags": []
  },
  {
+  "id": 489,
   "tamil": "naḍattivay",
   "hint": "-vakkir-, vacc-",
   "english": "conduct (something for it to stay on)",
@@ -3929,6 +4419,7 @@
   "tags": []
  },
  {
+  "id": 490,
   "tamil": "naḍattu",
   "hint": "-r-, -n-",
   "english": "run, conduct, organise",
@@ -3936,6 +4427,7 @@
   "tags": []
  },
  {
+  "id": 491,
   "tamil": "naḍe",
   "hint": "",
   "english": "walk, gait",
@@ -3943,6 +4435,7 @@
   "tags": []
  },
  {
+  "id": 492,
   "tamil": "naḍi",
   "hint": "-kkir-, -cc-",
   "english": "act",
@@ -3950,6 +4443,7 @@
   "tags": []
  },
  {
+  "id": 493,
   "tamil": "naḍippu",
   "hint": "",
   "english": "acting",
@@ -3957,6 +4451,7 @@
   "tags": []
  },
  {
+  "id": 494,
   "tamil": "nalla",
   "hint": "",
   "english": "good",
@@ -3964,6 +4459,7 @@
   "tags": []
  },
  {
+  "id": 495,
   "tamil": "nallaa",
   "hint": "",
   "english": "well, good",
@@ -3971,6 +4467,7 @@
   "tags": []
  },
  {
+  "id": 496,
   "tamil": "nalladu",
   "hint": "",
   "english": "good, good thing; fine",
@@ -3978,6 +4475,7 @@
   "tags": []
  },
  {
+  "id": 497,
   "tamil": "nambar",
   "hint": "",
   "english": "number",
@@ -3987,6 +4485,7 @@
   ]
  },
  {
+  "id": 498,
   "tamil": "nanme",
   "hint": "",
   "english": "goodness, benefit",
@@ -3994,6 +4493,7 @@
   "tags": []
  },
  {
+  "id": 499,
   "tamil": "nanri",
   "hint": "",
   "english": "gratitude, thanks",
@@ -4003,6 +4503,7 @@
   ]
  },
  {
+  "id": 500,
   "tamil": "naṇban",
   "hint": "",
   "english": "friend",
@@ -4012,6 +4513,7 @@
   ]
  },
  {
+  "id": 501,
   "tamil": "nari",
   "hint": "",
   "english": "fox",
@@ -4021,6 +4523,7 @@
   ]
  },
  {
+  "id": 502,
   "tamil": "naṣṭam",
   "hint": "",
   "english": "loss",
@@ -4028,6 +4531,7 @@
   "tags": []
  },
  {
+  "id": 503,
   "tamil": "neeram",
   "hint": "",
   "english": "time",
@@ -4037,6 +4541,7 @@
   ]
  },
  {
+  "id": 504,
   "tamil": "neere",
   "hint": "",
   "english": "straight, directly",
@@ -4046,6 +4551,7 @@
   ]
  },
  {
+  "id": 505,
   "tamil": "neettu",
   "hint": "",
   "english": "yesterday",
@@ -4055,6 +4561,7 @@
   ]
  },
  {
+  "id": 506,
   "tamil": "nellu",
   "hint": "",
   "english": "paddy, rice as a crop",
@@ -4064,6 +4571,7 @@
   ]
  },
  {
+  "id": 507,
   "tamil": "nereya",
   "hint": "",
   "english": "in plenty, in great numbers",
@@ -4071,6 +4579,7 @@
   "tags": []
  },
  {
+  "id": 508,
   "tamil": "niccayam",
   "hint": "",
   "english": "certainty",
@@ -4078,6 +4587,7 @@
   "tags": []
  },
  {
+  "id": 509,
   "tamil": "nidaanam",
   "hint": "",
   "english": "composure, calmness",
@@ -4085,6 +4595,7 @@
   "tags": []
  },
  {
+  "id": 510,
   "tamil": "nidaanamaa",
   "hint": "",
   "english": "leisurely, unhurriedly",
@@ -4092,6 +4603,7 @@
   "tags": []
  },
  {
+  "id": 511,
   "tamil": "nigaḻcci",
   "hint": "",
   "english": "happening, event",
@@ -4099,6 +4611,7 @@
   "tags": []
  },
  {
+  "id": 512,
   "tamil": "nii",
   "hint": "on-",
   "english": "you (singular)",
@@ -4108,6 +4621,7 @@
   ]
  },
  {
+  "id": 513,
   "tamil": "niinga(ḷ) (onga(ḷ)-)",
   "hint": "",
   "english": "you (plural and polite)",
@@ -4117,6 +4631,7 @@
   ]
  },
  {
+  "id": 514,
   "tamil": "nillu",
   "hint": "nikkir-, niṇṇ-",
   "english": "stop, stand",
@@ -4124,6 +4639,7 @@
   "tags": []
  },
  {
+  "id": 515,
   "tamil": "nimiṣam",
   "hint": "",
   "english": "minute",
@@ -4133,6 +4649,7 @@
   ]
  },
  {
+  "id": 516,
   "tamil": "nongu",
   "hint": "",
   "english": "kernel of the tender palmyra fruit before it ripens",
@@ -4142,6 +4659,7 @@
   ]
  },
  {
+  "id": 517,
   "tamil": "noḻe",
   "hint": "-r-, -nj-",
   "english": "enter, go into",
@@ -4149,6 +4667,7 @@
   "tags": []
  },
  {
+  "id": 518,
   "tamil": "Nungam- baakkam",
   "hint": "",
   "english": "Nungambakkam, an area in Chennai",
@@ -4156,6 +4675,7 @@
   "tags": []
  },
  {
+  "id": 519,
   "tamil": "nuul",
   "hint": "",
   "english": "book",
@@ -4163,6 +4683,7 @@
   "tags": []
  },
  {
+  "id": 520,
   "tamil": "nuulu",
   "hint": "",
   "english": "thread",
@@ -4170,6 +4691,7 @@
   "tags": []
  },
  {
+  "id": 521,
   "tamil": "nuuru",
   "hint": "",
   "english": "hundred",
@@ -4179,6 +4701,7 @@
   ]
  },
  {
+  "id": 522,
   "tamil": "nyaayittuk- keḻame",
   "hint": "",
   "english": "Sunday",
@@ -4188,6 +4711,7 @@
   ]
  },
  {
+  "id": 523,
   "tamil": "odaḍu",
   "hint": "",
   "english": "lip",
@@ -4197,6 +4721,7 @@
   ]
  },
  {
+  "id": 524,
   "tamil": "odavi",
   "hint": "",
   "english": "help",
@@ -4204,6 +4729,7 @@
   "tags": []
  },
  {
+  "id": 525,
   "tamil": "odukku (-r-,",
   "hint": "",
   "english": "-n-) set aside, allocate",
@@ -4211,6 +4737,7 @@
   "tags": []
  },
  {
+  "id": 526,
   "tamil": "oḍambu",
   "hint": "",
   "english": "body, health",
@@ -4220,6 +4747,7 @@
   ]
  },
  {
+  "id": 527,
   "tamil": "oḍane",
   "hint": "",
   "english": "immediately, at once; (as a conjunction) as soon as",
@@ -4227,6 +4755,7 @@
   "tags": []
  },
  {
+  "id": 528,
   "tamil": "oḍe",
   "hint": "-y-, -nj-",
   "english": "break (intransitive)",
@@ -4234,6 +4763,7 @@
   "tags": []
  },
  {
+  "id": 529,
   "tamil": "olagam",
   "hint": "",
   "english": "world",
@@ -4243,6 +4773,7 @@
   ]
  },
  {
+  "id": 530,
   "tamil": "oli",
   "hint": "",
   "english": "sound",
@@ -4250,6 +4781,7 @@
   "tags": []
  },
  {
+  "id": 531,
   "tamil": "oḷi (-kkir-,",
   "hint": "",
   "english": "-cc-) hide, conceal",
@@ -4257,6 +4789,7 @@
   "tags": []
  },
  {
+  "id": 532,
   "tamil": "oḷi",
   "hint": "-r-, -nj-",
   "english": "hide (oneself)",
@@ -4264,6 +4797,7 @@
   "tags": []
  },
  {
+  "id": 533,
   "tamil": "ombadu",
   "hint": "",
   "english": "nine",
@@ -4273,6 +4807,7 @@
   ]
  },
  {
+  "id": 534,
   "tamil": "on",
   "hint": "",
   "english": "your (singular)",
@@ -4282,6 +4817,7 @@
   ]
  },
  {
+  "id": 535,
   "tamil": "onga",
   "hint": "",
   "english": "your (plural)",
@@ -4291,6 +4827,7 @@
   ]
  },
  {
+  "id": 536,
   "tamil": "oṇṇare",
   "hint": "",
   "english": "one and a half",
@@ -4300,6 +4837,7 @@
   ]
  },
  {
+  "id": 537,
   "tamil": "oṇṇu",
   "hint": "",
   "english": "one",
@@ -4309,6 +4847,7 @@
   ]
  },
  {
+  "id": 538,
   "tamil": "oṇṇum",
   "hint": "",
   "english": "anything",
@@ -4316,6 +4855,7 @@
   "tags": []
  },
  {
+  "id": 539,
   "tamil": "ooḍu",
   "hint": "-r-, -n-",
   "english": "run",
@@ -4323,6 +4863,7 @@
   "tags": []
  },
  {
+  "id": 540,
   "tamil": "ooramaa",
   "hint": "",
   "english": "along, along the edge of",
@@ -4330,6 +4871,7 @@
   "tags": []
  },
  {
+  "id": 541,
   "tamil": "ooṭṭal",
   "hint": "",
   "english": "hotel",
@@ -4339,6 +4881,7 @@
   ]
  },
  {
+  "id": 542,
   "tamil": "ooṭṭalkaaran",
   "hint": "",
   "english": "hotel man (clerk, owner, etc.)",
@@ -4348,6 +4891,7 @@
   ]
  },
  {
+  "id": 543,
   "tamil": "ooṭṭam",
   "hint": "",
   "english": "run (noun)",
@@ -4355,6 +4899,7 @@
   "tags": []
  },
  {
+  "id": 544,
   "tamil": "ooṭṭappandayam",
   "hint": "",
   "english": "running race",
@@ -4362,6 +4907,7 @@
   "tags": []
  },
  {
+  "id": 545,
   "tamil": "ooṭṭu (-r-,",
   "hint": "",
   "english": "-n-) drive",
@@ -4371,6 +4917,7 @@
   ]
  },
  {
+  "id": 546,
   "tamil": "ooyvu",
   "hint": "",
   "english": "rest, relaxation",
@@ -4378,6 +4925,7 @@
   "tags": []
  },
  {
+  "id": 547,
   "tamil": "oppandam",
   "hint": "",
   "english": "contract, agreement",
@@ -4385,6 +4933,7 @@
   "tags": []
  },
  {
+  "id": 548,
   "tamil": "ore",
   "hint": "",
   "english": "commentary",
@@ -4392,6 +4941,7 @@
   "tags": []
  },
  {
+  "id": 549,
   "tamil": "oree",
   "hint": "",
   "english": "too much, excessive",
@@ -4399,6 +4949,7 @@
   "tags": []
  },
  {
+  "id": 550,
   "tamil": "oru",
   "hint": "",
   "english": "one (adj)",
@@ -4408,6 +4959,7 @@
   ]
  },
  {
+  "id": 551,
   "tamil": "oruttar",
   "hint": "",
   "english": "one person, someone",
@@ -4417,6 +4969,7 @@
   ]
  },
  {
+  "id": 552,
   "tamil": "oruttar + oruttar",
   "hint": "",
   "english": "each other (The first oruttar takes a case marker)",
@@ -4424,6 +4977,7 @@
   "tags": []
  },
  {
+  "id": 553,
   "tamil": "ottukiḍu",
   "hint": "-r-, -ṭṭ-",
   "english": "agree, accept",
@@ -4431,6 +4985,7 @@
   "tags": []
  },
  {
+  "id": 554,
   "tamil": "oṭṭu",
   "hint": "-r-, -n-",
   "english": "stick, paste",
@@ -4438,6 +4993,7 @@
   "tags": []
  },
  {
+  "id": 555,
   "tamil": "ovvoruttaru",
   "hint": "",
   "english": "everyone",
@@ -4445,6 +5001,7 @@
   "tags": []
  },
  {
+  "id": 556,
   "tamil": "oyaraam",
   "hint": "",
   "english": "height",
@@ -4452,6 +5009,7 @@
   "tags": []
  },
  {
+  "id": 557,
   "tamil": "oyin",
   "hint": "",
   "english": "wine",
@@ -4461,6 +5019,7 @@
   ]
  },
  {
+  "id": 558,
   "tamil": "oḻeppu",
   "hint": "",
   "english": "hard work",
@@ -4468,6 +5027,7 @@
   "tags": []
  },
  {
+  "id": 559,
   "tamil": "oḻi",
   "hint": "-kkir-,-cc-",
   "english": "eradicate",
@@ -4475,6 +5035,7 @@
   "tags": []
  },
  {
+  "id": 560,
   "tamil": "oḻi",
   "hint": "-y-,-nj-",
   "english": "be eradicated",
@@ -4482,6 +5043,7 @@
   "tags": []
  },
  {
+  "id": 561,
   "tamil": "paadi",
   "hint": "",
   "english": "half",
@@ -4491,6 +5053,7 @@
   ]
  },
  {
+  "id": 562,
   "tamil": "paadukaappu",
   "hint": "",
   "english": "protection, conservation",
@@ -4498,6 +5061,7 @@
   "tags": []
  },
  {
+  "id": 563,
   "tamil": "paaḍam",
   "hint": "",
   "english": "lesson",
@@ -4505,6 +5069,7 @@
   "tags": []
  },
  {
+  "id": 564,
   "tamil": "paalu",
   "hint": "",
   "english": "milk",
@@ -4514,6 +5079,7 @@
   ]
  },
  {
+  "id": 565,
   "tamil": "paambu",
   "hint": "",
   "english": "snake",
@@ -4523,6 +5089,7 @@
   ]
  },
  {
+  "id": 566,
   "tamil": "Paaṇḍiyan",
   "hint": "",
   "english": "Pandian, name of a train",
@@ -4532,6 +5099,7 @@
   ]
  },
  {
+  "id": 567,
   "tamil": "paappaa",
   "hint": "",
   "english": "child, baby",
@@ -4541,6 +5109,7 @@
   ]
  },
  {
+  "id": 568,
   "tamil": "paaraaṭṭu",
   "hint": "",
   "english": "congratulation, appreciation",
@@ -4550,6 +5119,7 @@
   ]
  },
  {
+  "id": 569,
   "tamil": "paaraaṭṭu",
   "hint": "-r-, -n-",
   "english": "appreciate, congratulate, praise",
@@ -4559,6 +5129,7 @@
   ]
  },
  {
+  "id": 570,
   "tamil": "paaru",
   "hint": "paakkir-, paatt-",
   "english": "see, meet; look up; check, try",
@@ -4566,6 +5137,7 @@
   "tags": []
  },
  {
+  "id": 571,
   "tamil": "paas paṇṇu",
   "hint": "-r-, -n-",
   "english": "pass",
@@ -4573,6 +5145,7 @@
   "tags": []
  },
  {
+  "id": 572,
   "tamil": "paattukka",
   "hint": "-kar-, kiṭṭ-",
   "english": "take care, look after",
@@ -4580,6 +5153,7 @@
   "tags": []
  },
  {
+  "id": 573,
   "tamil": "paaṭṭi",
   "hint": "",
   "english": "grandmother",
@@ -4589,6 +5163,7 @@
   ]
  },
  {
+  "id": 574,
   "tamil": "paaṭṭu",
   "hint": "",
   "english": "song",
@@ -4596,6 +5171,7 @@
   "tags": []
  },
  {
+  "id": 575,
   "tamil": "pacce",
   "hint": "",
   "english": "green",
@@ -4603,6 +5179,7 @@
   "tags": []
  },
  {
+  "id": 576,
   "tamil": "padil",
   "hint": "",
   "english": "answer",
@@ -4610,6 +5187,7 @@
   "tags": []
  },
  {
+  "id": 577,
   "tamil": "padimuuṇu",
   "hint": "",
   "english": "thirteen",
@@ -4619,6 +5197,7 @@
   ]
  },
  {
+  "id": 578,
   "tamil": "padinaalu",
   "hint": "",
   "english": "fourteen",
@@ -4628,6 +5207,7 @@
   ]
  },
  {
+  "id": 579,
   "tamil": "padinaaru",
   "hint": "",
   "english": "sixteen",
@@ -4637,6 +5217,7 @@
   ]
  },
  {
+  "id": 580,
   "tamil": "padinanju",
   "hint": "",
   "english": "fifteen",
@@ -4646,6 +5227,7 @@
   ]
  },
  {
+  "id": 581,
   "tamil": "padineṭṭu",
   "hint": "",
   "english": "eighteen",
@@ -4655,6 +5237,7 @@
   ]
  },
  {
+  "id": 582,
   "tamil": "padineeḻu",
   "hint": "",
   "english": "seventeen",
@@ -4664,6 +5247,7 @@
   ]
  },
  {
+  "id": 583,
   "tamil": "padinoṇṇu",
   "hint": "",
   "english": "eleven",
@@ -4673,6 +5257,7 @@
   ]
  },
  {
+  "id": 584,
   "tamil": "paḍaada paaḍu paḍu",
   "hint": "-r-, -ṭṭ-",
   "english": "suffer excessively",
@@ -4680,6 +5265,7 @@
   "tags": []
  },
  {
+  "id": 585,
   "tamil": "paḍam",
   "hint": "",
   "english": "picture",
@@ -4687,6 +5273,7 @@
   "tags": []
  },
  {
+  "id": 586,
   "tamil": "paḍi",
   "hint": "-kkir-, -cc-",
   "english": "read, study",
@@ -4694,6 +5281,7 @@
   "tags": []
  },
  {
+  "id": 587,
   "tamil": "-paḍi",
   "hint": "",
   "english": "according to, as",
@@ -4701,6 +5289,7 @@
   "tags": []
  },
  {
+  "id": 588,
   "tamil": "paḍippi",
   "hint": "-kkir-, -cc-",
   "english": "teach",
@@ -4708,6 +5297,7 @@
   "tags": []
  },
  {
+  "id": 589,
   "tamil": "paḍippu",
   "hint": "",
   "english": "education",
@@ -4715,6 +5305,7 @@
   "tags": []
  },
  {
+  "id": 590,
   "tamil": "paḍu",
   "hint": "-kkir-, -tt-",
   "english": "lie down, go to sleep",
@@ -4722,6 +5313,7 @@
   "tags": []
  },
  {
+  "id": 591,
   "tamil": "paḍu",
   "hint": "-r-, -ṭṭ-",
   "english": "experience, undergo",
@@ -4729,6 +5321,7 @@
   "tags": []
  },
  {
+  "id": 592,
   "tamil": "paḍu",
   "hint": "-∅-, paṭṭ-",
   "english": "sound, seem",
@@ -4736,6 +5329,7 @@
   "tags": []
  },
  {
+  "id": 593,
   "tamil": "pagalu",
   "hint": "",
   "english": "daytime",
@@ -4745,6 +5339,7 @@
   ]
  },
  {
+  "id": 594,
   "tamil": "pagudi",
   "hint": "",
   "english": "part, portion, area",
@@ -4752,6 +5347,7 @@
   "tags": []
  },
  {
+  "id": 595,
   "tamil": "pakkam",
   "hint": "",
   "english": "side, towards, in the direction of, nearby",
@@ -4761,6 +5357,7 @@
   ]
  },
  {
+  "id": 596,
   "tamil": "pakkattu viiṭṭuk- kaararu",
   "hint": "",
   "english": "next-door neighbour",
@@ -4770,6 +5367,7 @@
   ]
  },
  {
+  "id": 597,
   "tamil": "pakkattule",
   "hint": "",
   "english": "nearby",
@@ -4779,6 +5377,7 @@
   ]
  },
  {
+  "id": 598,
   "tamil": "pala",
   "hint": "",
   "english": "many, several",
@@ -4786,6 +5385,7 @@
   "tags": []
  },
  {
+  "id": 599,
   "tamil": "pallu",
   "hint": "",
   "english": "tooth",
@@ -4795,6 +5395,7 @@
   ]
  },
  {
+  "id": 600,
   "tamil": "pandayam",
   "hint": "",
   "english": "contest, competition",
@@ -4802,6 +5403,7 @@
   "tags": []
  },
  {
+  "id": 601,
   "tamil": "pandu",
   "hint": "",
   "english": "ball",
@@ -4809,6 +5411,7 @@
   "tags": []
  },
  {
+  "id": 602,
   "tamil": "panemaram",
   "hint": "",
   "english": "palmyra tree",
@@ -4818,6 +5421,7 @@
   ]
  },
  {
+  "id": 603,
   "tamil": "panguni",
   "hint": "",
   "english": "the name of the twelfth month in the Tamil calendar",
@@ -4827,6 +5431,7 @@
   ]
  },
  {
+  "id": 604,
   "tamil": "pani",
   "hint": "",
   "english": "snow, dew, mist",
@@ -4836,6 +5441,7 @@
   ]
  },
  {
+  "id": 605,
   "tamil": "panireṇḍu",
   "hint": "",
   "english": "twelve",
@@ -4845,6 +5451,7 @@
   ]
  },
  {
+  "id": 606,
   "tamil": "paṇam",
   "hint": "",
   "english": "money",
@@ -4854,6 +5461,7 @@
   ]
  },
  {
+  "id": 607,
   "tamil": "paṇḍige",
   "hint": "",
   "english": "(religious) festival",
@@ -4861,6 +5469,7 @@
   "tags": []
  },
  {
+  "id": 608,
   "tamil": "paṇṇu",
   "hint": "-r-, -n-",
   "english": "do, make",
@@ -4868,6 +5477,7 @@
   "tags": []
  },
  {
+  "id": 609,
   "tamil": "paṇpaaḍu",
   "hint": "",
   "english": "culture",
@@ -4875,6 +5485,7 @@
   "tags": []
  },
  {
+  "id": 610,
   "tamil": "paravaayille",
   "hint": "",
   "english": "does not matter, all right",
@@ -4882,6 +5493,7 @@
   "tags": []
  },
  {
+  "id": 611,
   "tamil": "paricce",
   "hint": "",
   "english": "examination",
@@ -4889,6 +5501,7 @@
   "tags": []
  },
  {
+  "id": 612,
   "tamil": "parisu",
   "hint": "",
   "english": "award, prize; gift",
@@ -4896,6 +5509,7 @@
   "tags": []
  },
  {
+  "id": 613,
   "tamil": "parundu",
   "hint": "",
   "english": "kite (bird)",
@@ -4905,6 +5519,7 @@
   ]
  },
  {
+  "id": 614,
   "tamil": "pasi",
   "hint": "",
   "english": "hunger",
@@ -4912,6 +5527,7 @@
   "tags": []
  },
  {
+  "id": 615,
   "tamil": "pasi",
   "hint": "-kk-, -cc-",
   "english": "be hungry (dative subj; neuter ending on verb)",
@@ -4921,6 +5537,7 @@
   ]
  },
  {
+  "id": 616,
   "tamil": "pasu",
   "hint": "",
   "english": "cow",
@@ -4930,6 +5547,7 @@
   ]
  },
  {
+  "id": 617,
   "tamil": "patrikke",
   "hint": "",
   "english": "newspaper",
@@ -4937,6 +5555,7 @@
   "tags": []
  },
  {
+  "id": 618,
   "tamil": "patti",
   "hint": "",
   "english": "about, concerning",
@@ -4944,6 +5563,7 @@
   "tags": []
  },
  {
+  "id": 619,
   "tamil": "pattombadu",
   "hint": "",
   "english": "nineteen",
@@ -4953,6 +5573,7 @@
   ]
  },
  {
+  "id": 620,
   "tamil": "pattu",
   "hint": "",
   "english": "ten",
@@ -4962,6 +5583,7 @@
   ]
  },
  {
+  "id": 621,
   "tamil": "paṭṭu",
   "hint": "",
   "english": "silk",
@@ -4971,6 +5593,7 @@
   ]
  },
  {
+  "id": 622,
   "tamil": "payam",
   "hint": "",
   "english": "fear",
@@ -4978,6 +5601,7 @@
   "tags": []
  },
  {
+  "id": 623,
   "tamil": "payanpaḍuttu",
   "hint": "-r-, -n-",
   "english": "use",
@@ -4985,6 +5609,7 @@
   "tags": []
  },
  {
+  "id": 624,
   "tamil": "payyan",
   "hint": "",
   "english": "boy, son",
@@ -4994,6 +5619,7 @@
   ]
  },
  {
+  "id": 625,
   "tamil": "payyi",
   "hint": "",
   "english": "bag",
@@ -5001,6 +5627,7 @@
   "tags": []
  },
  {
+  "id": 626,
   "tamil": "paḻagu",
   "hint": "-r-, -n-",
   "english": "be used to, be accustomed, be trained",
@@ -5008,6 +5635,7 @@
   "tags": []
  },
  {
+  "id": 627,
   "tamil": "paḻakkam",
   "hint": "",
   "english": "custom, practice, familiarity",
@@ -5015,6 +5643,7 @@
   "tags": []
  },
  {
+  "id": 628,
   "tamil": "paḻam",
   "hint": "",
   "english": "fruit",
@@ -5024,6 +5653,7 @@
   ]
  },
  {
+  "id": 629,
   "tamil": "paḻeya",
   "hint": "",
   "english": "old",
@@ -5031,6 +5661,7 @@
   "tags": []
  },
  {
+  "id": 630,
   "tamil": "pæṇṭs",
   "hint": "",
   "english": "pants, trousers",
@@ -5040,6 +5671,7 @@
   ]
  },
  {
+  "id": 631,
   "tamil": "peeccu",
   "hint": "",
   "english": "speech",
@@ -5047,6 +5679,7 @@
   "tags": []
  },
  {
+  "id": 632,
   "tamil": "peenaa",
   "hint": "",
   "english": "pen",
@@ -5054,6 +5687,7 @@
   "tags": []
  },
  {
+  "id": 633,
   "tamil": "peeraasiriyar",
   "hint": "",
   "english": "professor",
@@ -5063,6 +5697,7 @@
   ]
  },
  {
+  "id": 634,
   "tamil": "peeran",
   "hint": "",
   "english": "grandson",
@@ -5072,6 +5707,7 @@
   ]
  },
  {
+  "id": 635,
   "tamil": "peeru",
   "hint": "",
   "english": "name",
@@ -5079,6 +5715,7 @@
   "tags": []
  },
  {
+  "id": 636,
   "tamil": "peeru",
   "hint": "",
   "english": "person (when preceded by a numeral)",
@@ -5088,6 +5725,7 @@
   ]
  },
  {
+  "id": 637,
   "tamil": "peesu (-r-,",
   "hint": "",
   "english": "-n-) talk, speak",
@@ -5095,6 +5733,7 @@
   "tags": []
  },
  {
+  "id": 638,
   "tamil": "peetti",
   "hint": "",
   "english": "granddaughter",
@@ -5104,6 +5743,7 @@
   ]
  },
  {
+  "id": 639,
   "tamil": "peṇ",
   "hint": "",
   "english": "woman (peṇgaḷ 'women')",
@@ -5113,6 +5753,7 @@
   ]
  },
  {
+  "id": 640,
   "tamil": "peragu",
   "hint": "",
   "english": "then, afterwards, after",
@@ -5120,6 +5761,7 @@
   "tags": []
  },
  {
+  "id": 641,
   "tamil": "peraṭṭu (-r-,",
   "hint": "",
   "english": "-n-) churn",
@@ -5127,6 +5769,7 @@
   "tags": []
  },
  {
+  "id": 642,
   "tamil": "periya",
   "hint": "",
   "english": "big",
@@ -5134,6 +5777,7 @@
   "tags": []
  },
  {
+  "id": 643,
   "tamil": "periyamma",
   "hint": "",
   "english": "mother's elder sister",
@@ -5143,6 +5787,7 @@
   ]
  },
  {
+  "id": 644,
   "tamil": "periyappa",
   "hint": "",
   "english": "father's elder brother",
@@ -5152,6 +5797,7 @@
   ]
  },
  {
+  "id": 645,
   "tamil": "pettavanga",
   "hint": "",
   "english": "parents",
@@ -5161,6 +5807,7 @@
   ]
  },
  {
+  "id": 646,
   "tamil": "peṭrool",
   "hint": "",
   "english": "petrol, gas",
@@ -5168,6 +5815,7 @@
   "tags": []
  },
  {
+  "id": 647,
   "tamil": "pey",
   "hint": "-y-, -nj-",
   "english": "fall (of rain, dew or snow)",
@@ -5175,6 +5823,7 @@
   "tags": []
  },
  {
+  "id": 648,
   "tamil": "piḍi (-kkir-,",
   "hint": "",
   "english": "-cc-) grasp, catch, be tight",
@@ -5182,6 +5831,7 @@
   "tags": []
  },
  {
+  "id": 649,
   "tamil": "piḍi (-kk-,",
   "hint": "",
   "english": "-cc-) like (with dative subject)",
@@ -5189,6 +5839,7 @@
   "tags": []
  },
  {
+  "id": 650,
   "tamil": "pinnaale",
   "hint": "",
   "english": "behind, in the back",
@@ -5198,6 +5849,7 @@
   ]
  },
  {
+  "id": 651,
   "tamil": "piraccane",
   "hint": "",
   "english": "problem",
@@ -5205,6 +5857,7 @@
   "tags": []
  },
  {
+  "id": 652,
   "tamil": "piramaadam",
   "hint": "",
   "english": "excellent, splendid",
@@ -5212,6 +5865,7 @@
   "tags": []
  },
  {
+  "id": 653,
   "tamil": "poduvaa",
   "hint": "",
   "english": "commonly, generally",
@@ -5219,6 +5873,7 @@
   "tags": []
  },
  {
+  "id": 654,
   "tamil": "poge",
   "hint": "",
   "english": "smoke",
@@ -5226,6 +5881,7 @@
   "tags": []
  },
  {
+  "id": 655,
   "tamil": "poge piḍi",
   "hint": "-kkir-, -cc-",
   "english": "smoke (tobacco)",
@@ -5233,6 +5889,7 @@
   "tags": []
  },
  {
+  "id": 656,
   "tamil": "pongal",
   "hint": "",
   "english": "a sweet rice dish",
@@ -5242,6 +5899,7 @@
   ]
  },
  {
+  "id": 657,
   "tamil": "poṇṇu",
   "hint": "",
   "english": "girl, bride",
@@ -5251,6 +5909,7 @@
   ]
  },
  {
+  "id": 658,
   "tamil": "poo",
   "hint": "-r-, -n-",
   "english": "go",
@@ -5258,6 +5917,7 @@
   "tags": []
  },
  {
+  "id": 659,
   "tamil": "poodaadu",
   "hint": "",
   "english": "(it's) not enough/ sufficient",
@@ -5265,6 +5925,7 @@
   "tags": []
  },
  {
+  "id": 660,
   "tamil": "poodum",
   "hint": "",
   "english": "(it's) enough, sufficient",
@@ -5272,6 +5933,7 @@
   "tags": []
  },
  {
+  "id": 661,
   "tamil": "pooḍu (-r-,",
   "hint": "",
   "english": "-ṭṭ-) put, make",
@@ -5279,6 +5941,7 @@
   "tags": []
  },
  {
+  "id": 662,
   "tamil": "poola",
   "hint": "",
   "english": "like, as if",
@@ -5286,6 +5949,7 @@
   "tags": []
  },
  {
+  "id": 663,
   "tamil": "pooliskaaranga (ḷ)",
   "hint": "",
   "english": "police officers",
@@ -5293,6 +5957,7 @@
   "tags": []
  },
  {
+  "id": 664,
   "tamil": "pooliyoo",
   "hint": "",
   "english": "polio",
@@ -5302,6 +5967,7 @@
   ]
  },
  {
+  "id": 665,
   "tamil": "pooṭṭi",
   "hint": "",
   "english": "competition, match",
@@ -5309,6 +5975,7 @@
   "tags": []
  },
  {
+  "id": 666,
   "tamil": "poona",
   "hint": "",
   "english": "last (e.g. year)",
@@ -5316,6 +5983,7 @@
   "tags": []
  },
  {
+  "id": 667,
   "tamil": "porappaḍu",
   "hint": "-r-, -ṭṭ-",
   "english": "set off, leave",
@@ -5323,6 +5991,7 @@
   "tags": []
  },
  {
+  "id": 668,
   "tamil": "poru (-kkir-,",
   "hint": "",
   "english": "-tt-) bear with, put up with",
@@ -5330,6 +5999,7 @@
   "tags": []
  },
  {
+  "id": 669,
   "tamil": "porume",
   "hint": "",
   "english": "patience",
@@ -5337,6 +6007,7 @@
   "tags": []
  },
  {
+  "id": 670,
   "tamil": "poruttam",
   "hint": "",
   "english": "suitability, being a good fit",
@@ -5344,6 +6015,7 @@
   "tags": []
  },
  {
+  "id": 671,
   "tamil": "poy/poyyi",
   "hint": "",
   "english": "lie, untruth",
@@ -5351,6 +6023,7 @@
   "tags": []
  },
  {
+  "id": 672,
   "tamil": "pudiya",
   "hint": "",
   "english": "new",
@@ -5358,6 +6031,7 @@
   "tags": []
  },
  {
+  "id": 673,
   "tamil": "pudu",
   "hint": "",
   "english": "new",
@@ -5365,6 +6039,7 @@
   "tags": []
  },
  {
+  "id": 674,
   "tamil": "Puducceeri",
   "hint": "",
   "english": "Pondichery",
@@ -5372,6 +6047,7 @@
   "tags": []
  },
  {
+  "id": 675,
   "tamil": "pudusu",
   "hint": "",
   "english": "new thing",
@@ -5379,6 +6055,7 @@
   "tags": []
  },
  {
+  "id": 676,
   "tamil": "puli",
   "hint": "",
   "english": "tiger",
@@ -5388,6 +6065,7 @@
   ]
  },
  {
+  "id": 677,
   "tamil": "pulikuṭṭi",
   "hint": "",
   "english": "tiger cub",
@@ -5397,6 +6075,7 @@
   ]
  },
  {
+  "id": 678,
   "tamil": "pullu",
   "hint": "",
   "english": "grass",
@@ -5406,6 +6085,7 @@
   ]
  },
  {
+  "id": 679,
   "tamil": "puḷi",
   "hint": "",
   "english": "tamarind",
@@ -5415,6 +6095,7 @@
   ]
  },
  {
+  "id": 680,
   "tamil": "puḷippu",
   "hint": "",
   "english": "sourness",
@@ -5424,6 +6105,7 @@
   ]
  },
  {
+  "id": 681,
   "tamil": "puḷiyoodare",
   "hint": "",
   "english": "rice cooked with tamarind powder or juice",
@@ -5433,6 +6115,7 @@
   ]
  },
  {
+  "id": 682,
   "tamil": "puḷḷi",
   "hint": "",
   "english": "dot",
@@ -5440,6 +6123,7 @@
   "tags": []
  },
  {
+  "id": 683,
   "tamil": "puṇṇu",
   "hint": "",
   "english": "wound",
@@ -5449,6 +6133,7 @@
   ]
  },
  {
+  "id": 684,
   "tamil": "puraavum",
   "hint": "",
   "english": "all, entire",
@@ -5456,6 +6141,7 @@
   "tags": []
  },
  {
+  "id": 685,
   "tamil": "puraṭṭaasi",
   "hint": "",
   "english": "the name of the sixth month in the Tamil calendar",
@@ -5465,6 +6151,7 @@
   ]
  },
  {
+  "id": 686,
   "tamil": "puriyaadu",
   "hint": "",
   "english": "not understand (with dative subject)",
@@ -5472,6 +6159,7 @@
   "tags": []
  },
  {
+  "id": 687,
   "tamil": "puriyum",
   "hint": "",
   "english": "understand (with dative subject)",
@@ -5479,6 +6167,7 @@
   "tags": []
  },
  {
+  "id": 688,
   "tamil": "pustagam",
   "hint": "",
   "english": "book",
@@ -5486,6 +6175,7 @@
   "tags": []
  },
  {
+  "id": 689,
   "tamil": "puttimadi",
   "hint": "",
   "english": "advice",
@@ -5493,6 +6183,7 @@
   "tags": []
  },
  {
+  "id": 690,
   "tamil": "puu",
   "hint": "",
   "english": "flower",
@@ -5502,6 +6193,7 @@
   ]
  },
  {
+  "id": 691,
   "tamil": "puune",
   "hint": "",
   "english": "cat",
@@ -5511,6 +6203,7 @@
   ]
  },
  {
+  "id": 692,
   "tamil": "puunekuṭṭi",
   "hint": "",
   "english": "kitten",
@@ -5520,6 +6213,7 @@
   ]
  },
  {
+  "id": 693,
   "tamil": "puuri",
   "hint": "",
   "english": "flat unleavened wheat bread that is deep fried",
@@ -5529,6 +6223,7 @@
   ]
  },
  {
+  "id": 694,
   "tamil": "raatri",
   "hint": "",
   "english": "night",
@@ -5538,6 +6233,7 @@
   ]
  },
  {
+  "id": 695,
   "tamil": "ragaḷe",
   "hint": "",
   "english": "boisterousness, disturbance, fracas",
@@ -5545,6 +6241,7 @@
   "tags": []
  },
  {
+  "id": 696,
   "tamil": "rasam",
   "hint": "",
   "english": "a kind of soup with a basis of tamarind or lime water",
@@ -5554,6 +6251,7 @@
   ]
  },
  {
+  "id": 697,
   "tamil": "rayilu",
   "hint": "",
   "english": "train",
@@ -5563,6 +6261,7 @@
   ]
  },
  {
+  "id": 698,
   "tamil": "rayilvee sṭeeṣan",
   "hint": "",
   "english": "railway station",
@@ -5573,6 +6272,7 @@
   ]
  },
  {
+  "id": 699,
   "tamil": "reḍi",
   "hint": "",
   "english": "ready",
@@ -5580,6 +6280,7 @@
   "tags": []
  },
  {
+  "id": 700,
   "tamil": "reṇḍu peerum",
   "hint": "",
   "english": "both (people)",
@@ -5587,6 +6288,7 @@
   "tags": []
  },
  {
+  "id": 701,
   "tamil": "rippeer",
   "hint": "",
   "english": "repair",
@@ -5594,6 +6296,7 @@
   "tags": []
  },
  {
+  "id": 702,
   "tamil": "risarveeṣan",
   "hint": "",
   "english": "reservation",
@@ -5601,6 +6304,7 @@
   "tags": []
  },
  {
+  "id": 703,
   "tamil": "romba",
   "hint": "",
   "english": "very; very much",
@@ -5608,6 +6312,7 @@
   "tags": []
  },
  {
+  "id": 704,
   "tamil": "rusi",
   "hint": "",
   "english": "taste",
@@ -5617,6 +6322,7 @@
   ]
  },
  {
+  "id": 705,
   "tamil": "rusiyaa(na)",
   "hint": "",
   "english": "tasty",
@@ -5626,6 +6332,7 @@
   ]
  },
  {
+  "id": 706,
   "tamil": "ruubaa(y)",
   "hint": "",
   "english": "rupee (basic unit of Indian currency)",
@@ -5635,6 +6342,7 @@
   ]
  },
  {
+  "id": 707,
   "tamil": "ruum",
   "hint": "",
   "english": "room",
@@ -5644,6 +6352,7 @@
   ]
  },
  {
+  "id": 708,
   "tamil": "saadaa",
   "hint": "",
   "english": "ordinary, not special (short for saadaaraṇa(m))",
@@ -5651,6 +6360,7 @@
   "tags": []
  },
  {
+  "id": 709,
   "tamil": "saadaaraṇam",
   "hint": "",
   "english": "ordinary, common",
@@ -5658,6 +6368,7 @@
   "tags": []
  },
  {
+  "id": 710,
   "tamil": "saamaan",
   "hint": "",
   "english": "thing, provisions",
@@ -5665,6 +6376,7 @@
   "tags": []
  },
  {
+  "id": 711,
   "tamil": "saambaar",
   "hint": "",
   "english": "sauce made of yellow split peas and spices",
@@ -5674,6 +6386,7 @@
   ]
  },
  {
+  "id": 712,
   "tamil": "saapḍu",
   "hint": "-r-, saapṭ-",
   "english": "eat",
@@ -5683,6 +6396,7 @@
   ]
  },
  {
+  "id": 713,
   "tamil": "saappaaḍu",
   "hint": "saapaaṭṭ-",
   "english": "food, meal",
@@ -5692,6 +6406,7 @@
   ]
  },
  {
+  "id": 714,
   "tamil": "saar",
   "hint": "",
   "english": "sir, a term of address",
@@ -5699,6 +6414,7 @@
   "tags": []
  },
  {
+  "id": 715,
   "tamil": "saayangaalam",
   "hint": "",
   "english": "evening",
@@ -5708,6 +6424,7 @@
   ]
  },
  {
+  "id": 716,
   "tamil": "saivam",
   "hint": "",
   "english": "vegetarian, vegetarianism",
@@ -5715,6 +6432,7 @@
   "tags": []
  },
  {
+  "id": 717,
   "tamil": "samaaḷi",
   "hint": "-kkir-, -cc-",
   "english": "manage, handle",
@@ -5722,6 +6440,7 @@
   "tags": []
  },
  {
+  "id": 718,
   "tamil": "samam",
   "hint": "",
   "english": "equality, equity",
@@ -5729,6 +6448,7 @@
   "tags": []
  },
  {
+  "id": 719,
   "tamil": "samayal",
   "hint": "",
   "english": "cooking",
@@ -5738,6 +6458,7 @@
   ]
  },
  {
+  "id": 720,
   "tamil": "samayam",
   "hint": "",
   "english": "time; (as a conjunction) when",
@@ -5747,6 +6468,7 @@
   ]
  },
  {
+  "id": 721,
   "tamil": "same",
   "hint": "-kkir-, -cc-",
   "english": "cook",
@@ -5756,6 +6478,7 @@
   ]
  },
  {
+  "id": 722,
   "tamil": "sammadam",
   "hint": "",
   "english": "being agreeable, OK",
@@ -5763,6 +6486,7 @@
   "tags": []
  },
  {
+  "id": 723,
   "tamil": "samuuga",
   "hint": "",
   "english": "social",
@@ -5770,6 +6494,7 @@
   "tags": []
  },
  {
+  "id": 724,
   "tamil": "samuugam",
   "hint": "",
   "english": "society",
@@ -5777,6 +6502,7 @@
   "tags": []
  },
  {
+  "id": 725,
   "tamil": "sandi",
   "hint": "-kkir-, -cc-",
   "english": "meet",
@@ -5784,6 +6510,7 @@
   "tags": []
  },
  {
+  "id": 726,
   "tamil": "sandooṣam",
   "hint": "",
   "english": "happiness",
@@ -5791,6 +6518,7 @@
   "tags": []
  },
  {
+  "id": 727,
   "tamil": "sanikkeḻame",
   "hint": "",
   "english": "Saturday",
@@ -5800,6 +6528,7 @@
   ]
  },
  {
+  "id": 728,
   "tamil": "saṇḍe",
   "hint": "",
   "english": "quarrel, fight",
@@ -5807,6 +6536,7 @@
   "tags": []
  },
  {
+  "id": 729,
   "tamil": "sarakku",
   "hint": "",
   "english": "goods, commodity",
@@ -5816,6 +6546,7 @@
   ]
  },
  {
+  "id": 730,
   "tamil": "saraṇaalayam",
   "hint": "",
   "english": "wild life sanctuary",
@@ -5823,6 +6554,7 @@
   "tags": []
  },
  {
+  "id": 731,
   "tamil": "sari",
   "hint": "",
   "english": "OK, fine, right",
@@ -5830,6 +6562,7 @@
   "tags": []
  },
  {
+  "id": 732,
   "tamil": "sariyaa",
   "hint": "",
   "english": "exactly",
@@ -5837,6 +6570,7 @@
   "tags": []
  },
  {
+  "id": 733,
   "tamil": "sariyaana",
   "hint": "",
   "english": "correct, appropriate",
@@ -5844,6 +6578,7 @@
   "tags": []
  },
  {
+  "id": 734,
   "tamil": "sattam",
   "hint": "",
   "english": "sound, noise",
@@ -5851,6 +6586,7 @@
   "tags": []
  },
  {
+  "id": 735,
   "tamil": "saṭṭe",
   "hint": "",
   "english": "shirt",
@@ -5860,6 +6596,7 @@
   ]
  },
  {
+  "id": 736,
   "tamil": "saykiḷ",
   "hint": "",
   "english": "bicycle",
@@ -5869,6 +6606,7 @@
   ]
  },
  {
+  "id": 737,
   "tamil": "seendu",
   "hint": "",
   "english": "together, jointly",
@@ -5876,6 +6614,7 @@
   "tags": []
  },
  {
+  "id": 738,
   "tamil": "seeru",
   "hint": "-r-, -nd-",
   "english": "join (intransitive)",
@@ -5883,6 +6622,7 @@
   "tags": []
  },
  {
+  "id": 739,
   "tamil": "seeve",
   "hint": "",
   "english": "service",
@@ -5890,6 +6630,7 @@
   "tags": []
  },
  {
+  "id": 740,
   "tamil": "selavaḷi",
   "hint": "-kkir-, -cc-",
   "english": "spend (money)",
@@ -5899,6 +6640,7 @@
   ]
  },
  {
+  "id": 741,
   "tamil": "selavu",
   "hint": "",
   "english": "expenses",
@@ -5908,6 +6650,7 @@
   ]
  },
  {
+  "id": 742,
   "tamil": "sele/silai",
   "hint": "",
   "english": "statue",
@@ -5915,6 +6658,7 @@
   "tags": []
  },
  {
+  "id": 743,
   "tamil": "sevappu",
   "hint": "",
   "english": "redness",
@@ -5922,6 +6666,7 @@
   "tags": []
  },
  {
+  "id": 744,
   "tamil": "sevvakkeḻame",
   "hint": "",
   "english": "Tuesday",
@@ -5931,6 +6676,7 @@
   ]
  },
  {
+  "id": 745,
   "tamil": "seyyi",
   "hint": "seyr-, senj-",
   "english": "do",
@@ -5938,6 +6684,7 @@
   "tags": []
  },
  {
+  "id": 746,
   "tamil": "sigicce",
   "hint": "",
   "english": "clinical treatment",
@@ -5947,6 +6694,7 @@
   ]
  },
  {
+  "id": 747,
   "tamil": "siikram",
   "hint": "",
   "english": "quickly",
@@ -5954,6 +6702,7 @@
   "tags": []
  },
  {
+  "id": 748,
   "tamil": "sila",
   "hint": "",
   "english": "some, a few",
@@ -5961,6 +6710,7 @@
   "tags": []
  },
  {
+  "id": 749,
   "tamil": "sillare",
   "hint": "",
   "english": "small change",
@@ -5970,6 +6720,7 @@
   ]
  },
  {
+  "id": 750,
   "tamil": "singam",
   "hint": "",
   "english": "lion",
@@ -5979,6 +6730,7 @@
   ]
  },
  {
+  "id": 751,
   "tamil": "Singapuur",
   "hint": "",
   "english": "Singapore",
@@ -5986,6 +6738,7 @@
   "tags": []
  },
  {
+  "id": 752,
   "tamil": "sinimaa",
   "hint": "",
   "english": "cinema, film",
@@ -5993,6 +6746,7 @@
   "tags": []
  },
  {
+  "id": 753,
   "tamil": "sinna/cinna",
   "hint": "",
   "english": "small",
@@ -6000,6 +6754,7 @@
   "tags": []
  },
  {
+  "id": 754,
   "tamil": "siranda",
   "hint": "",
   "english": "famous",
@@ -6007,6 +6762,7 @@
   "tags": []
  },
  {
+  "id": 755,
   "tamil": "siri (-kkir-,",
   "hint": "",
   "english": "-cc-) laugh",
@@ -6014,6 +6770,7 @@
   "tags": []
  },
  {
+  "id": 756,
   "tamil": "sirippu",
   "hint": "",
   "english": "laugh, laughter",
@@ -6021,6 +6778,7 @@
   "tags": []
  },
  {
+  "id": 757,
   "tamil": "sirpam",
   "hint": "",
   "english": "sculpture",
@@ -6028,6 +6786,7 @@
   "tags": []
  },
  {
+  "id": 758,
   "tamil": "sittire",
   "hint": "",
   "english": "the name of the first month in the Tamil calendar",
@@ -6037,6 +6796,7 @@
   ]
  },
  {
+  "id": 759,
   "tamil": "Sivan",
   "hint": "",
   "english": "the god Shiva",
@@ -6044,6 +6804,7 @@
   "tags": []
  },
  {
+  "id": 760,
   "tamil": "Skaaṭlaandu",
   "hint": "",
   "english": "Scotland",
@@ -6051,6 +6812,7 @@
   "tags": []
  },
  {
+  "id": 761,
   "tamil": "sollu (solr-, sonn-)/collu",
   "hint": "",
   "english": "say",
@@ -6058,6 +6820,7 @@
   "tags": []
  },
  {
+  "id": 762,
   "tamil": "sonda",
   "hint": "",
   "english": "own, native",
@@ -6065,6 +6828,7 @@
   "tags": []
  },
  {
+  "id": 763,
   "tamil": "sondakkaaran",
   "hint": "",
   "english": "relative (masc)",
@@ -6074,6 +6838,7 @@
   ]
  },
  {
+  "id": 764,
   "tamil": "sondakkaari",
   "hint": "",
   "english": "relative (fem)",
@@ -6083,6 +6848,7 @@
   ]
  },
  {
+  "id": 765,
   "tamil": "sooru/cooru",
   "hint": "",
   "english": "rice",
@@ -6092,6 +6858,7 @@
   ]
  },
  {
+  "id": 766,
   "tamil": "sovaru",
   "hint": "",
   "english": "wall",
@@ -6101,6 +6868,7 @@
   ]
  },
  {
+  "id": 767,
   "tamil": "sṭaampu",
   "hint": "",
   "english": "stamp",
@@ -6108,6 +6876,7 @@
   "tags": []
  },
  {
+  "id": 768,
   "tamil": "sṭaap",
   "hint": "",
   "english": "stop",
@@ -6115,6 +6884,7 @@
   "tags": []
  },
  {
+  "id": 769,
   "tamil": "sṭayl",
   "hint": "",
   "english": "style",
@@ -6122,6 +6892,7 @@
   "tags": []
  },
  {
+  "id": 770,
   "tamil": "sudandiram",
   "hint": "",
   "english": "freedom, independence",
@@ -6129,6 +6900,7 @@
   "tags": []
  },
  {
+  "id": 771,
   "tamil": "surukkamaa",
   "hint": "",
   "english": "briefly",
@@ -6136,6 +6908,7 @@
   "tags": []
  },
  {
+  "id": 772,
   "tamil": "suttam",
   "hint": "",
   "english": "purity; cleanliness",
@@ -6143,6 +6916,7 @@
   "tags": []
  },
  {
+  "id": 773,
   "tamil": "suttipaaru",
   "hint": "-paakkir-, -paatt-",
   "english": "sightsee, visit",
@@ -6152,6 +6926,7 @@
   ]
  },
  {
+  "id": 774,
   "tamil": "suuḍu",
   "hint": "",
   "english": "heat, hot",
@@ -6159,6 +6934,7 @@
   "tags": []
  },
  {
+  "id": 775,
   "tamil": "suuriyan",
   "hint": "",
   "english": "sun",
@@ -6168,6 +6944,7 @@
   ]
  },
  {
+  "id": 776,
   "tamil": "suuḻnele/ suuḻnilai",
   "hint": "",
   "english": "background, environment",
@@ -6175,6 +6952,7 @@
   "tags": []
  },
  {
+  "id": 777,
   "tamil": "taamadam",
   "hint": "",
   "english": "delay",
@@ -6182,6 +6960,7 @@
   "tags": []
  },
  {
+  "id": 778,
   "tamil": "taamadamaa",
   "hint": "",
   "english": "late",
@@ -6191,6 +6970,7 @@
   ]
  },
  {
+  "id": 779,
   "tamil": "taan",
   "hint": "",
   "english": "(one)self",
@@ -6198,6 +6978,7 @@
   "tags": []
  },
  {
+  "id": 780,
   "tamil": "taan/-daan/ -ttaan",
   "hint": "",
   "english": "(emphatic word)",
@@ -6205,6 +6986,7 @@
   "tags": []
  },
  {
+  "id": 781,
   "tamil": "taanga(ḷ)",
   "hint": "",
   "english": "(them)selves",
@@ -6212,6 +6994,7 @@
   "tags": []
  },
  {
+  "id": 782,
   "tamil": "taaraaḷamaa",
   "hint": "",
   "english": "by all means, freely",
@@ -6219,6 +7002,7 @@
   "tags": []
  },
  {
+  "id": 783,
   "tamil": "Taaraasuram",
   "hint": "",
   "english": "name of a place (in Thanjavur district)",
@@ -6228,6 +7012,7 @@
   ]
  },
  {
+  "id": 784,
   "tamil": "taattaa",
   "hint": "",
   "english": "grandfather",
@@ -6237,6 +7022,7 @@
   ]
  },
  {
+  "id": 785,
   "tamil": "tabaal",
   "hint": "",
   "english": "mail",
@@ -6244,6 +7030,7 @@
   "tags": []
  },
  {
+  "id": 786,
   "tamil": "taḍave",
   "hint": "",
   "english": "time, occasion",
@@ -6253,6 +7040,7 @@
   ]
  },
  {
+  "id": 787,
   "tamil": "taḍu",
   "hint": "-kkir,-tt-",
   "english": "prevent",
@@ -6260,6 +7048,7 @@
   "tags": []
  },
  {
+  "id": 788,
   "tamil": "takkaaḷi",
   "hint": "",
   "english": "tomato",
@@ -6269,6 +7058,7 @@
   ]
  },
  {
+  "id": 789,
   "tamil": "talappu",
   "hint": "",
   "english": "caption, title",
@@ -6276,6 +7066,7 @@
   "tags": []
  },
  {
+  "id": 790,
   "tamil": "tale",
   "hint": "",
   "english": "head",
@@ -6285,6 +7076,7 @@
   ]
  },
  {
+  "id": 791,
   "tamil": "taleme aluvalagam",
   "hint": "",
   "english": "head office, headquarters",
@@ -6294,6 +7086,7 @@
   ]
  },
  {
+  "id": 792,
   "tamil": "taleme",
   "hint": "",
   "english": "leadership",
@@ -6301,6 +7094,7 @@
   "tags": []
  },
  {
+  "id": 793,
   "tamil": "talevali",
   "hint": "",
   "english": "headache",
@@ -6310,6 +7104,7 @@
   ]
  },
  {
+  "id": 794,
   "tamil": "tambi",
   "hint": "",
   "english": "younger brother",
@@ -6319,6 +7114,7 @@
   ]
  },
  {
+  "id": 795,
   "tamil": "Tamiḻ",
   "hint": "",
   "english": "Tamil",
@@ -6326,6 +7122,7 @@
   "tags": []
  },
  {
+  "id": 796,
   "tamil": "Tamiḻnaaḍu",
   "hint": "",
   "english": "the state of Tamil Nadu",
@@ -6333,6 +7130,7 @@
   "tags": []
  },
  {
+  "id": 797,
   "tamil": "tangacci",
   "hint": "",
   "english": "younger sister",
@@ -6342,6 +7140,7 @@
   ]
  },
  {
+  "id": 798,
   "tamil": "tangu",
   "hint": "-r-, -n-",
   "english": "stay",
@@ -6349,6 +7148,7 @@
   "tags": []
  },
  {
+  "id": 799,
   "tamil": "tanippaṭṭa",
   "hint": "",
   "english": "individual, particular",
@@ -6356,6 +7156,7 @@
   "tags": []
  },
  {
+  "id": 800,
   "tamil": "taṇikke",
   "hint": "",
   "english": "inspection",
@@ -6363,6 +7164,7 @@
   "tags": []
  },
  {
+  "id": 801,
   "tamil": "taṇṇi",
   "hint": "",
   "english": "water",
@@ -6372,6 +7174,7 @@
   ]
  },
  {
+  "id": 802,
   "tamil": "tappiḍu",
   "hint": "-r-, -ṭṭ-",
   "english": "mistake, get wrong",
@@ -6379,6 +7182,7 @@
   "tags": []
  },
  {
+  "id": 803,
   "tamil": "tappu",
   "hint": "",
   "english": "mistake, fault",
@@ -6386,6 +7190,7 @@
   "tags": []
  },
  {
+  "id": 804,
   "tamil": "taragar",
   "hint": "",
   "english": "agent, broker",
@@ -6393,6 +7198,7 @@
   "tags": []
  },
  {
+  "id": 805,
   "tamil": "tarceyalaa",
   "hint": "",
   "english": "by chance, accidentally",
@@ -6400,6 +7206,7 @@
   "tags": []
  },
  {
+  "id": 806,
   "tamil": "tare",
   "hint": "",
   "english": "ground, floor",
@@ -6409,6 +7216,7 @@
   ]
  },
  {
+  "id": 807,
   "tamil": "tavira",
   "hint": "",
   "english": "except",
@@ -6416,6 +7224,7 @@
   "tags": []
  },
  {
+  "id": 808,
   "tamil": "tay",
   "hint": "",
   "english": "the name of the tenth month in the Tamil calendar",
@@ -6425,6 +7234,7 @@
   ]
  },
  {
+  "id": 809,
   "tamil": "tayaar",
   "hint": "",
   "english": "ready",
@@ -6432,6 +7242,7 @@
   "tags": []
  },
  {
+  "id": 810,
   "tamil": "tayaari",
   "hint": "-kkir, -cc-",
   "english": "prepare, produce, make, manufacture",
@@ -6439,6 +7250,7 @@
   "tags": []
  },
  {
+  "id": 811,
   "tamil": "tayakkam",
   "hint": "",
   "english": "hesitation",
@@ -6446,6 +7258,7 @@
   "tags": []
  },
  {
+  "id": 812,
   "tamil": "tayangu",
   "hint": "-r-, -n-",
   "english": "hesitate",
@@ -6453,6 +7266,7 @@
   "tags": []
  },
  {
+  "id": 813,
   "tamil": "tayircooru",
   "hint": "",
   "english": "rice mixed in yoghurt",
@@ -6462,6 +7276,7 @@
   ]
  },
  {
+  "id": 814,
   "tamil": "tayiru",
   "hint": "",
   "english": "yoghurt",
@@ -6471,6 +7286,7 @@
   ]
  },
  {
+  "id": 815,
   "tamil": "tayriyam",
   "hint": "",
   "english": "courage, boldness",
@@ -6478,6 +7294,7 @@
   "tags": []
  },
  {
+  "id": 816,
   "tamil": "tayyakkaararu",
   "hint": "",
   "english": "tailor",
@@ -6485,6 +7302,7 @@
   "tags": []
  },
  {
+  "id": 817,
   "tamil": "tayyi",
   "hint": "takkir-, tacc-",
   "english": "stitch, sew; get stitched/sewn",
@@ -6492,6 +7310,7 @@
   "tags": []
  },
  {
+  "id": 818,
   "tamil": "teedi",
   "hint": "",
   "english": "day, date",
@@ -6501,6 +7320,7 @@
   ]
  },
  {
+  "id": 819,
   "tamil": "teengaa(y)",
   "hint": "",
   "english": "coconut",
@@ -6510,6 +7330,7 @@
   ]
  },
  {
+  "id": 820,
   "tamil": "teeve",
   "hint": "",
   "english": "need",
@@ -6517,6 +7338,7 @@
   "tags": []
  },
  {
+  "id": 821,
   "tamil": "tennamaram",
   "hint": "",
   "english": "coconut tree",
@@ -6526,6 +7348,7 @@
   ]
  },
  {
+  "id": 822,
   "tamil": "tennambiḷḷe",
   "hint": "",
   "english": "coconut sapling",
@@ -6533,6 +7356,7 @@
   "tags": []
  },
  {
+  "id": 823,
   "tamil": "tera",
   "hint": "-kkir-, -nd-",
   "english": "open",
@@ -6540,6 +7364,7 @@
   "tags": []
  },
  {
+  "id": 824,
   "tamil": "terappu/tir appu",
   "hint": "",
   "english": "opening, inauguration",
@@ -6547,6 +7372,7 @@
   "tags": []
  },
  {
+  "id": 825,
   "tamil": "teriyaadu",
   "hint": "",
   "english": "not know (with dative subject)",
@@ -6554,6 +7380,7 @@
   "tags": []
  },
  {
+  "id": 826,
   "tamil": "teriyum",
   "hint": "past -nj-",
   "english": "know (with dative subject)",
@@ -6561,6 +7388,7 @@
   "tags": []
  },
  {
+  "id": 827,
   "tamil": "teru",
   "hint": "",
   "english": "street",
@@ -6570,6 +7398,7 @@
   ]
  },
  {
+  "id": 828,
   "tamil": "tiḍiir",
   "hint": "",
   "english": "onomatopoeic word for suddenness",
@@ -6577,6 +7406,7 @@
   "tags": []
  },
  {
+  "id": 829,
   "tamil": "tiḍiirnu",
   "hint": "",
   "english": "suddenly",
@@ -6584,6 +7414,7 @@
   "tags": []
  },
  {
+  "id": 830,
   "tamil": "tii",
   "hint": "",
   "english": "fire",
@@ -6593,6 +7424,7 @@
   ]
  },
  {
+  "id": 831,
   "tamil": "tingakkeḻame",
   "hint": "",
   "english": "Monday",
@@ -6602,6 +7434,7 @@
   ]
  },
  {
+  "id": 832,
   "tamil": "tirumba",
   "hint": "",
   "english": "back, again",
@@ -6609,6 +7442,7 @@
   "tags": []
  },
  {
+  "id": 833,
   "tamil": "tirumaṇam",
   "hint": "",
   "english": "marriage",
@@ -6616,6 +7450,7 @@
   "tags": []
  },
  {
+  "id": 834,
   "tamil": "tirumbu",
   "hint": "-r-, -n-",
   "english": "return, go back; turn (e.g. at a corner)",
@@ -6623,6 +7458,7 @@
   "tags": []
  },
  {
+  "id": 835,
   "tamil": "tiruppi",
   "hint": "",
   "english": "back, in return",
@@ -6630,6 +7466,7 @@
   "tags": []
  },
  {
+  "id": 836,
   "tamil": "tiruppu",
   "hint": "-r-, -n-",
   "english": "return, give back",
@@ -6637,6 +7474,7 @@
   "tags": []
  },
  {
+  "id": 837,
   "tamil": "Tiruvaṇṇaamale",
   "hint": "",
   "english": "Tiruvannamalai (name of a town in N. Arcot District)",
@@ -6644,6 +7482,7 @@
   "tags": []
  },
  {
+  "id": 838,
   "tamil": "tiruviḻaa",
   "hint": "",
   "english": "festival",
@@ -6651,6 +7490,7 @@
   "tags": []
  },
  {
+  "id": 839,
   "tamil": "tiṭṭam",
   "hint": "",
   "english": "plan",
@@ -6658,6 +7498,7 @@
   "tags": []
  },
  {
+  "id": 840,
   "tamil": "tiṭṭampooḍu",
   "hint": "-r-, ṭṭ-",
   "english": "plan, draw a plan",
@@ -6665,6 +7506,7 @@
   "tags": []
  },
  {
+  "id": 841,
   "tamil": "tiṭṭappaḍi",
   "hint": "",
   "english": "according to plan",
@@ -6672,6 +7514,7 @@
   "tags": []
  },
  {
+  "id": 842,
   "tamil": "tiṭṭu",
   "hint": "-r-, -n-",
   "english": "scold",
@@ -6679,6 +7522,7 @@
   "tags": []
  },
  {
+  "id": 843,
   "tamil": "toḍandu",
   "hint": "",
   "english": "continuously",
@@ -6686,6 +7530,7 @@
   "tags": []
  },
  {
+  "id": 844,
   "tamil": "tole (-kkir-,",
   "hint": "",
   "english": "-cc-) lose",
@@ -6693,6 +7538,7 @@
   "tags": []
  },
  {
+  "id": 845,
   "tamil": "toḷaayiram",
   "hint": "",
   "english": "nine hundred",
@@ -6702,6 +7548,7 @@
   ]
  },
  {
+  "id": 846,
   "tamil": "toṇṇuuru",
   "hint": "",
   "english": "ninety",
@@ -6711,6 +7558,7 @@
   ]
  },
  {
+  "id": 847,
   "tamil": "tovaram paruppu",
   "hint": "",
   "english": "split lentil",
@@ -6720,6 +7568,7 @@
   ]
  },
  {
+  "id": 848,
   "tamil": "toḻil",
   "hint": "",
   "english": "profession, vocation",
@@ -6727,6 +7576,7 @@
   "tags": []
  },
  {
+  "id": 849,
   "tamil": "tuṇi",
   "hint": "",
   "english": "cloth, clothes, garments",
@@ -6736,6 +7586,7 @@
   ]
  },
  {
+  "id": 850,
   "tamil": "tuṇukku",
   "hint": "",
   "english": "joke, titbit",
@@ -6743,6 +7594,7 @@
   "tags": []
  },
  {
+  "id": 851,
   "tamil": "tuukkam",
   "hint": "",
   "english": "sleep",
@@ -6750,6 +7602,7 @@
   "tags": []
  },
  {
+  "id": 852,
   "tamil": "tuungu (-r-,",
   "hint": "",
   "english": "-n-) sleep",
@@ -6757,6 +7610,7 @@
   "tags": []
  },
  {
+  "id": 853,
   "tamil": "ṭaaksi/ṭæksi",
   "hint": "",
   "english": "taxi",
@@ -6766,6 +7620,7 @@
   ]
  },
  {
+  "id": 854,
   "tamil": "ṭaaksikkaar- anga(ḷ)",
   "hint": "",
   "english": "taxi people, taxi drivers",
@@ -6776,6 +7631,7 @@
   ]
  },
  {
+  "id": 855,
   "tamil": "ṭeylar",
   "hint": "",
   "english": "tailor",
@@ -6783,6 +7639,7 @@
   "tags": []
  },
  {
+  "id": 856,
   "tamil": "ṭifan",
   "hint": "",
   "english": "tiffin, snack",
@@ -6792,6 +7649,7 @@
   ]
  },
  {
+  "id": 857,
   "tamil": "ṭii",
   "hint": "",
   "english": "tea",
@@ -6801,6 +7659,7 @@
   ]
  },
  {
+  "id": 858,
   "tamil": "ṭikkeṭ",
   "hint": "",
   "english": "ticket",
@@ -6810,6 +7669,7 @@
   ]
  },
  {
+  "id": 859,
   "tamil": "ṭi vi",
   "hint": "",
   "english": "TV",
@@ -6817,6 +7677,7 @@
   "tags": []
  },
  {
+  "id": 860,
   "tamil": "ṭreyn",
   "hint": "",
   "english": "train",
@@ -6826,6 +7687,7 @@
   ]
  },
  {
+  "id": 861,
   "tamil": "ukkaaru (-r-,",
   "hint": "",
   "english": "-nd-) sit down",
@@ -6833,6 +7695,7 @@
   "tags": []
  },
  {
+  "id": 862,
   "tamil": "uḷḷe",
   "hint": "",
   "english": "inside, within; (as a conjunction) until, by (the time that)",
@@ -6840,6 +7703,7 @@
   "tags": []
  },
  {
+  "id": 863,
   "tamil": "uṇḍu",
   "hint": "",
   "english": "be (with no tense difference)",
@@ -6847,6 +7711,7 @@
   "tags": []
  },
  {
+  "id": 864,
   "tamil": "uppu",
   "hint": "",
   "english": "salt",
@@ -6856,6 +7721,7 @@
   ]
  },
  {
+  "id": 865,
   "tamil": "uppumaa",
   "hint": "",
   "english": "cooked cream of wheat",
@@ -6865,6 +7731,7 @@
   ]
  },
  {
+  "id": 866,
   "tamil": "uruḷekkeḻangu",
   "hint": "",
   "english": "potato",
@@ -6874,6 +7741,7 @@
   ]
  },
  {
+  "id": 867,
   "tamil": "uruḷu",
   "hint": "-r-, uruṇḍ-",
   "english": "roll",
@@ -6881,6 +7749,7 @@
   "tags": []
  },
  {
+  "id": 868,
   "tamil": "uuru",
   "hint": "",
   "english": "village, town, place where people live",
@@ -6890,6 +7759,7 @@
   ]
  },
  {
+  "id": 869,
   "tamil": "uurukaa(y)",
   "hint": "",
   "english": "a pickle",
@@ -6899,6 +7769,7 @@
   ]
  },
  {
+  "id": 870,
   "tamil": "uusi",
   "hint": "",
   "english": "needle",
@@ -6906,6 +7777,7 @@
   "tags": []
  },
  {
+  "id": 871,
   "tamil": "uusi pooḍu",
   "hint": "-r-, ṭṭ-",
   "english": "inject",
@@ -6915,6 +7787,7 @@
   ]
  },
  {
+  "id": 872,
   "tamil": "Uuṭṭi",
   "hint": "",
   "english": "Ooty (a town in the Nilgiri Hills)",
@@ -6922,6 +7795,7 @@
   "tags": []
  },
  {
+  "id": 873,
   "tamil": "vaa",
   "hint": "var-, vand-",
   "english": "come",
@@ -6929,6 +7803,7 @@
   "tags": []
  },
  {
+  "id": 874,
   "tamil": "vaaḍage",
   "hint": "",
   "english": "rent",
@@ -6936,6 +7811,7 @@
   "tags": []
  },
  {
+  "id": 875,
   "tamil": "vaandi",
   "hint": "",
   "english": "vomiting",
@@ -6945,6 +7821,7 @@
   ]
  },
  {
+  "id": 876,
   "tamil": "vaangu (-r-,",
   "hint": "",
   "english": "-n-) buy",
@@ -6954,6 +7831,7 @@
   ]
  },
  {
+  "id": 877,
   "tamil": "vaaram",
   "hint": "",
   "english": "week",
@@ -6963,6 +7841,7 @@
   ]
  },
  {
+  "id": 878,
   "tamil": "vaartte",
   "hint": "",
   "english": "word",
@@ -6970,6 +7849,7 @@
   "tags": []
  },
  {
+  "id": 879,
   "tamil": "vaaḻepaḻam",
   "hint": "",
   "english": "banana, plantain",
@@ -6979,6 +7859,7 @@
   ]
  },
  {
+  "id": 880,
   "tamil": "vaaḻkke",
   "hint": "",
   "english": "life",
@@ -6986,6 +7867,7 @@
   "tags": []
  },
  {
+  "id": 881,
   "tamil": "vaḍe",
   "hint": "",
   "english": "a snack made of lentil or chickpea paste and fried in oil",
@@ -6995,6 +7877,7 @@
   ]
  },
  {
+  "id": 882,
   "tamil": "vaguppu",
   "hint": "",
   "english": "class",
@@ -7002,6 +7885,7 @@
   "tags": []
  },
  {
+  "id": 883,
   "tamil": "valadu",
   "hint": "",
   "english": "right (side)",
@@ -7011,6 +7895,7 @@
   ]
  },
  {
+  "id": 884,
   "tamil": "vali",
   "hint": "-kk-, -cc-",
   "english": "ache, pain (with dative of person)",
@@ -7020,6 +7905,7 @@
   ]
  },
  {
+  "id": 885,
   "tamil": "valu",
   "hint": "",
   "english": "hardness",
@@ -7027,6 +7913,7 @@
   "tags": []
  },
  {
+  "id": 886,
   "tamil": "vaḷaru",
   "hint": "-r-, -nd-",
   "english": "grow, develop, grow up",
@@ -7034,6 +7921,7 @@
   "tags": []
  },
  {
+  "id": 887,
   "tamil": "vaḷaru",
   "hint": "-kkir-, -tt-",
   "english": "rear, bring up",
@@ -7041,6 +7929,7 @@
   "tags": []
  },
  {
+  "id": 888,
   "tamil": "vaḷatti",
   "hint": "",
   "english": "tall",
@@ -7048,6 +7937,7 @@
   "tags": []
  },
  {
+  "id": 889,
   "tamil": "vaṇakkam",
   "hint": "",
   "english": "greetings",
@@ -7057,6 +7947,7 @@
   ]
  },
  {
+  "id": 890,
   "tamil": "varadaccane",
   "hint": "",
   "english": "dowry",
@@ -7064,6 +7955,7 @@
   "tags": []
  },
  {
+  "id": 891,
   "tamil": "varekkum",
   "hint": "",
   "english": "up to, until",
@@ -7071,6 +7963,7 @@
   "tags": []
  },
  {
+  "id": 892,
   "tamil": "varise",
   "hint": "",
   "english": "line, queue",
@@ -7078,6 +7971,7 @@
   "tags": []
  },
  {
+  "id": 893,
   "tamil": "varuṣam",
   "hint": "",
   "english": "year",
@@ -7087,6 +7981,7 @@
   ]
  },
  {
+  "id": 894,
   "tamil": "vasadi",
   "hint": "",
   "english": "convenience, facility",
@@ -7094,6 +7989,7 @@
   "tags": []
  },
  {
+  "id": 895,
   "tamil": "vavvaa(l)",
   "hint": "",
   "english": "bat (mammal)",
@@ -7103,6 +7999,7 @@
   ]
  },
  {
+  "id": 896,
   "tamil": "vayasu",
   "hint": "",
   "english": "age",
@@ -7112,6 +8009,7 @@
   ]
  },
  {
+  "id": 897,
   "tamil": "vaygaasi",
   "hint": "",
   "english": "the name of the second month in the Tamil calendar",
@@ -7121,6 +8019,7 @@
   ]
  },
  {
+  "id": 898,
   "tamil": "vayiru",
   "hint": "vayitt-",
   "english": "stomach",
@@ -7130,6 +8029,7 @@
   ]
  },
  {
+  "id": 899,
   "tamil": "vayittupookku",
   "hint": "",
   "english": "diarrhoea",
@@ -7139,6 +8039,7 @@
   ]
  },
  {
+  "id": 900,
   "tamil": "vayttiyam",
   "hint": "",
   "english": "medical treatment",
@@ -7148,6 +8049,7 @@
   ]
  },
  {
+  "id": 901,
   "tamil": "vayyi",
   "hint": "vakkir-, vacc-",
   "english": "put, place; cause",
@@ -7155,6 +8057,7 @@
   "tags": []
  },
  {
+  "id": 902,
   "tamil": "vaḻakkamaana",
   "hint": "",
   "english": "usual",
@@ -7162,6 +8065,7 @@
   "tags": []
  },
  {
+  "id": 903,
   "tamil": "vaḻukku",
   "hint": "-r-, -n-",
   "english": "slip, be slippery",
@@ -7169,6 +8073,7 @@
   "tags": []
  },
  {
+  "id": 904,
   "tamil": "vaḻi",
   "hint": "",
   "english": "pathway, path, way",
@@ -7176,6 +8081,7 @@
   "tags": []
  },
  {
+  "id": 905,
   "tamil": "væn",
   "hint": "",
   "english": "van",
@@ -7185,6 +8091,7 @@
   ]
  },
  {
+  "id": 906,
   "tamil": "vedam",
   "hint": "",
   "english": "manner, way",
@@ -7192,6 +8099,7 @@
   "tags": []
  },
  {
+  "id": 907,
   "tamil": "veeḍikke",
   "hint": "",
   "english": "fun, amusement, entertainment",
@@ -7199,6 +8107,7 @@
   "tags": []
  },
  {
+  "id": 908,
   "tamil": "veeḍikkeyaa",
   "hint": "",
   "english": "entertaining",
@@ -7206,6 +8115,7 @@
   "tags": []
  },
  {
+  "id": 909,
   "tamil": "veegam",
   "hint": "",
   "english": "speed",
@@ -7213,6 +8123,7 @@
   "tags": []
  },
  {
+  "id": 910,
   "tamil": "veele",
   "hint": "",
   "english": "work",
@@ -7220,6 +8131,7 @@
   "tags": []
  },
  {
+  "id": 911,
   "tamil": "veele paaru",
   "hint": "paakkir-, paatt-",
   "english": "work, do a job (usually not a manual job)",
@@ -7227,6 +8139,7 @@
   "tags": []
  },
  {
+  "id": 912,
   "tamil": "veeḷe",
   "hint": "",
   "english": "time, occasion",
@@ -7236,6 +8149,7 @@
   ]
  },
  {
+  "id": 913,
   "tamil": "veeṇḍaam",
   "hint": "",
   "english": "not want",
@@ -7243,6 +8157,7 @@
   "tags": []
  },
  {
+  "id": 914,
   "tamil": "veeṇḍiyadu",
   "hint": "",
   "english": "things needed, the necessary",
@@ -7250,6 +8165,7 @@
   "tags": []
  },
  {
+  "id": 915,
   "tamil": "veeṇum",
   "hint": "",
   "english": "want, need",
@@ -7257,6 +8173,7 @@
   "tags": []
  },
  {
+  "id": 916,
   "tamil": "veeppamaram",
   "hint": "",
   "english": "neem tree",
@@ -7266,6 +8183,7 @@
   ]
  },
  {
+  "id": 917,
   "tamil": "veere",
   "hint": "",
   "english": "else, other, different, some other (thing)",
@@ -7273,6 +8191,7 @@
   "tags": []
  },
  {
+  "id": 918,
   "tamil": "veeṭṭu",
   "hint": "",
   "english": "firecracker, gunshot",
@@ -7280,6 +8199,7 @@
   "tags": []
  },
  {
+  "id": 919,
   "tamil": "velagu",
   "hint": "-r-, -n-",
   "english": "withdraw, stay out",
@@ -7287,6 +8207,7 @@
   "tags": []
  },
  {
+  "id": 920,
   "tamil": "veḷambaram",
   "hint": "",
   "english": "advertisement, publicity",
@@ -7294,6 +8215,7 @@
   "tags": []
  },
  {
+  "id": 921,
   "tamil": "veḷambara- paḍuttu",
   "hint": "-r-, -n-",
   "english": "advertise, publicise",
@@ -7301,6 +8223,7 @@
   "tags": []
  },
  {
+  "id": 922,
   "tamil": "veḷeyaaḍu",
   "hint": "-r-, -n-",
   "english": "play",
@@ -7308,6 +8231,7 @@
   "tags": []
  },
  {
+  "id": 923,
   "tamil": "veḷeyaaḍu",
   "hint": "-ṭṭ-",
   "english": "game",
@@ -7315,6 +8239,7 @@
   "tags": []
  },
  {
+  "id": 924,
   "tamil": "veḷinaaṭuk- kaaranga(ḷ)",
   "hint": "",
   "english": "foreigners",
@@ -7322,6 +8247,7 @@
   "tags": []
  },
  {
+  "id": 925,
   "tamil": "veḷiye",
   "hint": "",
   "english": "out, outside",
@@ -7329,6 +8255,7 @@
   "tags": []
  },
  {
+  "id": 926,
   "tamil": "veḷḷikkeḻame",
   "hint": "",
   "english": "Friday",
@@ -7338,6 +8265,7 @@
   ]
  },
  {
+  "id": 927,
   "tamil": "vengaayam",
   "hint": "",
   "english": "onion",
@@ -7347,6 +8275,7 @@
   ]
  },
  {
+  "id": 928,
   "tamil": "veṇḍekaa(y)",
   "hint": "",
   "english": "okra, lady's finger",
@@ -7356,6 +8285,7 @@
   ]
  },
  {
+  "id": 929,
   "tamil": "veyil",
   "hint": "",
   "english": "sunshine",
@@ -7365,6 +8295,7 @@
   ]
  },
  {
+  "id": 930,
   "tamil": "veyil aḍi",
   "hint": "-kk-, -cc-",
   "english": "be hot",
@@ -7372,6 +8303,7 @@
   "tags": []
  },
  {
+  "id": 931,
   "tamil": "vibattu",
   "hint": "",
   "english": "accident",
@@ -7379,6 +8311,7 @@
   "tags": []
  },
  {
+  "id": 932,
   "tamil": "viḍa",
   "hint": "",
   "english": "than",
@@ -7386,6 +8319,7 @@
   "tags": []
  },
  {
+  "id": 933,
   "tamil": "viḍu",
   "hint": "-r-, viṭṭ-",
   "english": "leave, let go",
@@ -7393,6 +8327,7 @@
   "tags": []
  },
  {
+  "id": 934,
   "tamil": "viiḍu",
   "hint": "viiṭṭ-",
   "english": "house, home",
@@ -7402,6 +8337,7 @@
   ]
  },
  {
+  "id": 935,
   "tamil": "viiṭṭukkaararu",
   "hint": "",
   "english": "man of the house, husband, owner of the house",
@@ -7412,6 +8348,7 @@
   ]
  },
  {
+  "id": 936,
   "tamil": "viiṭṭukkaari",
   "hint": "",
   "english": "wife (informal)",
@@ -7421,6 +8358,7 @@
   ]
  },
  {
+  "id": 937,
   "tamil": "viiṭṭupaaḍam",
   "hint": "",
   "english": "homework",
@@ -7428,6 +8366,7 @@
   "tags": []
  },
  {
+  "id": 938,
   "tamil": "villu",
   "hint": "vikkir-, vitt-",
   "english": "sell",
@@ -7437,6 +8376,7 @@
   ]
  },
  {
+  "id": 939,
   "tamil": "vimaanam",
   "hint": "",
   "english": "aeroplane",
@@ -7446,6 +8386,7 @@
   ]
  },
  {
+  "id": 940,
   "tamil": "viruppu veruppu",
   "hint": "",
   "english": "likes and dislikes",
@@ -7453,6 +8394,7 @@
   "tags": []
  },
  {
+  "id": 941,
   "tamil": "viruviruppaa",
   "hint": "",
   "english": "exciting",
@@ -7460,6 +8402,7 @@
   "tags": []
  },
  {
+  "id": 942,
   "tamil": "viseeṣam",
   "hint": "",
   "english": "special event, function",
@@ -7467,6 +8410,7 @@
   "tags": []
  },
  {
+  "id": 943,
   "tamil": "viṣayam",
   "hint": "",
   "english": "news, matter",
@@ -7474,6 +8418,7 @@
   "tags": []
  },
  {
+  "id": 944,
   "tamil": "vittiyaasam",
   "hint": "",
   "english": "difference",
@@ -7481,6 +8426,7 @@
   "tags": []
  },
  {
+  "id": 945,
   "tamil": "viṭṭaa(l)",
   "hint": "",
   "english": "other than, besides",
@@ -7488,6 +8434,7 @@
   "tags": []
  },
  {
+  "id": 946,
   "tamil": "viṭṭukuḍu",
   "hint": "-kkir-, -tt-",
   "english": "concede, give up",
@@ -7495,6 +8442,7 @@
   "tags": []
  },
  {
+  "id": 947,
   "tamil": "vivaagarattu",
   "hint": "",
   "english": "divorce",
@@ -7502,6 +8450,7 @@
   "tags": []
  },
  {
+  "id": 948,
   "tamil": "viyaaḻakkeḻame",
   "hint": "",
   "english": "Thursday",
@@ -7511,6 +8460,7 @@
   ]
  },
  {
+  "id": 949,
   "tamil": "viyaadi",
   "hint": "",
   "english": "disease",
@@ -7520,6 +8470,7 @@
   ]
  },
  {
+  "id": 950,
   "tamil": "viḻaa",
   "hint": "",
   "english": "festival, celebration, function",
@@ -7527,6 +8478,7 @@
   "tags": []
  },
  {
+  "id": 951,
   "tamil": "viḻu",
   "hint": "-r-, -nd-",
   "english": "fall",
@@ -7534,6 +8486,7 @@
   "tags": []
  },
  {
+  "id": 952,
   "tamil": "vyaabaaram",
   "hint": "",
   "english": "business",
@@ -7541,6 +8494,7 @@
   "tags": []
  },
  {
+  "id": 953,
   "tamil": "yaane",
   "hint": "",
   "english": "elephant",
@@ -7550,6 +8504,7 @@
   ]
  },
  {
+  "id": 954,
   "tamil": "yaanekuṭṭi",
   "hint": "",
   "english": "elephant calf",
@@ -7559,6 +8514,7 @@
   ]
  },
  {
+  "id": 955,
   "tamil": "yaaroo",
   "hint": "",
   "english": "someone",
@@ -7566,6 +8522,7 @@
   "tags": []
  },
  {
+  "id": 956,
   "tamil": "yaaru",
   "hint": "",
   "english": "who",
@@ -7575,6 +8532,7 @@
   ]
  },
  {
+  "id": 957,
   "tamil": "Yaaḻppaaṇam",
   "hint": "",
   "english": "Jaffna",
@@ -7582,6 +8540,7 @@
   "tags": []
  },
  {
+  "id": 958,
   "tamil": "yoosane",
   "hint": "",
   "english": "suggestion, advice, thought",
@@ -7589,6 +8548,7 @@
   "tags": []
  },
  {
+  "id": 959,
   "tamil": "yoosi",
   "hint": "-kkir-, -cc-",
   "english": "think",
