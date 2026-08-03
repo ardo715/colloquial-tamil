@@ -43,7 +43,7 @@ export function examplesFor(word, max = 3) {
 
 // Common colloquial suffixes → a short grammatical note. Longest first.
 const SUFFIXES = [
-  ["ukku", "to / for (dative)"], ["kku", "to / for (dative)"], ["kki", "on (time)"],
+  ["ukku", "to / for (dative)"], ["kku", "to / for (dative)"], ["kki", "at (o'clock)"],
   ["kiṭṭe", "to / near (person)"], ["kiṭṭa", "to / near (person)"],
   ["ooda", "of / with (genitive)"], ["oda", "of / with (genitive)"], ["oode", "of / with"],
   ["aale", "by / with (instrumental)"], ["aala", "by / with (instrumental)"],
@@ -52,6 +52,21 @@ const SUFFIXES = [
   ["daan", "(emphatic)"], ["taan", "(emphatic)"],
   ["aa", "(question)"], ["oo", "or / (question)"], ["um", "also / and"],
 ];
+
+// Irregular pronoun case-forms that aren't vocab headwords, so the token-by-token
+// gloss would otherwise blank them out. (naan → enakku, nii → unakku, …)
+const PRONOUN_FORMS = {
+  enakku: "to me (dative)",
+  unakku: "to you (dative)",
+  ungaḷukku: "to you (dative, polite)",
+  namakku: "to us (dative)",
+  avanukku: "to him (dative)",
+  avaḷukku: "to her (dative)",
+  avangaḷukku: "to them (dative)",
+  en: "my",
+  un: "your",
+  unga: "your (polite)",
+};
 
 // A hint marks a verb when it lists tense affixes ("-r-, -n-") or several stems
 // ("var-, varu-, va-"); a lone oblique stem ("viiṭṭ-") is a noun.
@@ -100,6 +115,7 @@ export function analyze(sentence) {
   return tokenize(sentence).map((tok) => {
     const low = tok.toLowerCase();
     if (map.has(low)) return { tok, ...describe(map.get(low)), note: "" };
+    if (PRONOUN_FORMS[low]) return { tok, gloss: PRONOUN_FORMS[low], pos: "", note: "" };
 
     for (const [suf, note] of SUFFIXES) {
       if (low.length > suf.length + 1 && low.endsWith(suf)) {

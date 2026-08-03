@@ -1403,5 +1403,140 @@
   "lesson": 16,
   "t": "ippa ellaam puriyidu.",
   "e": "Now I understand it all."
+ },
+ {
+  "lesson": 9,
+  "t": "idu eli.",
+  "e": "This is a rat."
+ },
+ {
+  "lesson": 14,
+  "t": "idu kaakkaa.",
+  "e": "This is a crow."
+ },
+ {
+  "lesson": 6,
+  "t": "idu karaḍi.",
+  "e": "This is a bear."
+ },
+ {
+  "lesson": 14,
+  "t": "idu kiḷi.",
+  "e": "This is a parrot."
+ },
+ {
+  "lesson": 6,
+  "t": "idu korangu.",
+  "e": "This is a monkey."
+ },
+ {
+  "lesson": 6,
+  "t": "idu kudire.",
+  "e": "This is a horse."
+ },
+ {
+  "lesson": 7,
+  "t": "idu kosu.",
+  "e": "This is a mosquito."
+ },
+ {
+  "lesson": 14,
+  "t": "idu kaḻude.",
+  "e": "This is a donkey."
+ },
+ {
+  "lesson": 6,
+  "t": "idu maanu.",
+  "e": "This is a deer."
+ },
+ {
+  "lesson": 2,
+  "t": "idu maram.",
+  "e": "This is a tree."
+ },
+ {
+  "lesson": 11,
+  "t": "idu cakkaram.",
+  "e": "This is a wheel."
+ },
+ {
+  "lesson": 2,
+  "t": "kaaru enge?",
+  "e": "Where is the car?"
+ },
+ {
+  "lesson": 8,
+  "t": "kadavu enge?",
+  "e": "Where is the door?"
+ },
+ {
+  "lesson": 16,
+  "t": "kappal enge?",
+  "e": "Where is the ship?"
+ },
+ {
+  "lesson": 11,
+  "t": "aḷuvalagam enge?",
+  "e": "Where is the office?"
+ },
+ {
+  "lesson": 13,
+  "t": "laaḍj enge?",
+  "e": "Where is the lodge?"
+ },
+ {
+  "lesson": 7,
+  "t": "kiraamam enge?",
+  "e": "Where is the village?"
+ },
+ {
+  "lesson": 14,
+  "t": "koḷam enge?",
+  "e": "Where is the lake?"
+ },
+ {
+  "lesson": 3,
+  "t": "enakku cakkare veeṇum.",
+  "e": "I want sugar."
+ },
+ {
+  "lesson": 3,
+  "t": "enakku caṭni veeṇum.",
+  "e": "I want chutney."
+ },
+ {
+  "lesson": 3,
+  "t": "enakku iḍli veeṇum.",
+  "e": "I want an idli."
+ },
+ {
+  "lesson": 3,
+  "t": "enakku juus veeṇum.",
+  "e": "I want juice."
+ },
+ {
+  "lesson": 5,
+  "t": "enakku inji veeṇum.",
+  "e": "I want ginger."
+ },
+ {
+  "lesson": 3,
+  "t": "enakku maambaḻam veeṇum.",
+  "e": "I want a mango."
+ },
+ {
+  "lesson": 6,
+  "t": "enakku aaṭṭukkari veeṇum.",
+  "e": "I want mutton."
+ },
+ {
+  "lesson": 6,
+  "t": "enakku maaṭṭukkari veeṇum.",
+  "e": "I want beef."
+ },
+ {
+  "lesson": 3,
+  "t": "enakku biins veeṇum.",
+  "e": "I want beans."
  }
 ]
