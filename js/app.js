@@ -93,6 +93,14 @@ function resolveGate(status) {
   // "init" / "syncing": keep the splash up until auth resolves
 }
 
+// True while an in-progress interactive session is on screen (reader, a study
+// run, an arcade sprint). Re-rendering these would reset the user's place, so
+// background updates (cloud sync, setting tweaks) skip re-rendering them.
+function inInteractiveSession() {
+  const h = location.hash;
+  return h.startsWith("#/read") || h.startsWith("#/study") || h.startsWith("#/arcade");
+}
+
 function route() {
   if (!gateSettled) return; // don't render the app underneath the login gate
   const hash = location.hash.replace(/^#\/?/, "");
@@ -220,8 +228,10 @@ function wireHeader() {
       if (key === "surprise") rescheduleSurprise();
       // theme/invert apply via CSS, surprise/speak need no redraw — only re-render
       // for settings that change what's on screen, and never disturb the reader.
+      // Apply visual settings by re-rendering — but not over an in-progress
+      // session (that would reset it); the change takes effect next time.
       const visual = ["script", "direction", "answerMode", "newPerDay"];
-      if (visual.includes(key) && !location.hash.startsWith("#/read")) route();
+      if (visual.includes(key) && !inInteractiveSession()) route();
     };
   });
 
@@ -283,10 +293,7 @@ function wireSync() {
   // down and drop you back at the start. Those views pick up the merged data
   // when you next navigate to them.
   window.addEventListener("sync-applied", () => {
-    const h = location.hash;
-    const interactive =
-      h.startsWith("#/read") || h.startsWith("#/study") || h.startsWith("#/arcade");
-    if (!interactive) route();
+    if (!inInteractiveSession()) route();
   });
 }
 
