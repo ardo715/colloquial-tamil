@@ -76,5 +76,53 @@
   "label": "Pronouns & questions",
   "emoji": "❓",
   "count": 36
+ },
+ {
+  "id": "actions",
+  "label": "Verbs & actions",
+  "emoji": "🏃",
+  "count": 73
+ },
+ {
+  "id": "adjectives",
+  "label": "Adjectives & descriptions",
+  "emoji": "✨",
+  "count": 30
+ },
+ {
+  "id": "feelings",
+  "label": "Feelings & emotions",
+  "emoji": "😊",
+  "count": 21
+ },
+ {
+  "id": "work-study",
+  "label": "Work & study",
+  "emoji": "📚",
+  "count": 29
+ },
+ {
+  "id": "communication",
+  "label": "Language & communication",
+  "emoji": "💬",
+  "count": 27
+ },
+ {
+  "id": "festivals",
+  "label": "Festivals & religion",
+  "emoji": "🛕",
+  "count": 10
+ },
+ {
+  "id": "leisure",
+  "label": "Sports & leisure",
+  "emoji": "⚽",
+  "count": 21
+ },
+ {
+  "id": "weather",
+  "label": "Weather",
+  "emoji": "🌦️",
+  "count": 8
  }
 ]
