@@ -277,9 +277,16 @@ function wireSync() {
   signout.onclick = () => sync.signOutUser();
 
   updateSyncUI("init");
-  // Re-render the current view when a pull brings in merged data (not in the reader).
+  // A pull already merged the new data into state before this fires — here we
+  // only decide whether to re-render. Never rebuild an in-progress interactive
+  // session (reader, a study run, or an arcade sprint): route() would tear it
+  // down and drop you back at the start. Those views pick up the merged data
+  // when you next navigate to them.
   window.addEventListener("sync-applied", () => {
-    if (!location.hash.startsWith("#/read")) route();
+    const h = location.hash;
+    const interactive =
+      h.startsWith("#/read") || h.startsWith("#/study") || h.startsWith("#/arcade");
+    if (!interactive) route();
   });
 }
 
