@@ -38,14 +38,14 @@
   <main id="view" class="view"></main>
 
   <div id="settings-drawer" class="drawer">
-    <div class="drawer-panel">
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Settings">
       <div class="drawer-head">
         <h3>Settings</h3>
         <button id="settings-close" class="icon-btn" aria-label="Close">✕</button>
       </div>
 
       <div class="setting">
-        <label>Theme</label>
+        <span class="setting-label">Theme</span>
         <div class="seg">
           <button data-set="theme:light">Light</button>
           <button data-set="theme:dark">Dark</button>
@@ -53,7 +53,7 @@
       </div>
 
       <div class="setting">
-        <label>Show Tamil script <span class="tag">approx.</span></label>
+        <span class="setting-label">Show Tamil script <span class="tag">approx.</span></span>
         <div class="seg">
           <button data-set="script:false">Off</button>
           <button data-set="script:true">On</button>
@@ -62,7 +62,7 @@
       </div>
 
       <div class="setting">
-        <label>Invert PDF in dark mode</label>
+        <span class="setting-label">Invert PDF in dark mode</span>
         <div class="seg">
           <button data-set="invertPdf:false">Off</button>
           <button data-set="invertPdf:true">On</button>
@@ -71,7 +71,7 @@
       </div>
 
       <div class="setting">
-        <label>Speak pronunciation on flip</label>
+        <span class="setting-label">Speak pronunciation on flip</span>
         <div class="seg">
           <button data-set="speakOnFlip:false">Off</button>
           <button data-set="speakOnFlip:true">On</button>
@@ -80,7 +80,7 @@
       </div>
 
       <div class="setting">
-        <label>Flashcard direction</label>
+        <span class="setting-label">Flashcard direction</span>
         <div class="seg">
           <button data-set="direction:t2e">Tamil → English</button>
           <button data-set="direction:e2t">English → Tamil</button>
@@ -88,7 +88,7 @@
       </div>
 
       <div class="setting">
-        <label>Answer mode</label>
+        <span class="setting-label">Answer mode</span>
         <div class="seg seg-modes">
           <button data-set="answerMode:flip">Flip</button>
           <button data-set="answerMode:type">Type</button>
@@ -100,7 +100,7 @@
       </div>
 
       <div class="setting">
-        <label>New words / day</label>
+        <span class="setting-label">New words / day</span>
         <div class="seg seg-4">
           <button data-set="newPerDay:10">10</button>
           <button data-set="newPerDay:15">15</button>
@@ -111,7 +111,7 @@
       </div>
 
       <div class="setting">
-        <label>Surprise quizzes</label>
+        <span class="setting-label">Surprise quizzes</span>
         <div class="seg seg-3">
           <button data-set="surprise:off">Off</button>
           <button data-set="surprise:occasional">Occasional</button>
@@ -121,7 +121,7 @@
       </div>
 
       <div class="setting" id="sync-setting" hidden>
-        <label>Cloud sync</label>
+        <span class="setting-label">Cloud sync</span>
         <div class="seg">
           <button id="sync-btn" type="button">Sign in to sync</button>
           <button id="sync-signout" type="button" hidden>Sign out</button>
@@ -130,7 +130,7 @@
       </div>
 
       <div class="setting">
-        <label>Backup &amp; restore</label>
+        <span class="setting-label">Backup &amp; restore</span>
         <div class="seg">
           <button id="export-data" type="button">Export</button>
           <button id="import-data" type="button">Import</button>

@@ -64,14 +64,27 @@ function deckFor(param) {
 const GUEST_KEY = "guestMode";
 const isGuest = () => loadLS(GUEST_KEY, false) === true;
 let gateSettled = false; // once true, the app is showing and route() is live
+let gateTimer = null; // splash fallback if auth never resolves (e.g. CDN stalls)
+let welcomeShown = false; // avoid re-rendering the welcome screen on late statuses
+
+function clearGateTimer() {
+  if (gateTimer) {
+    clearTimeout(gateTimer);
+    gateTimer = null;
+  }
+}
 
 function enterApp() {
   gateSettled = true;
+  clearGateTimer();
   document.body.classList.remove("gated");
   route();
 }
 
 function showWelcome() {
+  clearGateTimer();
+  if (welcomeShown) return;
+  welcomeShown = true;
   document.body.classList.add("gated");
   renderWelcome(view, {
     onSignIn: () => sync.signIn(), // the auth-state handler swaps to the app on success
@@ -210,10 +223,23 @@ function wireHeader() {
   };
 
   const drawer = document.getElementById("settings-drawer");
-  document.getElementById("settings-btn").onclick = () => drawer.classList.toggle("open");
-  document.getElementById("settings-close").onclick = () => drawer.classList.remove("open");
+  const settingsBtn = document.getElementById("settings-btn");
+  const settingsClose = document.getElementById("settings-close");
+  const openDrawer = () => {
+    drawer.classList.add("open");
+    settingsClose.focus();
+  };
+  const closeDrawer = () => {
+    drawer.classList.remove("open");
+    settingsBtn.focus();
+  };
+  settingsBtn.onclick = () => (drawer.classList.contains("open") ? closeDrawer() : openDrawer());
+  settingsClose.onclick = closeDrawer;
   drawer.addEventListener("click", (e) => {
-    if (e.target === drawer) drawer.classList.remove("open");
+    if (e.target === drawer) closeDrawer();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && drawer.classList.contains("open")) closeDrawer();
   });
 
   syncSettingsUI();
@@ -365,6 +391,12 @@ async function main() {
   if (sync.isConfigured() && !isGuest()) {
     renderAuthSplash(view);
     document.body.classList.add("gated");
+    // Don't strand the user on the splash if auth never resolves (e.g. the
+    // Firebase CDN import stalls offline) — fall back to the welcome screen.
+    gateTimer = setTimeout(() => {
+      gateTimer = null;
+      if (!gateSettled) showWelcome();
+    }, 8000);
   } else {
     gateSettled = true;
     route();

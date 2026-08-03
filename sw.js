@@ -8,7 +8,7 @@
 //  • Cross-origin (PDF.js CDN, Google Fonts): cached on demand too.
 //  • Navigations fall back to the cached app when offline (it's a hash-routed SPA).
 
-const VERSION = "v30";
+const VERSION = "v31";
 const SHELL = `shell-${VERSION}`;
 const RUNTIME = `runtime-${VERSION}`;
 
@@ -19,6 +19,7 @@ const SHELL_ASSETS = [
   "./css/styles.css",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
+  "./icons/icon-maskable.png",
   "./js/app.js",
   "./js/state.js",
   "./js/srs.js",
@@ -90,7 +91,9 @@ self.addEventListener("fetch", (e) => {
   // Never intercept Firebase/Google auth+Firestore traffic (let it hit the
   // network directly). Google Fonts (fonts.gstatic/googleapis) stay cacheable.
   if (
-    url.hostname.endsWith("googleapis.com") ||
+    url.hostname === "identitytoolkit.googleapis.com" ||
+    url.hostname === "securetoken.googleapis.com" ||
+    url.hostname === "firestore.googleapis.com" ||
     url.hostname.endsWith("firebaseapp.com") ||
     url.hostname.endsWith("firebaseio.com") ||
     (url.hostname === "www.gstatic.com" && url.pathname.includes("/firebasejs/"))
