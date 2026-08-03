@@ -5,6 +5,10 @@ import { state, statsFor, isSaved } from "./state.js";
 import { toTamilScript } from "./transliterate.js";
 import { altAttr, starBtn, formalHint } from "./ui.js";
 
+// Escape a string for safe use inside a double-quoted HTML attribute.
+const escAttr = (s) =>
+  s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
 function relTime(ms) {
   if (!ms) return "—";
   const d = Math.floor((Date.now() - ms) / 86400000);
@@ -94,7 +98,7 @@ export function renderDictionary(root) {
           <button data-scope="saved" class="${scope === "saved" ? "active" : ""}">Saved (${savedCount})</button>
           <button data-scope="reviewed" class="${scope === "reviewed" ? "active" : ""}">All reviewed (${reviewedCount})</button>
         </div>
-        <input class="dict-search" type="search" placeholder="Search…" value="${query}" aria-label="Search dictionary" />
+        <input class="dict-search" type="search" placeholder="Search…" value="${escAttr(query)}" aria-label="Search dictionary" />
         <select class="dict-sort" aria-label="Sort">
           <option value="freq" ${sort === "freq" ? "selected" : ""}>Most reviewed</option>
           <option value="acc" ${sort === "acc" ? "selected" : ""}>Best known</option>

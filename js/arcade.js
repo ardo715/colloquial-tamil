@@ -234,6 +234,9 @@ export function renderArcade(root, { onExit }) {
     "keydown",
     (e) => {
       if (answered || stopped) return;
+      // Don't grade cards while the settings drawer or a modal overlay is on top.
+      if (document.querySelector("#settings-drawer.open, .modal-overlay")) return;
+      if (document.activeElement?.closest("#settings-drawer, .modal-overlay")) return;
       const n = Number(e.key);
       if (n >= 1 && n <= 4 && choices && choices[n - 1]) answer(choices[n - 1].id);
     },

@@ -117,7 +117,6 @@ export function renderStudy(root, { cards, title, onExit, studyAhead = false }) 
   const queue = buildQueue(cards, { studyAhead });
   let index = 0;
   let flipped = false;
-  const startCount = queue.length;
   let done = 0;
 
   if (queue.length === 0) {
@@ -376,10 +375,10 @@ export function renderStudy(root, { cards, title, onExit, studyAhead = false }) 
           <div class="study-title">${title}</div>
           <div class="study-meta">
             ${graded && streak > 0 ? `<span class="study-streak ${streak >= 3 ? "hot" : ""}">🔥 ${streak}</span>` : ""}
-            <span class="study-count">${done} / ${startCount}</span>
+            <span class="study-count">${done} / ${queue.length}</span>
           </div>
         </header>
-        <div class="progress-track"><div class="progress-fill" style="width:${(done / startCount) * 100}%"></div></div>
+        <div class="progress-track"><div class="progress-fill" style="width:${Math.min(100, (done / queue.length) * 100)}%"></div></div>
 
         ${stage}
         ${flipped ? answerCard(card, task) : ""}

@@ -122,7 +122,7 @@ export function renderProgress(root) {
         <b>${remaining}</b> words${remLessons ? ` across <b>${remLessons}</b> lesson${remLessons === 1 ? "" : "s"}` : ""} left to ${goal === "seen" ? "see" : "master"}.
       </div>
       <label class="plan-days-label">Finish in <b class="plan-days-val">${days}</b> days</label>
-      <input type="range" class="plan-days" min="5" max="180" step="1" value="${days}" />
+      <input type="range" class="plan-days" min="5" max="180" step="1" value="${days}" aria-label="Finish in ${days} days" />
       <div class="plan-out">
         <div class="plan-out-tile"><b>${perDay}</b><span>new words / day</span></div>
         <div class="plan-out-tile"><b>${lessonsPerWk.toFixed(1)}</b><span>lessons / week</span></div>
@@ -162,9 +162,9 @@ export function renderProgress(root) {
 
       <section class="cal-section">
         <div class="cal-nav">
-          <button class="ghost small cal-prev">←</button>
+          <button class="ghost small cal-prev" aria-label="Previous month">←</button>
           <h2>${MONTHS[m]} ${y}</h2>
-          <button class="ghost small cal-next">→</button>
+          <button class="ghost small cal-next" aria-label="Next month">→</button>
         </div>
         <div class="cal-grid">
           ${DOW.map((d) => `<div class="cal-dow">${d}</div>`).join("")}
@@ -202,7 +202,10 @@ export function renderProgress(root) {
   });
   const slider = root.querySelector(".plan-days");
   if (slider) {
-    slider.oninput = () => { root.querySelector(".plan-days-val").textContent = slider.value; };
+    slider.oninput = () => {
+      root.querySelector(".plan-days-val").textContent = slider.value;
+      slider.setAttribute("aria-label", `Finish in ${slider.value} days`);
+    };
     slider.onchange = () => { state._progDays = Number(slider.value); rerender(); };
   }
 }

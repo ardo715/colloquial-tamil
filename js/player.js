@@ -100,8 +100,15 @@ function load(autoplay) {
 export function playTrackN(n) {
   const i = playlist().findIndex((t) => t.n === n);
   if (i < 0) return;
-  if (i === index && !audio.paused) {
-    audio.pause();
+  if (i === index) {
+    // Same track: toggle play/pause without reloading, so it resumes in place.
+    if (audio.paused) {
+      el.bar.classList.remove("hidden");
+      document.body.classList.add("has-player");
+      audio.play().catch(() => {});
+    } else {
+      audio.pause();
+    }
     return;
   }
   index = i;

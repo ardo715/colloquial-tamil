@@ -5,6 +5,7 @@ import {
   dailyReviewPlan, isLessonUnlocked,
 } from "./state.js";
 import { isDue } from "./srs.js";
+import { honestDueCount } from "./overview.js";
 import { timeStats, humanizeDuration } from "./timetrack.js";
 import { toTamilScript } from "./transliterate.js";
 
@@ -115,10 +116,11 @@ function lessonCard(l) {
   const s = lessonStats(l.id);
   const scriptOn = state.settings.script;
   const locked = !isLessonUnlocked(l.id);
+  const due = honestDueCount(state.byLesson[l.id] || []);
   const topRight = locked
     ? `<span class="lc-lock" title="Locked — master the previous lesson, or unlock it">🔒</span>`
-    : s.due
-    ? `<span class="lc-due">${s.due} due</span>`
+    : due
+    ? `<span class="lc-due">${due} due</span>`
     : `<span class="lc-done">✓</span>`;
   return `
     <button class="lesson-card ${locked ? "locked" : ""}" data-lesson="${l.id}">

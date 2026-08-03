@@ -4,8 +4,9 @@
 import {
   state, lessonStats, scheduleFor, pinnedTracks,
   isLessonUnlocked, unlockLesson, gatingLesson, dailyReviewPlan,
+  newAllowance, isMastered,
 } from "./state.js";
-import { isNew } from "./srs.js";
+import { isDue, isNew } from "./srs.js";
 import { toTamilScript } from "./transliterate.js";
 import { speak, ttsSupported } from "./tts.js";
 import { playTrackN, currentTrack } from "./player.js";
@@ -17,7 +18,7 @@ const PREVIEW_CAP = 150; // cap the rendered word list for the large aggregate d
 function status(cardId) {
   const s = state.schedules[cardId];
   if (!s || isNew(s)) return { cls: "new", label: "New" };
-  if (s.interval >= 7) return { cls: "mastered", label: "Mastered" };
+  if (isMastered(s)) return { cls: "mastered", label: "Mastered" };
   return { cls: "learning", label: "Learning" };
 }
 
@@ -27,11 +28,26 @@ function statBlock(cards) {
   for (const c of cards) {
     const s = state.schedules[c.id];
     if (!s || isNew(s)) neu++;
-    else if (s.interval >= 7) mastered++;
+    else if (isMastered(s)) mastered++;
     else learning++;
-    if (!s || isNew(s) || s.due <= now) due++;
+    if (isDue(s, now)) due++;
   }
   return { total: cards.length, neu, learning, mastered, due };
+}
+
+// What a real (capped) session will actually serve: due reviews plus however
+// many brand-new words today's allowance still permits, up to the session cap.
+const SESSION_CAP = 40;
+export function honestDueCount(cards) {
+  const now = Date.now();
+  let dueReviews = 0, dueNew = 0;
+  for (const c of cards) {
+    const s = state.schedules[c.id];
+    if (!isDue(s, now)) continue;
+    if (isNew(s)) dueNew++;
+    else dueReviews++;
+  }
+  return Math.min(SESSION_CAP, dueReviews + Math.min(dueNew, newAllowance()));
 }
 
 export function renderOverview(root, deck, nav) {
@@ -77,9 +93,9 @@ export function renderOverview(root, deck, nav) {
   }
 
   // The primary button reflects what a real session will serve: for Daily Review
-  // that's the capped plan size; for a lesson it's the due count; weak spots run
-  // the whole list.
-  const startCount = kind === "due" ? plan.sessionSize : st.due;
+  // that's the capped plan size; for a lesson it's the honest due count (respecting
+  // the daily new-word allowance); weak spots run the whole list.
+  const startCount = kind === "due" ? plan.sessionSize : honestDueCount(cards);
   const startLabel =
     kind === "weak" ? "Drill these" : startCount > 0 ? `Start review · ${startCount}` : "Start studying";
   const startHash =
