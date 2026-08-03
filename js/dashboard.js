@@ -5,6 +5,7 @@ import {
   dailyReviewPlan, isLessonUnlocked,
 } from "./state.js";
 import { isDue } from "./srs.js";
+import { timeStats, humanizeDuration } from "./timetrack.js";
 import { toTamilScript } from "./transliterate.js";
 
 function ring(pct, label, sub) {
@@ -29,6 +30,7 @@ export function renderDashboard(root, nav) {
   const plan = dailyReviewPlan(); // reviews due + new-word allowance, unlocked lessons only
   const totalDue = plan.sessionSize;
   const weakCount = weakCards().length;
+  const ts = timeStats();
 
   const hour = new Date().getHours();
   const greeting = hour < 12 ? "Kaalai vaṇakkam" : hour < 17 ? "Vaṇakkam" : "Maalai vaṇakkam";
@@ -57,6 +59,7 @@ export function renderDashboard(root, nav) {
             <div class="tile"><b>${today}</b><span>reviewed today</span></div>
             <div class="tile"><b>${newToday()}${state.settings.newPerDay ? ` / ${state.settings.newPerDay}` : ""}</b><span>new today</span></div>
             <div class="tile"><b>${o.seen}</b><span>of ${o.total} words seen</span></div>
+            <div class="tile"><b>${humanizeDuration(ts.total)}</b><span>time learning</span></div>
             <a href="#/progress" class="stat-link" id="open-progress">Calendar &amp; planner →</a>
           </div>
         </div>

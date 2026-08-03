@@ -3,6 +3,7 @@
 
 import { state, dayStat, activityStats, currentStreak, lessonStats } from "./state.js";
 import { isNew } from "./srs.js";
+import { timeStats, timeOnDay, humanizeDuration, ACTIVITY_LABELS } from "./timetrack.js";
 
 const DOW = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
@@ -43,6 +44,21 @@ export function renderProgress(root) {
   const act = activityStats();
   const c = counts();
   const streak = currentStreak();
+  const ts = timeStats();
+
+  // Per-activity time breakdown, largest first, as labelled rows with a bar.
+  const timeRows = Object.entries(ts.byActivity)
+    .filter(([, ms]) => ms > 0)
+    .sort((a, b) => b[1] - a[1])
+    .map(
+      ([bucket, ms]) => `
+        <li class="time-row">
+          <span class="time-label">${ACTIVITY_LABELS[bucket] || bucket}</span>
+          <span class="time-bar"><span class="time-fill" style="width:${ts.total ? (ms / ts.total) * 100 : 0}%"></span></span>
+          <b class="time-val">${humanizeDuration(ms)}</b>
+        </li>`
+    )
+    .join("");
 
   // ---- calendar grid ----
   const y = view.getFullYear(), m = view.getMonth();
@@ -73,11 +89,13 @@ export function renderProgress(root) {
       return `<li><span>${l ? `Lesson ${l.id} · ${l.english}` : "Extra"}</span><b>${n}</b></li>`;
     })
     .join("");
-  const breakdown = ds.r
+  const dayTime = timeOnDay(sel);
+  const breakdown = ds.r || dayTime
     ? `<div class="day-stats">
          <div class="ds-tile"><b>${ds.r}</b><span>reviews</span></div>
          <div class="ds-tile"><b>${ds.r ? Math.round((ds.c / ds.r) * 100) : 0}%</b><span>correct</span></div>
          <div class="ds-tile"><b>${ds.n}</b><span>new words</span></div>
+         <div class="ds-tile"><b>${humanizeDuration(dayTime)}</b><span>time</span></div>
        </div>
        ${lessonLines ? `<ul class="day-lessons">${lessonLines}</ul>` : ""}`
     : `<p class="day-empty">No study on this day.</p>`;
@@ -130,6 +148,17 @@ export function renderProgress(root) {
         <div class="tile"><b>${act.daysStudied}</b><span>days studied</span></div>
         <div class="tile"><b>${state.progress.reviews}</b><span>total reviews</span></div>
       </div>
+
+      <section class="time-section">
+        <div class="section-head"><h2>Time on task</h2></div>
+        <div class="time-summary">
+          <div class="tile"><b>${humanizeDuration(ts.total)}</b><span>total learning</span></div>
+          <div class="tile"><b>${humanizeDuration(ts.today)}</b><span>today</span></div>
+          <div class="tile"><b>${humanizeDuration(ts.week)}</b><span>last 7 days</span></div>
+          <div class="tile"><b>${humanizeDuration(ts.avgPerDay)}</b><span>avg / active day</span></div>
+        </div>
+        ${timeRows ? `<ul class="time-list">${timeRows}</ul>` : `<p class="day-empty">No time tracked yet — start reading or studying and it'll show here.</p>`}
+      </section>
 
       <section class="cal-section">
         <div class="cal-nav">

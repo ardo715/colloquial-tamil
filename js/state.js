@@ -401,7 +401,7 @@ export function breakdown(cards) {
 
 // ---- backup / restore -------------------------------------------------------
 
-const PERSIST_KEYS = ["schedules", "pins", "saved", "unlocked", "stats", "settings", "progress", "annotations"];
+const PERSIST_KEYS = ["schedules", "pins", "saved", "unlocked", "stats", "settings", "progress", "annotations", "time"];
 
 export function exportData() {
   const data = {};

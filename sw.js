@@ -8,7 +8,7 @@
 //  • Cross-origin (PDF.js CDN, Google Fonts): cached on demand too.
 //  • Navigations fall back to the cached app when offline (it's a hash-routed SPA).
 
-const VERSION = "v27";
+const VERSION = "v28";
 const SHELL = `shell-${VERSION}`;
 const RUNTIME = `runtime-${VERSION}`;
 
@@ -29,6 +29,7 @@ const SHELL_ASSETS = [
   "./js/arcade.js",
   "./js/sync.js",
   "./js/welcome.js",
+  "./js/timetrack.js",
   "./js/overview.js",
   "./js/dashboard.js",
   "./js/reader.js",

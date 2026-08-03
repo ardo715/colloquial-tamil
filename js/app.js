@@ -16,6 +16,7 @@ import { renderProgress } from "./progress.js";
 import { initPlayer } from "./player.js";
 import { initUI } from "./ui.js";
 import * as sync from "./sync.js";
+import { initTimeTracking, setActivity } from "./timetrack.js";
 import { initSurprise, reschedule as rescheduleSurprise, showSurpriseNow } from "./surprise.js";
 
 const view = document.getElementById("view");
@@ -98,6 +99,7 @@ function route() {
   const [section, a, b] = hash.split("/");
 
   setActiveNav(section || "home");
+  setActivity(section); // start/stop time-on-task tracking for this view
 
   if (section === "overview") {
     const deck = deckFor(a);
@@ -340,6 +342,7 @@ async function main() {
   initUI();
   initPlayer();
   initSurprise();
+  initTimeTracking();
   window.__surprise = showSurpriseNow; // manual trigger for testing
   window.addEventListener("hashchange", route);
 
