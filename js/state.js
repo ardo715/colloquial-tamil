@@ -140,7 +140,14 @@ export function setPin(trackN, lessonId) {
 export function setSetting(key, value) {
   state.settings[key] = value;
   store.save("settings", state.settings);
+  store.save("settingsTouched", true); // this device has explicitly chosen settings
   if (key === "theme" || key === "invertPdf") applyTheme();
+}
+
+// Whether the user has explicitly changed a setting on *this* device (sync uses
+// this to decide whether local settings should win over remote ones).
+export function settingsExplicit() {
+  return store.load("settingsTouched", false) === true;
 }
 
 export function applyTheme() {
@@ -188,14 +195,14 @@ export function statsFor(cardId) {
 }
 
 export function isSaved(cardId) {
-  return !!state.saved[cardId];
+  return state.saved[cardId] === true;
 }
 
 export function toggleSaved(cardId) {
-  if (state.saved[cardId]) delete state.saved[cardId];
-  else state.saved[cardId] = true;
+  // Unsaving writes a `false` tombstone (not a delete) so sync doesn't resurrect it.
+  state.saved[cardId] = state.saved[cardId] !== true;
   store.save("saved", state.saved);
-  return !!state.saved[cardId];
+  return state.saved[cardId] === true;
 }
 
 // ---- progress & streak ------------------------------------------------------
@@ -270,6 +277,15 @@ export function activityStats() {
 
 // ---- lesson stats -----------------------------------------------------------
 
+// Mastered = in the review phase with a week-plus interval, so a lapsed card
+// (back in relearning) stops counting. Legacy schedules may lack `phase`; fall
+// back to the interval alone for those.
+export function isMastered(sched) {
+  if (!sched) return false;
+  if (sched.phase === undefined) return sched.interval >= 7;
+  return sched.phase === "review" && sched.interval >= 7;
+}
+
 export function lessonStats(lessonId) {
   const cards = state.byLesson[lessonId] || [];
   let seen = 0;
@@ -279,7 +295,7 @@ export function lessonStats(lessonId) {
   for (const c of cards) {
     const s = state.schedules[c.id];
     if (s && !isNew(s)) seen += 1;
-    if (s && s.interval >= 7) mastered += 1;
+    if (isMastered(s)) mastered += 1;
     if (!s || isNew(s) || s.due <= now) due += 1;
   }
   const total = cards.length;
@@ -323,7 +339,11 @@ export function isLessonUnlocked(lessonId) {
   const idx = state.lessons.findIndex((l) => String(l.id) === String(lessonId));
   if (idx <= 0) return true; // first lesson (or anything off the ordered list) is open
   if (state.unlocked[lessonId]) return true; // explicitly skipped into
-  return lessonComplete(state.lessons[idx - 1].id);
+  if (lessonComplete(state.lessons[idx - 1].id)) {
+    unlockLesson(lessonId); // ratchet: persist so a later mastery dip never re-locks it
+    return true;
+  }
+  return false;
 }
 
 // The lesson that gates this one (the previous in order), or null for the first.
@@ -351,6 +371,8 @@ export function dailyReviewCards() {
 
 // The *honest* size of today's review: reviews actually due now, plus however
 // many brand-new words the daily cap still allows — not every unseen word.
+const SESSION_CAP = 40; // max cards per session — mirrors SESSION_CAP in flashcards.js
+
 export function dailyReviewPlan() {
   const now = Date.now();
   const cards = dailyReviewCards();
@@ -362,7 +384,7 @@ export function dailyReviewPlan() {
     else if (s.due <= now) due += 1;
   }
   const newToShow = Math.min(newAllowance(), newAvail);
-  return { total: cards.length, due, newAvail, newToShow, sessionSize: due + newToShow };
+  return { total: cards.length, due, newAvail, newToShow, sessionSize: Math.min(due + newToShow, SESSION_CAP) };
 }
 
 // ---- weak spots -------------------------------------------------------------
@@ -393,7 +415,7 @@ export function breakdown(cards) {
   for (const c of cards) {
     const s = state.schedules[c.id];
     if (!s || isNew(s)) neu++;
-    else if (s.interval >= 7) mastered++;
+    else if (isMastered(s)) mastered++;
     else learning++;
   }
   return { neu, learning, mastered };

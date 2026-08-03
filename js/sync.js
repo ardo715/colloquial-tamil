@@ -11,7 +11,7 @@
 // offline, so we don't enable Firestore's own IndexedDB cache.
 
 import { load as loadLS, save as saveLS, registerSaveHook } from "./storage.js";
-import { exportData, importData, dayStat } from "./state.js";
+import { exportData, importData, dayStat, settingsExplicit } from "./state.js";
 
 // ---- configuration ----------------------------------------------------------
 
@@ -122,10 +122,12 @@ export async function syncNow() {
   if (!user || pushing) return;
   pushing = true;
   statusCb("syncing");
+  let pushedKeys = []; // dirty keys captured by this push's exportData()
   try {
     const ref = fs.doc(db, "users", user.uid);
     const snap = await fs.getDoc(ref);
     const local = exportData().data;
+    const captured = [...dirty]; // dirt marked after this export must survive the clear
     const merged = snap.exists() ? mergeAll(local, snap.data()) : local;
 
     // Only re-hydrate + re-render if the merge actually brought in something new.
@@ -133,13 +135,19 @@ export async function syncNow() {
     await fs.setDoc(ref, { ...merged, _syncedAt: fs.serverTimestamp() }, { merge: true });
 
     saveLS(LAST_SYNCED, new Date().toISOString());
-    dirty.clear();
+    pushedKeys = captured;
     statusCb("synced");
   } catch (e) {
     console.warn("sync failed", e);
     statusCb("error");
   } finally {
     pushing = false;
+    for (const k of pushedKeys) dirty.delete(k);
+    // Anything still dirty (a write mid-push, or a failed push) → re-arm a retry.
+    if (dirty.size) {
+      clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(syncNow, DEBOUNCE_MS);
+    }
   }
 }
 
@@ -217,26 +225,44 @@ export function mergeAll(local, remote) {
   out.schedules = mergeSchedules(local.schedules || {}, remote.schedules || {});
   out.stats = mergeStats(local.stats || {}, remote.stats || {});
   out.progress = mergeProgress(local.progress || {}, remote.progress || {});
-  out.saved = { ...(remote.saved || {}), ...(local.saved || {}) }; // union
+  out.saved = mergeSaved(local.saved || {}, remote.saved || {});
   out.unlocked = { ...(remote.unlocked || {}), ...(local.unlocked || {}) }; // union — once unlocked, stays unlocked
   out.pins = Object.keys(local.pins || {}).length ? local.pins : remote.pins || {};
   out.annotations = mergeAnnotations(local.annotations || {}, remote.annotations || {});
   // Settings: prefer local only if this device has explicitly set them.
-  const localExplicit = loadLS("settings", null) !== null;
+  const localExplicit = settingsExplicit();
   out.settings = localExplicit
     ? { ...(remote.settings || {}), ...(local.settings || {}) }
     : remote.settings || local.settings || {};
   return out;
 }
 
-// A card's schedule: keep whichever has progressed further (more reps, then later due).
+// A card's schedule: keep whichever was reviewed most recently (updatedAt; older
+// schedules lack it and default to 0). Tiebreak: more reps, then later due.
 function mergeSchedules(local, remote) {
   const out = { ...local };
   for (const id in remote) {
     const L = local[id];
     const R = remote[id];
-    if (!L) out[id] = R;
-    else out[id] = R.reps > L.reps || (R.reps === L.reps && (R.due || 0) > (L.due || 0)) ? R : L;
+    if (!L) {
+      out[id] = R;
+      continue;
+    }
+    if ((R.updatedAt || 0) !== (L.updatedAt || 0)) {
+      out[id] = (R.updatedAt || 0) > (L.updatedAt || 0) ? R : L;
+    } else {
+      out[id] = R.reps > L.reps || (R.reps === L.reps && (R.due || 0) > (L.due || 0)) ? R : L;
+    }
+  }
+  return out;
+}
+
+// Saved words: union the keys, but an explicit `false` (unsave tombstone) on either
+// side wins — trade-off: an unsave beats a concurrent re-save on another device.
+function mergeSaved(local, remote) {
+  const out = {};
+  for (const id of new Set([...Object.keys(local), ...Object.keys(remote)])) {
+    out[id] = local[id] !== false && remote[id] !== false;
   }
   return out;
 }

@@ -1,7 +1,8 @@
 // Spaced-repetition scheduler — an SM-2 variant with short learning/relearning
 // steps, interval fuzz, and four ratings (0 Again, 1 Hard, 2 Good, 3 Easy).
 //
-// A schedule is { ease, interval (days), due (ms epoch), reps, lapses, phase, step }.
+// A schedule is { ease, interval (days), due (ms epoch), reps, lapses, phase, step,
+// updatedAt (ms of the last review; 0 = never reviewed) }.
 //   phase: "new" (never studied) | "learning" | "review" | "relearning"
 //   step:  index into the learning / relearning steps while in those phases
 // New cards graduate through short minute-steps before they earn day-long
@@ -20,7 +21,7 @@ const RELEARN_GOOD = 1; // days — graduating out of relearning on Good
 const RELEARN_EASY = 3; // days — …on Easy
 
 export function newCard() {
-  return { ease: 2.5, interval: 0, due: 0, reps: 0, lapses: 0, phase: "new", step: 0 };
+  return { ease: 2.5, interval: 0, due: 0, reps: 0, lapses: 0, phase: "new", step: 0, updatedAt: 0 };
 }
 
 // Bring legacy (pre-phase) schedules up to the current shape.
@@ -28,6 +29,7 @@ function normalize(card) {
   const c = { ...card };
   if (!c.phase) c.phase = c.reps > 0 ? "review" : "new";
   if (c.step == null) c.step = 0;
+  if (c.updatedAt == null) c.updatedAt = 0;
   return c;
 }
 
@@ -42,6 +44,7 @@ function fuzz(interval) {
 // Return an updated schedule for `card` given a `rating`. Pure function.
 export function review(card, rating, now = Date.now(), { jitter = true } = {}) {
   const c = normalize(card || newCard());
+  c.updatedAt = now; // stamp the review time so sync can pick the fresher schedule
   const stepMs = (mins) => now + mins * MIN;
   const dayInterval = (days) => {
     c.interval = Math.max(1, jitter ? fuzz(days) : days);

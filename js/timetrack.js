@@ -33,6 +33,7 @@ export const ACTIVITY_LABELS = {
 let data = null;
 let current = null; // active bucket, or null when the current view isn't tracked
 let lastTs = 0; // timestamp of the last accrual checkpoint
+let wasVisible = !document.hidden; // visibility at the last checkpoint (not the flipped live value)
 
 function todayKey(d = new Date()) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -63,7 +64,7 @@ function accrue() {
   const now = Date.now();
   const delta = now - lastTs;
   lastTs = now;
-  if (!current || document.hidden) return;
+  if (!current || !wasVisible) return; // was the elapsed span actually visible?
   if (delta > 0 && delta <= IDLE_GAP_MS) add(current, delta);
 }
 
@@ -79,8 +80,13 @@ export function initTimeTracking() {
   lastTs = Date.now();
   setInterval(accrue, TICK_MS);
   document.addEventListener("visibilitychange", () => {
-    accrue(); // flush before pausing (hidden) / restart the checkpoint (visible)
-    lastTs = Date.now();
+    if (document.hidden) {
+      accrue(); // just went hidden — flush the visible time before pausing
+      wasVisible = false;
+    } else {
+      lastTs = Date.now(); // just returned — restart the checkpoint, credit nothing
+      wasVisible = true;
+    }
   });
   // Persist promptly when the page is being backgrounded or closed.
   const flush = () => {
