@@ -278,12 +278,24 @@ function mergeStats(local, remote) {
   return out;
 }
 
-// Per-page: keep the richer set of strokes+notes; union across pages.
+// Per-page last-write-wins on `_updatedAt`, so a deletion (a smaller set from the
+// device that made the edit most recently) correctly beats a stale remote copy.
+// Fallback for legacy pages without a timestamp: keep the richer set, so we don't
+// lose annotations written before this field existed.
 function mergeAnnotations(local, remote) {
   const out = { ...local };
   const size = (p) => (p ? (p.strokes?.length || 0) + (p.texts?.length || 0) : 0);
   for (const page in remote) {
-    if (!local[page] || size(remote[page]) > size(local[page])) out[page] = remote[page];
+    const L = local[page];
+    const R = remote[page];
+    if (!L) {
+      out[page] = R;
+      continue;
+    }
+    const lt = L._updatedAt || 0;
+    const rt = R._updatedAt || 0;
+    if (lt || rt) out[page] = rt > lt ? R : L;
+    else out[page] = size(R) > size(L) ? R : L; // legacy pages: no timestamp
   }
   return out;
 }

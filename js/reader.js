@@ -34,6 +34,9 @@ function getAnnotations(page) {
 }
 function setAnnotations(page, data) {
   const all = loadLS(ANN_KEY, {});
+  // Stamp the write time so cloud sync can resolve pages by last-write-wins —
+  // this is what lets a deletion (a smaller set) beat a stale remote copy.
+  data._updatedAt = Date.now();
   all[page] = data;
   saveLS(ANN_KEY, all);
 }
