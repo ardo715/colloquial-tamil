@@ -652,15 +652,18 @@ body.has-player .reader { height: calc(100vh - 63px - 70px); }
 .page-texts { position: absolute; inset: 0; pointer-events: none; }
 .text-note {
   position: absolute; transform: translate(-2px, -2px); pointer-events: auto;
-  min-width: 44px; max-width: 90%;
-  resize: horizontal; overflow: hidden; /* drag the right edge to widen; text wraps */
+  min-width: 44px; max-width: 90%; overflow: hidden;
   font-family: var(--sans); font-weight: 500; line-height: 1.3;
   background: rgba(255, 249, 226, 0.92); border: 1px solid rgba(0, 0, 0, 0.1);
   padding: 4px 8px; border-radius: 6px; box-shadow: var(--shadow-sm);
   outline: none;
+  /* At rest, let pinch-zoom / vertical pan pass through the note. */
+  touch-action: pan-y pinch-zoom;
   /* halo so any colour stays legible on the note background */
   text-shadow: 0 0 2px rgba(255, 255, 255, 0.6), 0 0 3px rgba(255, 255, 255, 0.6);
 }
+/* Only while editing: allow widening (drag the right edge) and native text input. */
+.text-note.editing { resize: horizontal; touch-action: auto; }
 .text-note:focus { border-color: var(--terra); box-shadow: var(--shadow-md); }
 html[data-theme="dark"] .text-note {
   background: rgba(26, 22, 16, 0.9); border-color: rgba(255, 255, 255, 0.16);

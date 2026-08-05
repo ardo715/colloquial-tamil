@@ -788,12 +788,23 @@ const widthFrac = (el, layer) => el.offsetWidth / (layer.clientWidth || 1);
 function makeTextEl(layer, overlay, pageNum, t) {
   const el = document.createElement("div");
   el.className = "text-note";
-  el.contentEditable = "true";
   el.textContent = t.text;
   el.style.left = `${t.x * 100}%`;
   el.style.top = `${t.y * 100}%`;
   styleNote(el, t, layer);
+  // Notes stay non-editable at rest — an always-`contentEditable` element crashes
+  // mobile browsers when pinch-zoomed over. Tap (in cursor/text mode) to edit.
+  const beginEdit = () => {
+    if (el.isContentEditable) return;
+    if (tool.mode !== "cursor" && tool.mode !== "text") return;
+    el.contentEditable = "true";
+    el.classList.add("editing");
+    el.focus();
+  };
+  el.addEventListener("click", beginEdit);
   el.addEventListener("blur", () => {
+    el.contentEditable = "false";
+    el.classList.remove("editing");
     const text = el.textContent.trim();
     const w = widthFrac(el, layer);
     const data = getAnnotations(pageNum);
@@ -814,8 +825,8 @@ function makeTextEl(layer, overlay, pageNum, t) {
 // an empty/cancelled placement leaves nothing behind.
 function addText(layer, overlay, pageNum, p, w) {
   const el = document.createElement("div");
-  el.className = "text-note";
-  el.contentEditable = "true";
+  el.className = "text-note editing";
+  el.contentEditable = "true"; // a fresh note starts in edit mode so you can type
   el.style.left = `${p.x * 100}%`;
   el.style.top = `${p.y * 100}%`;
   styleNote(el, { color: tool.color, size: tool.size, w }, layer); // drag width becomes the box width
