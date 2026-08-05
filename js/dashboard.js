@@ -66,10 +66,13 @@ export function renderDashboard(root, nav) {
         </div>
       </section>
 
-      <section class="lessons">
+      <section class="lessons collapsed">
         <div class="section-head">
           <h2>Lessons</h2>
-          <button class="ghost small" id="open-reader">Open the book →</button>
+          <div class="section-head-actions">
+            <button class="ghost small" id="toggle-lessons" aria-expanded="false"></button>
+            <button class="ghost small" id="open-reader">Open the book →</button>
+          </div>
         </div>
         <div class="lesson-grid"></div>
       </section>
@@ -103,6 +106,28 @@ export function renderDashboard(root, nav) {
   const drillBtn = root.querySelector("#drill-weak");
   if (drillBtn) drillBtn.onclick = () => (location.hash = `#/study/weak/all`);
   root.querySelector("#open-reader").onclick = () => nav.read();
+
+  // Collapse the lesson grid to the first few cards so Topics stays reachable;
+  // a toggle expands the full list. CSS hides the overflow cards when collapsed.
+  const lessonsSection = root.querySelector(".lessons");
+  const toggleLessons = root.querySelector("#toggle-lessons");
+  const totalCards = grid.children.length;
+  const COLLAPSED_COUNT = 6;
+  if (totalCards > COLLAPSED_COUNT) {
+    const syncToggle = () => {
+      const collapsed = lessonsSection.classList.contains("collapsed");
+      toggleLessons.textContent = collapsed ? `Show all ${totalCards} ▾` : "Show fewer ▴";
+      toggleLessons.setAttribute("aria-expanded", String(!collapsed));
+    };
+    toggleLessons.onclick = () => {
+      lessonsSection.classList.toggle("collapsed");
+      syncToggle();
+    };
+    syncToggle();
+  } else {
+    lessonsSection.classList.remove("collapsed");
+    toggleLessons.remove();
+  }
   root.querySelector("#open-progress").onclick = (e) => {
     e.preventDefault();
     nav.progress();
