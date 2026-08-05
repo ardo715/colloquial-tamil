@@ -242,9 +242,17 @@ export async function renderReader(root, { jumpTo } = {}) {
           </div>
           <div class="tool-group right">
             <span class="page-indicator">–</span>
+            <button class="ghost answers-btn" title="Show the answer key for this unit">🔑 Answers</button>
             <button class="ghost clear-page" title="Clear annotations on this page">Clear</button>
             <button class="ghost change-pdf" title="Load a different PDF">PDF</button>
           </div>
+        </div>
+        <div class="answers-panel" hidden>
+          <div class="answers-head">
+            <span class="answers-title">Answers</span>
+            <button class="ghost small answers-close" title="Close" aria-label="Close">✕</button>
+          </div>
+          <div class="answers-body"></div>
         </div>
         <div class="find-bar" hidden>
           <input class="find-input" type="search" placeholder="Find in book…" aria-label="Find in book" />
@@ -291,6 +299,7 @@ export async function renderReader(root, { jumpTo } = {}) {
           root._currentPage = n;
           indicator.textContent = `Page ${n} / ${total}`;
           updateUndoButtons();
+          root._answersSync?.();
         }
       }
     },
@@ -316,6 +325,8 @@ export async function renderReader(root, { jumpTo } = {}) {
 
   root.querySelector(".undo-btn").onclick = undo;
   root.querySelector(".redo-btn").onclick = redo;
+
+  wireAnswers(root);
 
   // ---- find in book ----
   const findBar = root.querySelector(".find-bar");
@@ -484,6 +495,89 @@ function wireToolbar(root) {
     }
   };
   syncActive();
+}
+
+// ---- answer key -------------------------------------------------------------
+
+// Lazily-loaded { [unit]: { [exercise]: text } }, parsed from the book's
+// "Key to exercises" section. Cached across reader sessions.
+let answersData = null;
+async function getAnswers() {
+  if (!answersData) {
+    answersData = await fetch("js/data/answers.json")
+      .then((r) => r.json())
+      .catch(() => ({}));
+  }
+  return answersData;
+}
+
+// A lesson's `id` is its unit number; find the unit whose PDF page range covers
+// the page currently in view.
+function unitForPage(page) {
+  const lesson = state.lessons.find((l) => page >= l.pdfStart && page <= l.pdfEnd);
+  return lesson ? lesson.id : null;
+}
+
+function wireAnswers(root) {
+  const panel = root.querySelector(".answers-panel");
+  const body = panel.querySelector(".answers-body");
+  const title = panel.querySelector(".answers-title");
+  let shownUnit = null;
+
+  const render = (unit) => {
+    shownUnit = unit;
+    const lesson = state.lessons.find((l) => l.id === unit);
+    title.textContent = unit ? `Answers · Unit ${unit}` : "Answers";
+    const exercises = (answersData && answersData[unit]) || null;
+    if (!exercises) {
+      body.innerHTML = `<p class="answers-empty">No answer key for this page.${
+        lesson ? "" : " Open a lesson unit to see exercise answers."
+      }</p>`;
+      return;
+    }
+    body.innerHTML = Object.keys(exercises)
+      .sort((a, b) => Number(a) - Number(b))
+      .map(
+        (ex) => `
+          <div class="answer-item">
+            <button class="answer-reveal ghost small" data-ex="${ex}">Exercise ${ex}</button>
+            <div class="answer-text" hidden>${escapeHtml(exercises[ex])}</div>
+          </div>`
+      )
+      .join("");
+    body.querySelectorAll(".answer-reveal").forEach((b) => {
+      b.onclick = () => {
+        const txt = b.nextElementSibling;
+        txt.hidden = !txt.hidden;
+        b.classList.toggle("revealed", !txt.hidden);
+      };
+    });
+  };
+
+  // Keep the panel in sync when the reader scrolls into a different unit — but
+  // only while it's open, and only when the unit actually changes.
+  root._answersSync = () => {
+    if (panel.hidden) return;
+    const unit = unitForPage(root._currentPage);
+    if (unit !== shownUnit) render(unit);
+  };
+
+  root.querySelector(".answers-btn").onclick = async () => {
+    if (!panel.hidden) {
+      panel.hidden = true;
+      return;
+    }
+    await getAnswers();
+    render(unitForPage(root._currentPage));
+    panel.hidden = false;
+  };
+  panel.querySelector(".answers-close").onclick = () => {
+    panel.hidden = true;
+  };
+}
+
+function escapeHtml(s) {
+  return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 }
 
 // ---- per-page rendering + drawing ------------------------------------------

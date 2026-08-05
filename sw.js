@@ -8,7 +8,7 @@
 //  • Cross-origin (PDF.js CDN, Google Fonts): cached on demand too.
 //  • Navigations fall back to the cached app when offline (it's a hash-routed SPA).
 
-const VERSION = "v34";
+const VERSION = "v35";
 const SHELL = `shell-${VERSION}`;
 const RUNTIME = `runtime-${VERSION}`;
 
@@ -52,6 +52,7 @@ const SHELL_ASSETS = [
   "./js/data/dialogues.json",
   "./js/data/categories.json",
   "./js/data/formal.json",
+  "./js/data/answers.json",
 ];
 
 self.addEventListener("install", (e) => {
