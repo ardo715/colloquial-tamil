@@ -683,6 +683,7 @@ function attachDrawing(overlay, textLayer, pageNum) {
 
   overlay.addEventListener("pointerdown", (e) => {
     if (tool.mode === "cursor") return;
+    if (!e.isPrimary) return; // ignore extra fingers (e.g. a pinch-zoom gesture)
     e.preventDefault();
     try { overlay.setPointerCapture(e.pointerId); } catch {}
     if (tool.mode === "text") {
@@ -709,6 +710,7 @@ function attachDrawing(overlay, textLayer, pageNum) {
   });
 
   overlay.addEventListener("pointermove", (e) => {
+    if (!e.isPrimary) return; // only track the finger that started the stroke
     if (textDrag) return placePreview(textDrag.preview, textDrag.start, pos(e));
     if (!drawing) return;
     const p = pos(e);
@@ -770,9 +772,15 @@ function renderTexts(layer, overlay, pageNum) {
   data.texts.forEach((t) => layer.appendChild(makeTextEl(layer, overlay, pageNum, t)));
 }
 
-function styleNote(el, t) {
+// Notes are authored against this reference page width; font-size is then scaled
+// to the page's actual rendered width so notes stay proportionate on any screen
+// (position + width already scale via %, only the font was fixed in px).
+const NOTE_REF_WIDTH = 700;
+function styleNote(el, t, layer) {
   el.style.color = t.color;
-  el.style.fontSize = `${Math.max(12, (t.size || 3) * 6)}px`;
+  const base = (t.size || 3) * 6; // px at NOTE_REF_WIDTH
+  const scale = (layer?.clientWidth || NOTE_REF_WIDTH) / NOTE_REF_WIDTH;
+  el.style.fontSize = `${Math.max(8, base * scale)}px`;
   if (t.w) el.style.width = `${t.w * 100}%`; // stored resized width (fraction of page)
 }
 const widthFrac = (el, layer) => el.offsetWidth / (layer.clientWidth || 1);
@@ -784,7 +792,7 @@ function makeTextEl(layer, overlay, pageNum, t) {
   el.textContent = t.text;
   el.style.left = `${t.x * 100}%`;
   el.style.top = `${t.y * 100}%`;
-  styleNote(el, t);
+  styleNote(el, t, layer);
   el.addEventListener("blur", () => {
     const text = el.textContent.trim();
     const w = widthFrac(el, layer);
@@ -810,7 +818,7 @@ function addText(layer, overlay, pageNum, p, w) {
   el.contentEditable = "true";
   el.style.left = `${p.x * 100}%`;
   el.style.top = `${p.y * 100}%`;
-  styleNote(el, { color: tool.color, size: tool.size, w }); // drag width becomes the box width
+  styleNote(el, { color: tool.color, size: tool.size, w }, layer); // drag width becomes the box width
   layer.appendChild(el);
   el.addEventListener(
     "blur",

@@ -62,6 +62,9 @@ html[data-theme="dark"] {
 html, body {
   margin: 0;
   height: 100%;
+  /* Stop pull-to-refresh / overscroll from reloading the PWA (which would
+     re-load the whole PDF and can crash on mobile). */
+  overscroll-behavior: none;
 }
 
 body {
@@ -630,7 +633,7 @@ body.has-player .reader { height: calc(100vh - 63px - 70px); }
 .page-indicator { font-size: 13px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .tool-toggle-nav { display: none; padding: 8px 12px; }
 
-.pages { flex: 1; min-height: 0; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; align-items: center; gap: 20px; background: var(--bg-2); }
+.pages { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 20px; display: flex; flex-direction: column; align-items: center; gap: 20px; background: var(--bg-2); }
 .pages[data-tool="pen"], .pages[data-tool="highlighter"], .pages[data-tool="eraser"] { cursor: crosshair; }
 .page-shell {
   position: relative; width: min(760px, 100%); flex: none;
@@ -638,10 +641,12 @@ body.has-player .reader { height: calc(100vh - 63px - 70px); }
 }
 .page-loading { position: absolute; inset: 0; display: grid; place-items: center; color: #b9ac93; font-family: var(--serif); font-size: 40px; }
 .page-canvas { display: block; width: 100%; height: auto; }
-.page-overlay { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; }
+.page-overlay { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y pinch-zoom; }
+/* Drawing tools: single finger draws, but keep two-finger pinch-zoom so the page
+   can still be zoomed to read without switching tools. */
 .pages[data-tool="pen"] .page-overlay,
 .pages[data-tool="highlighter"] .page-overlay,
-.pages[data-tool="eraser"] .page-overlay { touch-action: none; }
+.pages[data-tool="eraser"] .page-overlay { touch-action: pinch-zoom; }
 /* The text layer must NOT intercept pointer events, or it blocks drawing on the
    overlay beneath it. Only the actual notes are interactive. */
 .page-texts { position: absolute; inset: 0; pointer-events: none; }
