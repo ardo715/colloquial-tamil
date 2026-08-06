@@ -76,7 +76,10 @@ export function renderListen(root) {
           </summary>
           <div class="listen-body">
             <div class="listen-tracks">${trackChips(tracks)}</div>
-            <button class="ghost small ll-study" data-lesson="${l.id}">Study this lesson →</button>
+            <div class="listen-actions">
+              <button class="ghost small ll-quiz" data-lesson="${l.id}">🎧 Test your listening</button>
+              <button class="ghost small ll-study" data-lesson="${l.id}">Study this lesson →</button>
+            </div>
             ${transcriptHTML(l.id)}
           </div>
         </details>`;
@@ -101,6 +104,7 @@ export function renderListen(root) {
         <p class="lede">Play a lesson's native-speaker recordings while you read the dialogue below —
            Tamil and English, line by line. Tap 🔊 to hear a single line. For shadowing, use the
            <strong>speed</strong> and <strong>loop</strong> controls in the player bar.</p>
+        ${ttsSupported() ? `<button class="primary lq-start-all">🎧 Test your listening (all words)</button>` : ""}
       </header>
       ${panels || `<p class="listen-note">No lessons have audio mapped yet.</p>`}
       ${unmappedHTML}
@@ -125,6 +129,11 @@ export function renderListen(root) {
   root.querySelectorAll(".ll-study").forEach((b) => {
     b.onclick = () => (location.hash = `#/overview/${b.dataset.lesson}`);
   });
+  root.querySelectorAll(".ll-quiz").forEach((b) => {
+    b.onclick = () => (location.hash = `#/listenquiz/${b.dataset.lesson}`);
+  });
+  const startAll = root.querySelector(".lq-start-all");
+  if (startAll) startAll.onclick = () => (location.hash = `#/listenquiz`);
   syncPlaying();
 }
 

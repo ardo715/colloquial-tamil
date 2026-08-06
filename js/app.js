@@ -9,6 +9,7 @@ import { renderStudy } from "./flashcards.js";
 import { renderArcade } from "./arcade.js";
 import { renderReader } from "./reader.js";
 import { renderListen } from "./listen.js";
+import { renderListenQuiz } from "./listenquiz.js";
 import { renderScript } from "./scriptdrill.js";
 import { renderDialogues } from "./dialogueview.js";
 import { renderDictionary } from "./dictionary.js";
@@ -111,7 +112,12 @@ function resolveGate(status) {
 // background updates (cloud sync, setting tweaks) skip re-rendering them.
 function inInteractiveSession() {
   const h = location.hash;
-  return h.startsWith("#/read") || h.startsWith("#/study") || h.startsWith("#/arcade");
+  return (
+    h.startsWith("#/read") ||
+    h.startsWith("#/study") ||
+    h.startsWith("#/arcade") ||
+    h.startsWith("#/listenquiz")
+  );
 }
 
 function route() {
@@ -158,6 +164,14 @@ function route() {
     return;
   }
 
+  if (section === "listenquiz") {
+    renderListenQuiz(view, {
+      lessonId: a || null,
+      onExit: () => (location.hash = `#/listen`),
+    });
+    return;
+  }
+
   if (section === "dictionary") {
     renderDictionary(view);
     return;
@@ -189,7 +203,7 @@ function route() {
 function setActiveNav(section) {
   const map = {
     home: "nav-learn", overview: "nav-learn", study: "nav-learn", dialogue: "nav-learn",
-    script: "nav-script", listen: "nav-listen", read: "nav-read", dictionary: "nav-dict",
+    script: "nav-script", listen: "nav-listen", listenquiz: "nav-listen", read: "nav-read", dictionary: "nav-dict",
     progress: "nav-learn", arcade: "nav-learn",
   };
   document.querySelectorAll(".top-nav .navlink").forEach((el) => el.classList.remove("active"));
