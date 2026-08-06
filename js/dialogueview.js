@@ -6,6 +6,7 @@ import { breakdownChipsHTML } from "./examples.js";
 import { speak, ttsSupported } from "./tts.js";
 import { toTamilScript } from "./transliterate.js";
 import { playTrackN } from "./player.js";
+import { tappableWords, enableWordLookup } from "./wordlookup.js";
 
 export function renderDialogues(root, lessonId, nav) {
   const lesson = state.lessons.find((l) => String(l.id) === String(lessonId));
@@ -25,7 +26,7 @@ export function renderDialogues(root, lessonId, nav) {
         <div class="dturn-main">
           <div class="dturn-t">
             ${scriptOn ? `<span class="dturn-script">${toTamilScript(t.t)}</span>` : ""}
-            <span class="dturn-roman">${t.t}</span>${speakBtn}
+            <span class="dturn-roman">${tappableWords(t.t)}</span>${speakBtn}
           </div>
           <div class="dturn-e">${t.e}</div>
           <details class="dturn-bd">
@@ -79,4 +80,5 @@ export function renderDialogues(root, lessonId, nav) {
   root.querySelectorAll(".dlg-play").forEach((b) => {
     b.onclick = () => playTrackN(Number(b.dataset.track));
   });
+  enableWordLookup(root);
 }

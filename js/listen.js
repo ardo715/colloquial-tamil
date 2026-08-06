@@ -10,6 +10,7 @@ import { state, pinnedTracks, lessonForTrack } from "./state.js";
 import { playTrackN, currentTrack } from "./player.js";
 import { speak, ttsSupported } from "./tts.js";
 import { toTamilScript } from "./transliterate.js";
+import { tappableWords, enableWordLookup } from "./wordlookup.js";
 
 const ROUTLEDGE = "https://www.routledge.com/cw/colloquials";
 
@@ -33,7 +34,7 @@ export function renderListen(root) {
         <div class="dturn-main">
           <div class="dturn-t">
             ${scriptOn ? `<span class="dturn-script">${toTamilScript(t.t)}</span>` : ""}
-            <span class="dturn-roman">${t.t}</span>${speakBtn}
+            <span class="dturn-roman">${tappableWords(t.t)}</span>${speakBtn}
           </div>
           <div class="dturn-e">${t.e}</div>
         </div>
@@ -134,6 +135,7 @@ export function renderListen(root) {
   });
   const startAll = root.querySelector(".lq-start-all");
   if (startAll) startAll.onclick = () => (location.hash = `#/listenquiz`);
+  enableWordLookup(root);
   syncPlaying();
 }
 

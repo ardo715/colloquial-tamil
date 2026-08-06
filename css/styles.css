@@ -521,6 +521,26 @@ body.has-player .reader { height: calc(100vh - 63px - 70px); }
 .dturn-spk { font-size: 12px; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; color: var(--terra-2); padding-top: 3px; }
 .dturn-script { font-family: var(--tamil); font-size: 18px; color: var(--terra); display: block; line-height: 1.4; }
 .dturn-roman { font-family: var(--serif); font-size: 18px; font-weight: 500; }
+.lw { cursor: pointer; border-radius: 3px; transition: background 0.1s; }
+.lw:hover { background: var(--terra-soft); }
+
+/* tap-a-word lookup popover */
+.lw-pop {
+  position: fixed; z-index: 200; max-width: 260px; min-width: 160px;
+  background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--r);
+  box-shadow: var(--shadow-lg); padding: 12px 14px; font-family: var(--sans);
+}
+.lw-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.lw-script { font-family: var(--tamil); font-size: 18px; color: var(--terra); }
+.lw-word { font-family: var(--serif); font-weight: 600; font-size: 16px; }
+.lw-speak { border: none; background: none; cursor: pointer; font-size: 14px; opacity: 0.6; padding: 2px 4px; border-radius: 6px; margin-left: auto; }
+.lw-speak:hover { opacity: 1; background: var(--terra-soft); }
+.lw-en { color: var(--ink); font-size: 15px; margin-top: 4px; }
+.lw-hint { color: var(--ink-soft); font-size: 13px; margin-top: 2px; }
+.lw-none { color: var(--ink-faint); font-size: 13px; margin-top: 4px; }
+.lw-save { margin-top: 10px; width: 100%; padding: 8px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--surface); color: var(--ink); font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: background 0.12s; }
+.lw-save:hover { background: var(--surface-2); }
+.lw-save.on { background: var(--terra-soft); color: var(--terra-2); border-color: var(--terra); }
 .dturn-speak { border: none; background: none; cursor: pointer; font-size: 13px; opacity: 0.6; padding: 2px 4px; border-radius: 6px; }
 .dturn-speak:hover { opacity: 1; background: var(--terra-soft); }
 .dturn-e { color: var(--ink-soft); font-size: 15px; margin-top: 3px; }
