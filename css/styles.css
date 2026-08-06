@@ -479,6 +479,26 @@ body.has-player .reader { height: calc(100vh - 63px - 70px); }
 .listen-foot { color: var(--ink-faint); font-size: 12.5px; margin-top: 20px; }
 .listen-foot a { color: var(--terra); }
 
+/* Listen & follow: one collapsible panel per lesson (audio + transcript). */
+.listen-lesson { border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); margin-bottom: 12px; overflow: hidden; }
+.listen-lesson > summary {
+  display: flex; align-items: center; gap: 12px; padding: 12px 16px; cursor: pointer;
+  list-style: none; user-select: none;
+}
+.listen-lesson > summary::-webkit-details-marker { display: none; }
+.listen-lesson > summary:hover { background: var(--surface-2); }
+.ll-num { font-family: var(--serif); font-weight: 700; font-size: 14px; width: 28px; height: 28px; flex: none; display: grid; place-items: center; background: var(--terra-soft); color: var(--terra-2); border-radius: 8px; }
+.ll-title { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.ll-title em { font-family: var(--serif); font-weight: 600; font-size: 16px; font-style: normal; }
+.ll-title small { color: var(--ink-soft); font-size: 13px; }
+.ll-count { color: var(--ink-faint); font-size: 12.5px; flex: none; }
+.listen-body { padding: 4px 16px 18px; border-top: 1px solid var(--line); }
+.listen-tracks { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.track-chip.playing { background: var(--terra); color: #fff; }
+.ll-study { margin-bottom: 6px; }
+.listen-note { color: var(--ink-soft); font-size: 14px; margin: 12px 0; }
+.listen-body .dlg-block { margin-bottom: 14px; }
+
 /* pinned-tracks strip on the overview */
 .ov-listen { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: -14px 0 26px; padding: 12px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
 .ov-listen-label { font-weight: 600; font-size: 14px; }
