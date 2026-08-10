@@ -1276,6 +1276,38 @@ html[data-theme="dark"] .lq-opt.wrong { background: #4a2b25; color: var(--terra-
 .lq-next { width: 100%; }
 .listen-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
 
+/* ---- build the sentence ---------------------------------------------------- */
+
+.bld { max-width: 640px; margin: 0 auto; }
+.bld-hud { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.bld-hud .bld-count { margin-left: auto; font-size: 14px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.bld-ask { font-size: 13px; color: var(--ink-faint); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 8px; }
+.bld-prompt { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 18px; margin-bottom: 18px; }
+.bld-prompt-script { font-family: var(--tamil); font-size: 20px; color: var(--terra); line-height: 1.3; }
+.bld-prompt-text { font-family: var(--serif); font-size: 20px; font-weight: 500; }
+.bld-answer {
+  min-height: 60px; display: flex; flex-wrap: wrap; gap: 8px; align-content: flex-start;
+  padding: 12px; border-bottom: 2px solid var(--line-strong); margin-bottom: 20px;
+}
+.bld-answer.ok { border-color: var(--forest); }
+.bld-answer.no { border-color: var(--terra); }
+.bld-placeholder { color: var(--ink-faint); font-size: 14px; align-self: center; }
+.bld-bank { display: flex; flex-wrap: wrap; gap: 8px; min-height: 48px; margin-bottom: 18px; }
+.bld-tile {
+  font-family: var(--serif); font-size: 17px; padding: 9px 14px;
+  background: var(--surface); border: 1px solid var(--line-strong); border-radius: 10px;
+  color: var(--ink); box-shadow: var(--shadow-sm); transition: transform 0.1s, background 0.12s;
+}
+.bld-tile:hover { background: var(--surface-2); transform: translateY(-1px); }
+.bld-tile.in-answer { background: var(--terra-soft); border-color: var(--terra); color: var(--terra-2); }
+.bld-feedback { font-weight: 600; margin-bottom: 14px; }
+.bld-feedback.ok { color: var(--forest); }
+.bld-feedback.no { color: var(--terra-2); }
+.bld-correct { font-weight: 500; color: var(--ink); margin-top: 6px; font-family: var(--serif); font-size: 17px; }
+.bld-correct-script { font-family: var(--tamil); color: var(--terra); display: block; }
+.bld-actions { display: flex; gap: 10px; }
+.bld-check, .bld-next { flex: 1; }
+
 @media (max-width: 560px) {
   .arc-grid, .lq-grid { grid-template-columns: 1fr; }
 }

@@ -10,6 +10,7 @@ import { renderArcade } from "./arcade.js";
 import { renderReader } from "./reader.js";
 import { renderListen } from "./listen.js";
 import { renderListenQuiz } from "./listenquiz.js";
+import { renderBuild } from "./build.js";
 import { renderScript } from "./scriptdrill.js";
 import { renderDialogues } from "./dialogueview.js";
 import { renderDictionary } from "./dictionary.js";
@@ -116,7 +117,8 @@ function inInteractiveSession() {
     h.startsWith("#/read") ||
     h.startsWith("#/study") ||
     h.startsWith("#/arcade") ||
-    h.startsWith("#/listenquiz")
+    h.startsWith("#/listenquiz") ||
+    h.startsWith("#/build")
   );
 }
 
@@ -172,6 +174,14 @@ function route() {
     return;
   }
 
+  if (section === "build") {
+    renderBuild(view, {
+      lessonId: a || null,
+      onExit: () => (location.hash = a ? `#/overview/${a}` : `#/`),
+    });
+    return;
+  }
+
   if (section === "dictionary") {
     renderDictionary(view);
     return;
@@ -204,7 +214,7 @@ function setActiveNav(section) {
   const map = {
     home: "nav-learn", overview: "nav-learn", study: "nav-learn", dialogue: "nav-learn",
     script: "nav-script", listen: "nav-listen", listenquiz: "nav-listen", read: "nav-read", dictionary: "nav-dict",
-    progress: "nav-learn", arcade: "nav-learn",
+    progress: "nav-learn", arcade: "nav-learn", build: "nav-learn",
   };
   document.querySelectorAll(".top-nav .navlink").forEach((el) => el.classList.remove("active"));
   document.getElementById(map[section] || "nav-learn")?.classList.add("active");

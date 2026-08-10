@@ -50,6 +50,7 @@ export function renderDashboard(root, nav) {
             </button>
             <button class="ghost big" id="study-all">Study all vocabulary</button>
             <button class="ghost big" id="arcade">⚡ Arcade</button>
+            <button class="ghost big" id="build">🧩 Build sentences</button>
             ${weakCount ? `<button class="ghost big" id="drill-weak">🎯 Drill weak spots <span class="badge warn">${weakCount}</span></button>` : ""}
           </div>
         </div>
@@ -103,6 +104,7 @@ export function renderDashboard(root, nav) {
   root.querySelector("#daily").onclick = () => nav.studyDue();
   root.querySelector("#study-all").onclick = () => nav.studyAll();
   root.querySelector("#arcade").onclick = () => nav.arcade();
+  root.querySelector("#build").onclick = () => (location.hash = `#/build`);
   const drillBtn = root.querySelector("#drill-weak");
   if (drillBtn) drillBtn.onclick = () => (location.hash = `#/study/weak/all`);
   root.querySelector("#open-reader").onclick = () => nav.read();

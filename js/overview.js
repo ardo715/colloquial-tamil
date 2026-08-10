@@ -204,6 +204,11 @@ export function renderOverview(root, deck, nav) {
             ? `<button class="ghost big dlg-btn">Read the dialogues →</button>`
             : ""
         }
+        ${
+          kind === "lesson" && state.sentences.some((s) => String(s.lesson) === String(lesson.id))
+            ? `<button class="ghost big build-btn">🧩 Build sentences →</button>`
+            : ""
+        }
       </div>
 
       ${listenStrip}
@@ -224,6 +229,7 @@ export function renderOverview(root, deck, nav) {
   if (startBtn) startBtn.onclick = () => (location.hash = startHash);
   root.querySelector(".all-btn") && (root.querySelector(".all-btn").onclick = () => (location.hash = `#/study/${deck.key}/all`));
   root.querySelector(".dlg-btn") && (root.querySelector(".dlg-btn").onclick = () => (location.hash = `#/dialogue/${deck.key}`));
+  root.querySelector(".build-btn") && (root.querySelector(".build-btn").onclick = () => (location.hash = `#/build/${deck.key}`));
   const unlockBtn = root.querySelector(".unlock-btn");
   if (unlockBtn)
     unlockBtn.onclick = () => {
